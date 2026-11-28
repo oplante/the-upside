@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-11-28T16:30:47.930681+00:00",
+  "generated_at": "2026-11-28T18:21:32.943588+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-11-26",
       "stories": [
+        {
+          "id": "34f786c08f4ed125",
+          "headline": "Indigenous women plant hundreds of thousands of trees to restore water sources",
+          "link": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
+          "category": "Environment",
+          "published_at": "2026-11-25T17:15:00+00:00",
+          "summary": "The reforestation initiative prioritizes women’s empowerment, bridging gender divides through education in a bid to make the project more durable.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good Good Good",
+              "url": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
+              "published_at": "2026-11-25T17:15:00+00:00"
+            }
+          ],
+          "released_at": "2026-11-26T09:30:01.035390+00:00",
+          "edition": "2026-11-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "508b569410509127",
           "headline": "Webb discovers farthest 'little red dot' from universe's first 500 million years",

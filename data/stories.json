@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T16:30:50.931744+00:00",
+  "generated_at": "2026-11-28T18:21:35.960639+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 25, held for review 145, rejected 917. Carried 6 recent items (up to 96h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 25, held for review 144, rejected 919. Carried 8 recent items (up to 96h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -257,37 +257,11 @@
       "new_today": false,
       "released_at": "2026-11-26T10:00:00.812686+00:00",
       "edition": "2026-11-26"
-    },
-    {
-      "id": "34f786c08f4ed125",
-      "headline": "Indigenous women plant hundreds of thousands of trees to restore water sources",
-      "summary": "The reforestation initiative prioritizes women\u2019s empowerment, bridging gender divides through education in a bid to make the project more durable.",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "Good Good Good",
-          "url": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
-          "published_at": "2026-11-25T17:15:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-25T17:15:00+00:00",
-      "positivity_score": 57,
-      "positivity_reason": "solutions-focused source; positive cues: reforestation",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-26T09:30:01.035390+00:00",
-      "edition": "2026-11-26"
     }
   ],
   "archive": {
     "editions": 6,
-    "stories": 33,
+    "stories": 34,
     "newest": "2026-11-26",
     "oldest": "2026-11-19"
   }
