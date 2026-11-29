@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T07:30:48.469342+00:00",
+  "generated_at": "2026-11-29T08:31:41.429313+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 22, held for review 149, rejected 913. Carried 4 recent items (up to 96h) for re-check. Pending release 8. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 22, held for review 158, rejected 900. Carried 3 recent items (up to 96h) for re-check. Pending release 8. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -127,37 +127,11 @@
       "new_today": false,
       "released_at": "2026-11-27T10:00:00.571109+00:00",
       "edition": "2026-11-27"
-    },
-    {
-      "id": "3c54533304c4e947",
-      "headline": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-          "published_at": "2026-11-26T08:00:37+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-26T08:00:37+00:00",
-      "positivity_score": 63,
-      "positivity_reason": "solutions-focused source; positive cues: rescued; improvement framing of a grim topic; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-26T10:00:00.812686+00:00",
-      "edition": "2026-11-26"
     }
   ],
   "archive": {
     "editions": 6,
-    "stories": 38,
+    "stories": 39,
     "newest": "2026-11-26",
     "oldest": "2026-11-19"
   }
