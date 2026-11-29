@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T09:22:27.283421+00:00",
+  "generated_at": "2026-11-29T09:31:47.903842+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 22, held for review 156, rejected 903. Carried 4 recent items (up to 96h) for re-check. Pending release 8. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 15, held for review 139, rejected 927. Carried 4 recent items (up to 96h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -51,32 +51,6 @@
       "edition": "2026-11-28"
     },
     {
-      "id": "074e86b9f39073ee",
-      "headline": "Denisovan remains and an unknown archaic human lineage discovered in southern China",
-      "summary": "The team has identified two possible human lineages dating to the Middle and Late Pleistocene: one with Denisovan affinities and another more primitive lineage whose evolutionary identity remains unclear.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-11-denisovan-unknown-archaic-human-lineage.html",
-          "published_at": "2026-11-27T21:20:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-27T21:20:01+00:00",
-      "positivity_score": 69,
-      "positivity_reason": "positive cues: recovered, discovered; improvement framing of a grim topic; concrete outcome language",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-11-denisovan-unknown-archaic-human-lineage.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-28T09:30:09.896093+00:00",
-      "edition": "2026-11-28"
-    },
-    {
       "id": "d448dbf60b9f6a4f",
       "headline": "In a first, ultrasound maps blood flow through an entire human kidney in 3D",
       "summary": "For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney.",
@@ -101,32 +75,6 @@
       "new_today": false,
       "released_at": "2026-11-28T09:30:09.896093+00:00",
       "edition": "2026-11-28"
-    },
-    {
-      "id": "b6734a075789923b",
-      "headline": "5 Artists Used Bamboo, Thread & Even Egg Trays To Create India\u2019s Award-Winning Venice Exhibition",
-      "summary": "",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/culture/indian-artists-winner-venice-biennale-exhibition-2026-12843418",
-          "published_at": "2026-11-26T11:36:53+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-26T11:36:53+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "solutions-focused source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/culture/indian-artists-winner-venice-biennale-exhibition-2026-12843418",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-27T10:00:00.571109+00:00",
-      "edition": "2026-11-27"
     }
   ],
   "archive": {
