@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-11-28T20:31:57.883994+00:00",
+  "generated_at": "2026-11-29T06:14:52.426577+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-11-26",
       "stories": [
+        {
+          "id": "7204df10d31267da",
+          "headline": "New eyes in the sky make timber harvesting and forest conservation easier and more efficient",
+          "link": "https://phys.org/news/2026-11-eyes-sky-timber-harvesting-forest.html",
+          "category": "Environment",
+          "published_at": "2026-11-26T03:40:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-11-eyes-sky-timber-harvesting-forest.html",
+              "published_at": "2026-11-26T03:40:01+00:00"
+            }
+          ],
+          "released_at": "2026-11-26T10:00:00.812686+00:00",
+          "edition": "2026-11-26",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "c04eecbb6605fae9",
+          "headline": "One body, two systems: Integrating dental and medical care dramatically improves dental follow-up",
+          "link": "https://medicalxpress.com/news/2026-11-body-dental-medical.html",
+          "category": "Health",
+          "published_at": "2026-11-26T02:00:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-11-body-dental-medical.html",
+              "published_at": "2026-11-26T02:00:01+00:00"
+            }
+          ],
+          "released_at": "2026-11-26T10:00:00.812686+00:00",
+          "edition": "2026-11-26",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "92a9f57b3e77b29a",
+          "headline": "Genetic information can improve prostate cancer risk assessment",
+          "link": "https://medicalxpress.com/news/2026-11-genetic-prostate-cancer.html",
+          "category": "Health",
+          "published_at": "2026-11-25T22:50:02+00:00",
+          "summary": "Genetic information can help provide a more individual assessment of prostate cancer risk among men undergoing PSA testing, according to a new study from Karolinska Institutet published in JAMA Network Open.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-11-genetic-prostate-cancer.html",
+              "published_at": "2026-11-25T22:50:02+00:00"
+            }
+          ],
+          "released_at": "2026-11-26T10:00:00.812686+00:00",
+          "edition": "2026-11-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7fa528f37804e9cb",
           "headline": "Animal shelters give adoptable pets a Thanksgiving to remember: ‘Just because they’re homeless doesn’t mean they’re waiting to live’",
