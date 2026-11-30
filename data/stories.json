@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T08:00:49.948085+00:00",
+  "generated_at": "2026-11-30T08:33:29.350980+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 21, held for review 144, rejected 916. Carried 0 recent items (up to 96h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 21, held for review 147, rejected 912. Carried 0 recent items (up to 96h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -75,38 +75,12 @@
       "new_today": false,
       "released_at": "2026-11-28T09:30:09.896093+00:00",
       "edition": "2026-11-28"
-    },
-    {
-      "id": "f3f0f43545a0cf62",
-      "headline": "Making Peace With a Himalayan \u2018Ghost\u2019",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-          "published_at": "2026-11-27T08:00:59+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-27T08:00:59+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "solutions-focused source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-29T10:00:00.236388+00:00",
-      "edition": "2026-11-29"
     }
   ],
   "archive": {
-    "editions": 6,
-    "stories": 39,
-    "newest": "2026-11-26",
+    "editions": 7,
+    "stories": 40,
+    "newest": "2026-11-29",
     "oldest": "2026-11-19"
   }
 }
