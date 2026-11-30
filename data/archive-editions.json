@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:00:48.323426+00:00",
+  "generated_at": "2026-11-30T18:25:37.408001+00:00",
   "days": 30,
   "editions": [
     {
@@ -22,6 +22,31 @@
           ],
           "released_at": "2026-11-29T10:00:00.236388+00:00",
           "edition": "2026-11-29",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
+      "key": "2026-11-28",
+      "stories": [
+        {
+          "id": "d448dbf60b9f6a4f",
+          "headline": "In a first, ultrasound maps blood flow through an entire human kidney in 3D",
+          "link": "https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html",
+          "category": "Science",
+          "published_at": "2026-11-27T18:20:08+00:00",
+          "summary": "For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html",
+              "published_at": "2026-11-27T18:20:08+00:00"
+            }
+          ],
+          "released_at": "2026-11-28T09:30:09.896093+00:00",
+          "edition": "2026-11-28",
           "new_today": false,
           "archived": true
         }
