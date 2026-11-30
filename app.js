@@ -331,7 +331,9 @@ const FIGURE_COUNT_NOUNS = new Set(("people person patient child children kid st
 const FIGURE_MONEY_NOUNS = new Set(("funding fund investment grant budget donation gift prize award raise loan project deal order contract programme " +
   "program scheme cost salary wage fine bond package pledge settlement endowment revenue sales").split(" "));
 const FIGURE_MONEY_WINDOW = 4;
-const FIGURE_MONEY_RE = /[£$€¥₹]|\b(?:usd|gbp|eur|dollars?|pounds?|euros?|rupees?)\b/i;
+const FIGURE_MONEY_RE = /[£$€¥₹]|\b(?:usd|gbp|eur|inr|rs|dollars?|pounds?|euros?|rupees?)\b/i;
+const FIGURE_MONEY_WORD_RE = new RegExp("^(?:" + FIGURE_MONEY_RE.source + ")$", "i");
+const FIGURE_MONEY_LABEL_LEAD = 2;
 const FIGURE_MAGNITUDE = new Set("million billion trillion thousand lakh crore bn mn".split(" "));
 
 function figureSingular(w) {
@@ -354,7 +356,8 @@ function figureNouns(words) {
 function figureLabelCounts(value, label) {
   const words = String(label || "").match(/[A-Za-z][A-Za-z'’-]*/g) || [];
   const has = (nouns, set) => [...nouns].some((w) => set.has(w));
-  if (FIGURE_MONEY_RE.test(value || "")) return has(figureNouns(words.slice(0, FIGURE_MONEY_WINDOW)), FIGURE_MONEY_NOUNS);
+  // A currency word opening the label makes the figure money too (30 Nov 2026).
+  if (FIGURE_MONEY_RE.test(value || "") || words.slice(0, FIGURE_MONEY_LABEL_LEAD).some((w) => FIGURE_MONEY_WORD_RE.test(w))) return has(figureNouns(words.slice(0, FIGURE_MONEY_WINDOW)), FIGURE_MONEY_NOUNS);
   const units = String(value || "").match(/[A-Za-z]{2,}/g) || [];
   if (units.some((u) => !FIGURE_MAGNITUDE.has(u.toLowerCase()))) return true;
   return has(figureNouns(words), FIGURE_COUNT_NOUNS);
