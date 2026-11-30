@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T09:25:03.950697+00:00",
+  "generated_at": "2026-11-30T09:30:49.605118+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 15, held for review 138, rejected 927. Carried 0 recent items (up to 96h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 16, held for review 134, rejected 930. Carried 0 recent items (up to 96h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "221e0beb6de50dce",
+      "headline": "An atomic calendar in South American lake sediments offers a clearer timeline of environmental change",
+      "summary": "In a study that resolves a blind spot for paleoenvironmental reconstruction, a research team has uncovered an atomic calendar buried in the sediment of South America's lakes.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
+          "published_at": "2026-11-30T07:00:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-11-30T07:00:01+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "concrete outcome language; fact-check pass",
+      "why_good": "In a study that resolves a blind spot for paleoenvironmental reconstruction, a research team has uncovered an atomic calendar buried in the sediment of South America's lakes.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-11-30T09:30:00.639361+00:00",
+      "edition": "2026-11-30"
+    },
     {
       "id": "7e0cd7e53a4c2b4c",
       "headline": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School",
@@ -45,6 +71,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-11-30T09:24:13.414331+00:00",
+      "edition": "2026-11-30"
+    },
+    {
+      "id": "6e6ef811b527ed97",
+      "headline": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency\u2019s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+          "published_at": "2026-11-29T20:17:39+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-11-29T20:17:39+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "positive cues: successful; fact-check pass",
+      "why_good": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency\u2019s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-11-30T09:30:00.639361+00:00",
       "edition": "2026-11-30"
     },
     {
