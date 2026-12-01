@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T09:27:28.725951+00:00",
+  "generated_at": "2026-12-01T09:30:48.630035+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1070 headlines. Accepted 19, held for review 141, rejected 922. Carried 12 recent items (up to 96h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1072 headlines. Accepted 19, held for review 141, rejected 916. Carried 4 recent items (up to 96h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,58 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "5721301928c348bc",
+      "headline": "Railway Station Turns Train Wind Into Power!",
+      "summary": "At Naupada Railway Station near Tekkali, four specially designed wind turbines have been installed between two railway tracks to generate electricity.",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "The Better India",
+          "url": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+          "published_at": "2026-12-01T04:35:19+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T04:35:19+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "solutions-focused source; fact-check pass",
+      "why_good": "At Naupada Railway Station near Tekkali, four specially designed wind turbines have been installed between two railway tracks to generate electricity.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-01T09:30:00.334565+00:00",
+      "edition": "2026-12-01"
+    },
+    {
+      "id": "dabbde32af1010f4",
+      "headline": "\u2018A sense of history\u2019: Chelsea flower show to celebrate endangered Scottish forest",
+      "summary": "A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "The Guardian Environment",
+          "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+          "published_at": "2026-11-30T11:28:34+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-11-30T11:28:34+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "positive cues: rewilding, endangered; fact-check pass",
+      "why_good": "A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-01T09:30:00.334565+00:00",
+      "edition": "2026-12-01"
+    },
     {
       "id": "221e0beb6de50dce",
       "headline": "An atomic calendar in South American lake sediments offers a clearer timeline of environmental change",
