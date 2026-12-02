@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T09:21:49.885329+00:00",
+  "generated_at": "2026-12-02T09:34:07.763536+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 42, held for review 151, rejected 902. Carried 18 recent items (up to 96h) for re-check. Pending release 32. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 23, held for review 122, rejected 951. Carried 19 recent items (up to 96h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,165 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "5dc18489c53a69e7",
+      "headline": "Alps and Himalayas brew their own rain during droughts",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
+          "published_at": "2026-12-01T18:20:09+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T18:20:09+00:00",
+      "positivity_score": 52,
+      "positivity_reason": "stated figure from the source; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
+      "impact": {
+        "value": "850",
+        "label": "more than million people"
+      },
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
+    {
+      "id": "aec60242a345b8ec",
+      "headline": "Teams of nurses lead 60-plus projects to transform their work environments",
+      "summary": "Teams of direct care nurses from hospitals around the country measurably improved the health of their work environments and demonstrated positive impacts on patient, nursing and hospital outcomes, according to an article published in Critical Care Nurse.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
+          "published_at": "2026-12-01T16:50:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T16:50:04+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "positive cues: improved; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
+    {
+      "id": "c904eba3eb12dd3a",
+      "headline": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+      "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing.",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+          "published_at": "2026-12-01T16:31:07+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T16:31:07+00:00",
+      "positivity_score": 59,
+      "positivity_reason": "solutions-focused source; positive cues: volunteer; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
+    {
+      "id": "f99f7893ef89f3ad",
+      "headline": "Study finds mammogram notification can help detect previously undiagnosed coronary artery disease",
+      "summary": "A Mount Sinai Health System randomized clinical trial found that telling women about breast arterial calcification (BAC) detected during routine mammograms increased follow-up consultations and identification of previously undiagnosed coronary artery disease (CAD).",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
+          "published_at": "2026-12-01T15:40:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T15:40:08+00:00",
+      "positivity_score": 58,
+      "positivity_reason": "positive cues: study finds; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
+    {
+      "id": "88018ea7ea18b070",
+      "headline": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+          "published_at": "2026-12-01T08:00:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T08:00:51+00:00",
+      "positivity_score": 54,
+      "positivity_reason": "solutions-focused source; concrete outcome language; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
+    {
+      "id": "b67760262ae840dc",
+      "headline": "Chalk streams set to be restored as part of project",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
+          "published_at": "2026-12-01T06:22:38+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-01T06:22:38+00:00",
+      "positivity_score": 62,
+      "positivity_reason": "positive cues: restored; improvement framing of a grim topic; stated figure from the source; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-02T09:30:43.115414+00:00",
+      "edition": "2026-12-02"
+    },
     {
       "id": "5721301928c348bc",
       "headline": "Railway Station Turns Train Wind Into Power!",
