@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T06:32:03.320633+00:00",
+  "generated_at": "2026-12-03T07:12:17.698500+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 42, held for review 144, rejected 914. Carried 18 recent items (up to 96h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 42, held for review 136, rejected 925. Carried 22 recent items (up to 96h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -257,37 +257,11 @@
       "new_today": false,
       "released_at": "2026-12-01T09:30:00.334565+00:00",
       "edition": "2026-12-01"
-    },
-    {
-      "id": "221e0beb6de50dce",
-      "headline": "An atomic calendar in South American lake sediments offers a clearer timeline of environmental change",
-      "summary": "In a study that resolves a blind spot for paleoenvironmental reconstruction, a research team has uncovered an atomic calendar buried in the sediment of South America's lakes.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
-          "published_at": "2026-11-30T07:00:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-30T07:00:01+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "concrete outcome language; fact-check pass",
-      "why_good": "In a study that resolves a blind spot for paleoenvironmental reconstruction, a research team has uncovered an atomic calendar buried in the sediment of South America's lakes.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-30T09:30:00.639361+00:00",
-      "edition": "2026-11-30"
     }
   ],
   "archive": {
     "editions": 9,
-    "stories": 44,
+    "stories": 45,
     "newest": "2026-11-30",
     "oldest": "2026-11-19"
   }
