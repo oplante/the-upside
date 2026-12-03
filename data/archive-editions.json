@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-02T20:36:30.615271+00:00",
+  "generated_at": "2026-12-03T06:32:00.581717+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-11-30",
       "stories": [
+        {
+          "id": "7e0cd7e53a4c2b4c",
+          "headline": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School",
+          "link": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+          "category": "Community",
+          "published_at": "2026-11-30T05:48:32+00:00",
+          "summary": "After The Better India shared his story, readers contributed ₹85,661 towards his school, turning a story about one teacher's efforts into tangible support for children who have long studied with limited resources.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
+              "published_at": "2026-11-30T05:48:32+00:00"
+            }
+          ],
+          "released_at": "2026-11-30T09:24:13.414331+00:00",
+          "edition": "2026-11-30",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6e6ef811b527ed97",
           "headline": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",

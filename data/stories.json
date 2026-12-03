@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T20:36:33.699608+00:00",
+  "generated_at": "2026-12-03T06:32:03.320633+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 35, held for review 145, rejected 916. Carried 17 recent items (up to 96h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 42, held for review 144, rejected 914. Carried 18 recent items (up to 96h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-02T10:00:01.124449+00:00",
       "edition": "2026-12-02"
     },
@@ -283,37 +283,11 @@
       "new_today": false,
       "released_at": "2026-11-30T09:30:00.639361+00:00",
       "edition": "2026-11-30"
-    },
-    {
-      "id": "7e0cd7e53a4c2b4c",
-      "headline": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School",
-      "summary": "After The Better India shared his story, readers contributed \u20b985,661 towards his school, turning a story about one teacher's efforts into tangible support for children who have long studied with limited resources.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
-          "published_at": "2026-11-30T05:48:32+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-30T05:48:32+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": "After The Better India shared his story, readers contributed \u20b985,661 towards his school, turning a story about one teacher's efforts into tangible support for children who have long studied with limited resources.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-11-30T09:24:13.414331+00:00",
-      "edition": "2026-11-30"
     }
   ],
   "archive": {
     "editions": 9,
-    "stories": 43,
+    "stories": 44,
     "newest": "2026-11-30",
     "oldest": "2026-11-19"
   }
