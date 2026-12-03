@@ -780,6 +780,17 @@ main {
 }
 /* .method .colophon beats ".method p" (margin 0, 62ch), which pinned the
    line to the far left on desktop (20 Nov 2026); same column as .method-inner. */
+/* Reader-mode tip (3 Dec 2026, Olivier via PM): one line in the footer,
+   same column as the colophon, edition-bar type size. */
+.method .reader-tip {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter) 4px;
+  font-family: var(--sans, "Instrument Sans", sans-serif);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
 .method .colophon {
   max-width: var(--max);
   margin: 0 auto;
