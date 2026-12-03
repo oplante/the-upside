@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T09:14:41.677699+00:00",
+  "generated_at": "2026-12-03T09:30:48.379890+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 45, held for review 136, rejected 925. Carried 23 recent items (up to 96h) for re-check. Pending release 30. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 23, held for review 120, rejected 964. Carried 24 recent items (up to 96h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "35f1c06f2f11663f",
+      "headline": "Less frequent rituximab treatment maintains efficacy in MS",
+      "summary": "Patients with relapsing-remitting multiple sclerosis (MS) can be treated with rituximab once a year instead of every six months without a clinically meaningful loss of efficacy, according to a new randomized study from Karolinska Institutet.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
+          "published_at": "2026-12-02T22:00:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-02T22:00:04+00:00",
+      "positivity_score": 53,
+      "positivity_reason": "positive cues: treatment; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-03T09:30:00.782385+00:00",
+      "edition": "2026-12-03"
+    },
     {
       "id": "35201e5a741ce081",
       "headline": "National Trust launches 'radical' river restoration",
@@ -48,6 +74,37 @@
       "edition": "2026-12-02"
     },
     {
+      "id": "3532ffa9b2c8aa11",
+      "headline": "NASA Launches Foundation Model to Support Medical Research",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+          "published_at": "2026-12-01T20:00:48+00:00"
+        },
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+          "published_at": "2026-12-02T16:40:22+00:00"
+        }
+      ],
+      "source_count": 2,
+      "published_at": "2026-12-01T20:00:48+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "positive cues: open-source, launches, opening; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-03T09:30:00.782385+00:00",
+      "edition": "2026-12-03"
+    },
+    {
       "id": "5dc18489c53a69e7",
       "headline": "Alps and Himalayas brew their own rain during droughts",
       "summary": "",
@@ -67,6 +124,7 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
+      "impact": null,
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-02T09:30:43.115414+00:00",
