@@ -67,10 +67,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
-      "impact": {
-        "value": "850",
-        "label": "more than million people"
-      },
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-02T09:30:43.115414+00:00",

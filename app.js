@@ -335,6 +335,9 @@ const FIGURE_MONEY_RE = /[£$€¥₹]|\b(?:usd|gbp|eur|inr|rs|dollars?|pounds?|
 const FIGURE_MONEY_WORD_RE = new RegExp("^(?:" + FIGURE_MONEY_RE.source + ")$", "i");
 const FIGURE_MONEY_LABEL_LEAD = 2;
 const FIGURE_MAGNITUDE = new Set("million billion trillion thousand lakh crore bn mn".split(" "));
+// "more than million people": a hedge plus a unit with no number between
+// is incomplete (3 Dec 2026, SA Design via PM). Keep in sync with ingest.
+const FIGURE_HEDGED_UNIT = /\b(?:more\s+than|over)\s+(?:million|billion|trillion|thousand|lakh|crore|bn|mn)\b/i;
 
 function figureSingular(w) {
   w = w.toLowerCase().replace(/’/g, "'");
@@ -376,6 +379,7 @@ function statedImpact(story) {
   if (FIGURE_DANGLING.has(last.toLowerCase())) return null;
   const first = (label.match(/[A-Za-z0-9][A-Za-z0-9'’-]*/g) || [""])[0];
   if (FIGURE_BARE_VERB_START.has(first.toLowerCase())) return null;
+  if (FIGURE_HEDGED_UNIT.test(label)) return null;
   if (!figureLabelCounts(value, label)) return null;
   return { value, label };
 }
