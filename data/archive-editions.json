@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-03T11:00:47.866345+00:00",
+  "generated_at": "2026-12-03T12:29:11.641959+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-01",
+      "stories": [
+        {
+          "id": "dabbde32af1010f4",
+          "headline": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",
+          "link": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+          "category": "Environment",
+          "published_at": "2026-11-30T11:28:34+00:00",
+          "summary": "A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian Environment",
+              "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
+              "published_at": "2026-11-30T11:28:34+00:00"
+            }
+          ],
+          "released_at": "2026-12-01T09:30:00.334565+00:00",
+          "edition": "2026-12-01",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-11-30",
       "stories": [

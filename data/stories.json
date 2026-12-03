@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T11:00:50.826874+00:00",
+  "generated_at": "2026-12-03T12:29:14.953953+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 24, held for review 121, rejected 952. Carried 14 recent items (up to 96h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 23, held for review 121, rejected 953. Carried 14 recent items (up to 96h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -337,38 +337,12 @@
       "new_today": false,
       "released_at": "2026-12-01T09:30:00.334565+00:00",
       "edition": "2026-12-01"
-    },
-    {
-      "id": "dabbde32af1010f4",
-      "headline": "\u2018A sense of history\u2019: Chelsea flower show to celebrate endangered Scottish forest",
-      "summary": "A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "The Guardian Environment",
-          "url": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
-          "published_at": "2026-11-30T11:28:34+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-11-30T11:28:34+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "positive cues: rewilding, endangered; fact-check pass",
-      "why_good": "A pine forest will take root in west London next year when a new Chelsea flower show garden celebrates the endangered Caledonian woods.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.theguardian.com/environment/2026/nov/30/chelsea-flower-show-garden-scotland-highlands-endangered-caledonian-forest-highlands",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-01T09:30:00.334565+00:00",
-      "edition": "2026-12-01"
     }
   ],
   "archive": {
-    "editions": 9,
-    "stories": 45,
-    "newest": "2026-11-30",
+    "editions": 10,
+    "stories": 46,
+    "newest": "2026-12-01",
     "oldest": "2026-11-19"
   }
 }
