@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-04T08:00:46.205894+00:00",
+  "generated_at": "2026-12-04T09:13:27.378459+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-02",
       "stories": [
+        {
+          "id": "88018ea7ea18b070",
+          "headline": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
+          "link": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+          "category": "Community",
+          "published_at": "2026-12-01T08:00:51+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Reasons to be Cheerful",
+              "url": "https://reasonstobecheerful.world/heat-insurance-india-workers/",
+              "published_at": "2026-12-01T08:00:51+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "b67760262ae840dc",
           "headline": "Chalk streams set to be restored as part of project",
