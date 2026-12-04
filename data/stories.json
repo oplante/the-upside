@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T12:30:49.524169+00:00",
+  "generated_at": "2026-12-04T14:18:41.034346+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 27, held for review 133, rejected 938. Carried 17 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 31, held for review 139, rejected 924. Carried 20 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,35 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "ec20d4607d2aae07",
+      "headline": "Endangered birds thrive as nature boosts decades-long New Zealand reforestation project",
+      "summary": "Decades after volunteers planted nearly 280,000 trees to kick-start the regeneration of an island sanctuary, nature has stepped in to help finish the job, creating a towering forest canopy where an endangered bird now thrives.",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
+          "published_at": "2026-12-04T12:10:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-04T12:10:04+00:00",
+      "positivity_score": 67,
+      "positivity_reason": "positive cues: reforestation, volunteers, endangered; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
+      "impact": {
+        "value": "280,000",
+        "label": "trees to kick-start the regeneration"
+      },
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-04T14:17:49.309898+00:00",
+      "edition": "2026-12-04"
+    },
     {
       "id": "a1066ffaaaed97fe",
       "headline": "Watch: World's largest wildlife crossing opens in California",
