@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-03T22:43:06.661315+00:00",
+  "generated_at": "2026-12-04T06:30:07.323858+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-02",
+      "stories": [
+        {
+          "id": "b67760262ae840dc",
+          "headline": "Chalk streams set to be restored as part of project",
+          "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
+          "category": "Science",
+          "published_at": "2026-12-01T06:22:38+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
+              "published_at": "2026-12-01T06:22:38+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-01",
       "stories": [
+        {
+          "id": "5721301928c348bc",
+          "headline": "Railway Station Turns Train Wind Into Power!",
+          "link": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+          "category": "Community",
+          "published_at": "2026-12-01T04:35:19+00:00",
+          "summary": "At Naupada Railway Station near Tekkali, four specially designed wind turbines have been installed between two railway tracks to generate electricity.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
+              "published_at": "2026-12-01T04:35:19+00:00"
+            }
+          ],
+          "released_at": "2026-12-01T09:30:00.334565+00:00",
+          "edition": "2026-12-01",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "dabbde32af1010f4",
           "headline": "‘A sense of history’: Chelsea flower show to celebrate endangered Scottish forest",

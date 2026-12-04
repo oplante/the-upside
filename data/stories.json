@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T22:43:09.910112+00:00",
+  "generated_at": "2026-12-04T06:30:10.261386+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 46, held for review 146, rejected 917. Carried 27 recent items (up to 96h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 50, held for review 156, rejected 911. Carried 35 recent items (up to 96h) for re-check. Pending release 33. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -285,64 +285,12 @@
       "new_today": false,
       "released_at": "2026-12-02T09:30:43.115414+00:00",
       "edition": "2026-12-02"
-    },
-    {
-      "id": "b67760262ae840dc",
-      "headline": "Chalk streams set to be restored as part of project",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
-          "published_at": "2026-12-01T06:22:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T06:22:38+00:00",
-      "positivity_score": 62,
-      "positivity_reason": "positive cues: restored; improvement framing of a grim topic; stated figure from the source; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T09:30:43.115414+00:00",
-      "edition": "2026-12-02"
-    },
-    {
-      "id": "5721301928c348bc",
-      "headline": "Railway Station Turns Train Wind Into Power!",
-      "summary": "At Naupada Railway Station near Tekkali, four specially designed wind turbines have been installed between two railway tracks to generate electricity.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
-          "published_at": "2026-12-01T04:35:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T04:35:19+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "solutions-focused source; fact-check pass",
-      "why_good": "At Naupada Railway Station near Tekkali, four specially designed wind turbines have been installed between two railway tracks to generate electricity.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/videos/railway-station-turns-train-wind-into-power-12855409",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-01T09:30:00.334565+00:00",
-      "edition": "2026-12-01"
     }
   ],
   "archive": {
-    "editions": 10,
-    "stories": 46,
-    "newest": "2026-12-01",
+    "editions": 11,
+    "stories": 48,
+    "newest": "2026-12-02",
     "oldest": "2026-11-19"
   }
 }
