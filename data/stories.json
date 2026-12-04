@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:17:04.823265+00:00",
+  "generated_at": "2026-12-04T17:30:51.926824+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 35, held for review 168, rejected 907. Carried 36 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 33, held for review 163, rejected 917. Carried 39 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "f799b46d6f89496f",
+      "headline": "Mapping the human subcortex: A new 3D atlas charts the 'deep sea' of the brain",
+      "summary": "An international research team has developed a 3D atlas of the subcortex.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
+          "published_at": "2026-12-04T14:40:13+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-04T14:40:13+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "positive cues: opens; fact-check pass",
+      "why_good": "An international research team has developed a 3D atlas of the subcortex.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-04T17:30:00.466230+00:00",
+      "edition": "2026-12-04"
+    },
     {
       "id": "ec20d4607d2aae07",
       "headline": "Endangered birds thrive as nature boosts decades-long New Zealand reforestation project",
