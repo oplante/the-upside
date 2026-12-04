@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-04T16:30:45.478941+00:00",
+  "generated_at": "2026-12-04T17:17:00.043270+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-02",
       "stories": [
+        {
+          "id": "aec60242a345b8ec",
+          "headline": "Teams of nurses lead 60-plus projects to transform their work environments",
+          "link": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
+          "category": "Health",
+          "published_at": "2026-12-01T16:50:04+00:00",
+          "summary": "Teams of direct care nurses from hospitals around the country measurably improved the health of their work environments and demonstrated positive impacts on patient, nursing and hospital outcomes, according to an article published in Critical Care Nurse.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
+              "published_at": "2026-12-01T16:50:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "c904eba3eb12dd3a",
+          "headline": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+          "link": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+          "category": "Community",
+          "published_at": "2026-12-01T16:31:07+00:00",
+          "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+              "published_at": "2026-12-01T16:31:07+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f99f7893ef89f3ad",
           "headline": "Study finds mammogram notification can help detect previously undiagnosed coronary artery disease",

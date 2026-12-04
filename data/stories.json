@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T16:30:48.539213+00:00",
+  "generated_at": "2026-12-04T17:17:04.823265+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 34, held for review 164, rejected 906. Carried 30 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 35, held for review 168, rejected 907. Carried 36 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -293,63 +293,11 @@
       "new_today": false,
       "released_at": "2026-12-02T09:30:43.115414+00:00",
       "edition": "2026-12-02"
-    },
-    {
-      "id": "aec60242a345b8ec",
-      "headline": "Teams of nurses lead 60-plus projects to transform their work environments",
-      "summary": "Teams of direct care nurses from hospitals around the country measurably improved the health of their work environments and demonstrated positive impacts on patient, nursing and hospital outcomes, according to an article published in Critical Care Nurse.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
-          "published_at": "2026-12-01T16:50:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T16:50:04+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "positive cues: improved; concrete outcome language",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-teams-nurses-environments.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T09:30:43.115414+00:00",
-      "edition": "2026-12-02"
-    },
-    {
-      "id": "c904eba3eb12dd3a",
-      "headline": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
-      "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
-          "published_at": "2026-12-01T16:31:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T16:31:07+00:00",
-      "positivity_score": 59,
-      "positivity_reason": "solutions-focused source; positive cues: volunteer; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T09:30:43.115414+00:00",
-      "edition": "2026-12-02"
     }
   ],
   "archive": {
     "editions": 11,
-    "stories": 50,
+    "stories": 52,
     "newest": "2026-12-02",
     "oldest": "2026-11-19"
   }
