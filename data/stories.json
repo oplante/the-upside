@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T15:30:48.879026+00:00",
+  "generated_at": "2026-12-04T16:00:49.897671+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 33, held for review 149, rejected 918. Carried 26 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 33, held for review 158, rejected 911. Carried 29 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -345,37 +345,11 @@
       "new_today": false,
       "released_at": "2026-12-02T09:30:43.115414+00:00",
       "edition": "2026-12-02"
-    },
-    {
-      "id": "f99f7893ef89f3ad",
-      "headline": "Study finds mammogram notification can help detect previously undiagnosed coronary artery disease",
-      "summary": "A Mount Sinai Health System randomized clinical trial found that telling women about breast arterial calcification (BAC) detected during routine mammograms increased follow-up consultations and identification of previously undiagnosed coronary artery disease (CAD).",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
-          "published_at": "2026-12-01T15:40:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T15:40:08+00:00",
-      "positivity_score": 58,
-      "positivity_reason": "positive cues: study finds; concrete outcome language",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T09:30:43.115414+00:00",
-      "edition": "2026-12-02"
     }
   ],
   "archive": {
     "editions": 11,
-    "stories": 49,
+    "stories": 50,
     "newest": "2026-12-02",
     "oldest": "2026-11-19"
   }

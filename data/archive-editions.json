@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-04T15:30:45.945815+00:00",
+  "generated_at": "2026-12-04T16:00:46.722693+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-02",
       "stories": [
+        {
+          "id": "f99f7893ef89f3ad",
+          "headline": "Study finds mammogram notification can help detect previously undiagnosed coronary artery disease",
+          "link": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
+          "category": "Health",
+          "published_at": "2026-12-01T15:40:08+00:00",
+          "summary": "A Mount Sinai Health System randomized clinical trial found that telling women about breast arterial calcification (BAC) detected during routine mammograms increased follow-up consultations and identification of previously undiagnosed coronary artery disease (CAD).",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-mammogram-notification-previously-undiagnosed-coronary.html",
+              "published_at": "2026-12-01T15:40:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "88018ea7ea18b070",
           "headline": "Heat Insurance Pays Workers to Stay Home When Temperatures Spike",
