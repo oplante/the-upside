@@ -20,7 +20,7 @@ const PAGE_SIZE = 60;
 // quota: an edition only holds what was released. "Load more" adds the next
 // older edition still in the public feed; the feed itself only carries
 // stories inside the 72-hour window, so nothing stays up longer.
-const EDITION_CAP = 15;
+const EDITION_CAP = 30;
 
 // Publisher images are off by default (no hotlinking; rights-safe text cards).
 // Images are shown only when a story carries a free-licence image with a
