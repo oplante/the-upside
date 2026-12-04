@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T19:01:29.481274+00:00",
+  "generated_at": "2026-12-04T20:27:37.468658+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 35, held for review 179, rejected 915. Carried 55 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 37, held for review 189, rejected 907. Carried 59 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -262,43 +262,12 @@
       "new_today": false,
       "released_at": "2026-12-02T10:00:01.124449+00:00",
       "edition": "2026-12-02"
-    },
-    {
-      "id": "3532ffa9b2c8aa11",
-      "headline": "NASA Launches Foundation Model to Support Medical Research",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-          "published_at": "2026-12-01T20:00:48+00:00"
-        },
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
-          "published_at": "2026-12-02T16:40:22+00:00"
-        }
-      ],
-      "source_count": 2,
-      "published_at": "2026-12-01T20:00:48+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "positive cues: open-source, launches, opening; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-03T09:30:00.782385+00:00",
-      "edition": "2026-12-03"
     }
   ],
   "archive": {
-    "editions": 11,
-    "stories": 53,
-    "newest": "2026-12-02",
+    "editions": 12,
+    "stories": 54,
+    "newest": "2026-12-03",
     "oldest": "2026-11-19"
   }
 }

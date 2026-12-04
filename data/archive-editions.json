@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-04T19:01:26.059534+00:00",
+  "generated_at": "2026-12-04T20:27:34.044435+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-03",
+      "stories": [
+        {
+          "id": "3532ffa9b2c8aa11",
+          "headline": "NASA Launches Foundation Model to Support Medical Research",
+          "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+          "category": "Science",
+          "published_at": "2026-12-01T20:00:48+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+              "published_at": "2026-12-01T20:00:48+00:00"
+            },
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+              "published_at": "2026-12-02T16:40:22+00:00"
+            }
+          ],
+          "released_at": "2026-12-03T09:30:00.782385+00:00",
+          "edition": "2026-12-03",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-02",
       "stories": [
