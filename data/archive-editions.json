@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-04T17:30:48.599651+00:00",
+  "generated_at": "2026-12-04T18:24:18.564253+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-02",
       "stories": [
+        {
+          "id": "5dc18489c53a69e7",
+          "headline": "Alps and Himalayas brew their own rain during droughts",
+          "link": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
+          "category": "Science",
+          "published_at": "2026-12-01T18:20:09+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
+              "published_at": "2026-12-01T18:20:09+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T09:30:43.115414+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "aec60242a345b8ec",
           "headline": "Teams of nurses lead 60-plus projects to transform their work environments",

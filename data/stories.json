@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T17:30:51.926824+00:00",
+  "generated_at": "2026-12-04T18:24:21.908701+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 33, held for review 163, rejected 917. Carried 39 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 34, held for review 174, rejected 908. Carried 43 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -293,37 +293,11 @@
       "new_today": false,
       "released_at": "2026-12-03T09:30:00.782385+00:00",
       "edition": "2026-12-03"
-    },
-    {
-      "id": "5dc18489c53a69e7",
-      "headline": "Alps and Himalayas brew their own rain during droughts",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
-          "published_at": "2026-12-01T18:20:09+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-01T18:20:09+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "stated figure from the source; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-alps-himalayas-brew-droughts.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T09:30:43.115414+00:00",
-      "edition": "2026-12-02"
     }
   ],
   "archive": {
     "editions": 11,
-    "stories": 52,
+    "stories": 53,
     "newest": "2026-12-02",
     "oldest": "2026-11-19"
   }
