@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-05T18:34:06.348598+00:00",
+  "generated_at": "2026-12-05T20:16:43.893405+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-03",
       "stories": [
+        {
+          "id": "69a66ce6008e2879",
+          "headline": "Cancer programs using patient navigators report 47% decline in patients missing multiple radiation treatments",
+          "link": "https://medicalxpress.com/news/2026-12-cancer-patient-decline-patients-multiple.html",
+          "category": "Health",
+          "published_at": "2026-12-02T18:40:08+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-cancer-patient-decline-patients-multiple.html",
+              "published_at": "2026-12-02T18:40:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-03T10:00:00.414956+00:00",
+          "edition": "2026-12-03",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ddf583d83887a2f8",
           "headline": "Historic pond to be restored after protest",
@@ -21,31 +41,6 @@
             }
           ],
           "released_at": "2026-12-03T10:00:00.414956+00:00",
-          "edition": "2026-12-03",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "3532ffa9b2c8aa11",
-          "headline": "NASA Launches Foundation Model to Support Medical Research",
-          "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-          "category": "Science",
-          "published_at": "2026-12-01T20:00:48+00:00",
-          "summary": "",
-          "source_count": 2,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-              "published_at": "2026-12-01T20:00:48+00:00"
-            },
-            {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
-              "published_at": "2026-12-02T16:40:22+00:00"
-            }
-          ],
-          "released_at": "2026-12-03T09:30:00.782385+00:00",
           "edition": "2026-12-03",
           "new_today": false,
           "archived": true
