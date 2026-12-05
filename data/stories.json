@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T16:00:36.724429+00:00",
+  "generated_at": "2026-12-05T16:30:56.556119+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 43, held for review 221, rejected 904. Carried 94 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 20. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 43, held for review 224, rejected 904. Carried 96 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 20. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -262,37 +262,11 @@
       "new_today": false,
       "released_at": "2026-12-03T10:00:00.414956+00:00",
       "edition": "2026-12-03"
-    },
-    {
-      "id": "ddf583d83887a2f8",
-      "headline": "Historic pond to be restored after protest",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d79484y4go",
-          "published_at": "2026-12-02T16:19:14+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-02T16:19:14+00:00",
-      "positivity_score": 54,
-      "positivity_reason": "positive cues: restored; improvement framing of a grim topic; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cm9d79484y4go",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-03T10:00:00.414956+00:00",
-      "edition": "2026-12-03"
     }
   ],
   "archive": {
     "editions": 12,
-    "stories": 55,
+    "stories": 56,
     "newest": "2026-12-03",
     "oldest": "2026-11-19"
   }
