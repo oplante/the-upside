@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:24:15.068517+00:00",
+  "generated_at": "2026-12-05T17:30:40.093414+00:00",
   "is_sample": false,
   "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 41, held for review 226, rejected 903. Carried 95 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 20. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
