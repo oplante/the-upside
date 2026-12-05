@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T07:35:52.877229+00:00",
+  "generated_at": "2026-12-05T08:34:09.694278+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 42, held for review 213, rejected 901. Carried 82 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 20. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 43, held for review 211, rejected 902. Carried 82 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -236,37 +236,11 @@
       "new_today": false,
       "released_at": "2026-12-03T10:00:00.414956+00:00",
       "edition": "2026-12-03"
-    },
-    {
-      "id": "35201e5a741ce081",
-      "headline": "National Trust launches 'radical' river restoration",
-      "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
-          "published_at": "2026-12-02T08:29:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-02T08:29:02+00:00",
-      "positivity_score": 57,
-      "positivity_reason": "positive cues: restoration, launches; improvement framing of a grim topic",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-02T10:00:01.124449+00:00",
-      "edition": "2026-12-02"
     }
   ],
   "archive": {
     "editions": 12,
-    "stories": 54,
+    "stories": 55,
     "newest": "2026-12-03",
     "oldest": "2026-11-19"
   }

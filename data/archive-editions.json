@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:35:50.013310+00:00",
+  "generated_at": "2026-12-05T08:34:06.669443+00:00",
   "days": 30,
   "editions": [
     {
@@ -35,6 +35,26 @@
     {
       "key": "2026-12-02",
       "stories": [
+        {
+          "id": "35201e5a741ce081",
+          "headline": "National Trust launches 'radical' river restoration",
+          "link": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
+          "category": "Science",
+          "published_at": "2026-12-02T08:29:02+00:00",
+          "summary": "The National Trust is restoring a stretch of the River Cole at the Buscot and Coleshill Estate.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
+              "published_at": "2026-12-02T08:29:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-02T10:00:01.124449+00:00",
+          "edition": "2026-12-02",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "5dc18489c53a69e7",
           "headline": "Alps and Himalayas brew their own rain during droughts",
