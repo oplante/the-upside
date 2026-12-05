@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T21:00:49.201090+00:00",
+  "generated_at": "2026-12-05T00:40:49.833545+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 37, held for review 190, rejected 908. Carried 62 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 41, held for review 209, rejected 899. Carried 76 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-04T17:30:00.466230+00:00",
       "edition": "2026-12-04"
     },
@@ -72,7 +72,7 @@
         "label": "trees to kick-start the regeneration"
       },
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-04T14:17:49.309898+00:00",
       "edition": "2026-12-04"
     },
