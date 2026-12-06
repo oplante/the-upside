@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-06T19:30:37.563420+00:00",
+  "generated_at": "2026-12-06T20:33:44.005952+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-04",
       "stories": [
+        {
+          "id": "a1066ffaaaed97fe",
+          "headline": "Watch: World's largest wildlife crossing opens in California",
+          "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
+          "category": "Science",
+          "published_at": "2026-12-03T20:03:29+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
+              "published_at": "2026-12-03T20:03:29+00:00"
+            }
+          ],
+          "released_at": "2026-12-04T10:00:00.878621+00:00",
+          "edition": "2026-12-04",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "5d61e94ca5a7825e",
           "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T19:30:40.905139+00:00",
+  "generated_at": "2026-12-06T20:33:47.643831+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 32, held for review 250, rejected 890. Carried 95 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 31, held for review 253, rejected 890. Carried 97 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -176,37 +176,11 @@
       "new_today": false,
       "released_at": "2026-12-04T14:17:49.309898+00:00",
       "edition": "2026-12-04"
-    },
-    {
-      "id": "a1066ffaaaed97fe",
-      "headline": "Watch: World's largest wildlife crossing opens in California",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
-          "published_at": "2026-12-03T20:03:29+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-03T20:03:29+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "positive cues: opens; stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-04T10:00:00.878621+00:00",
-      "edition": "2026-12-04"
     }
   ],
   "archive": {
     "editions": 13,
-    "stories": 60,
+    "stories": 61,
     "newest": "2026-12-04",
     "oldest": "2026-11-19"
   }
