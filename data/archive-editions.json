@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-05T21:32:57.741558+00:00",
+  "generated_at": "2026-12-06T00:47:36.374174+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-03",
       "stories": [
+        {
+          "id": "35f1c06f2f11663f",
+          "headline": "Less frequent rituximab treatment maintains efficacy in MS",
+          "link": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
+          "category": "Health",
+          "published_at": "2026-12-02T22:00:04+00:00",
+          "summary": "Patients with relapsing-remitting multiple sclerosis (MS) can be treated with rituximab once a year instead of every six months without a clinically meaningful loss of efficacy, according to a new randomized study from Karolinska Institutet.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
+              "published_at": "2026-12-02T22:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-03T09:30:00.782385+00:00",
+          "edition": "2026-12-03",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "69a66ce6008e2879",
           "headline": "Cancer programs using patient navigators report 47% decline in patients missing multiple radiation treatments",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T21:33:01.189789+00:00",
+  "generated_at": "2026-12-06T00:47:39.582768+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 42, held for review 224, rejected 900. Carried 92 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 42, held for review 227, rejected 897. Carried 93 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -210,37 +210,11 @@
       "new_today": false,
       "released_at": "2026-12-04T09:30:00.895200+00:00",
       "edition": "2026-12-04"
-    },
-    {
-      "id": "35f1c06f2f11663f",
-      "headline": "Less frequent rituximab treatment maintains efficacy in MS",
-      "summary": "Patients with relapsing-remitting multiple sclerosis (MS) can be treated with rituximab once a year instead of every six months without a clinically meaningful loss of efficacy, according to a new randomized study from Karolinska Institutet.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
-          "published_at": "2026-12-02T22:00:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-02T22:00:04+00:00",
-      "positivity_score": 53,
-      "positivity_reason": "positive cues: treatment; concrete outcome language",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-frequent-rituximab-treatment-efficacy-ms.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-03T09:30:00.782385+00:00",
-      "edition": "2026-12-03"
     }
   ],
   "archive": {
     "editions": 12,
-    "stories": 56,
+    "stories": 57,
     "newest": "2026-12-03",
     "oldest": "2026-11-19"
   }
