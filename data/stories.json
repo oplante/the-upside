@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T18:30:42.979739+00:00",
+  "generated_at": "2026-12-06T19:01:05.501915+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 33, held for review 257, rejected 892. Carried 105 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 33, held for review 255, rejected 892. Carried 103 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -98,6 +98,32 @@
       "new_today": false,
       "released_at": "2026-12-05T10:30:34.120000+00:00",
       "edition": "2026-12-05"
+    },
+    {
+      "id": "fe88d0aba479a1e8",
+      "headline": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "STAT",
+          "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle",
+          "published_at": "2026-12-04T17:11+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-04T17:11+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-06T12:00:00.543478+00:00",
+      "edition": "2026-12-06"
     },
     {
       "id": "f799b46d6f89496f",
