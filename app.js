@@ -366,6 +366,35 @@ function figureLabelCounts(value, label) {
   return has(figureNouns(words), FIGURE_COUNT_NOUNS);
 }
 
+
+// A stated figure that drops the source's qualifier (e.g. "nearly 280,000
+// trees" shown as "280,000") overstates the count. Hide it. The nowrap
+// figure-value slot cannot show "nearly 280,000 trees" cleanly (6 Dec 2026).
+// Keep in sync with ingest._source_qualifies_figure.
+const FIGURE_SOURCE_QUALIFIER = /(?:no\s+more\s+than|no\s+fewer\s+than|no\s+less\s+than|more\s+than|fewer\s+than|less\s+than|at\s+least|up\s+to|nearly|almost|about|around|approximately|roughly|over|under|some|circa)$/i;
+function sourceQualifiesFigure(value, text) {
+  const val = String(value || "").trim();
+  const hay = String(text || "").replace(/\s+/g, " ");
+  if (!val || !hay) return false;
+  const numbers = val.match(/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g) || [];
+  const needles = [val, ...numbers];
+  const seen = new Set();
+  const qual = /([^\w-]|^)(no\s+more\s+than|no\s+fewer\s+than|no\s+less\s+than|more\s+than|fewer\s+than|less\s+than|at\s+least|up\s+to|nearly|almost|about|around|approximately|roughly|over|under|some|circa)$/i;
+  for (const needle of needles) {
+    const key = String(needle).toLowerCase();
+    if (!needle || seen.has(key)) continue;
+    seen.add(key);
+    const esc = String(needle).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const re = new RegExp(esc, "ig");
+    let m;
+    while ((m = re.exec(hay))) {
+      const pre = hay.slice(0, m.index).replace(/[\s\u00a0]+$/u, "");
+      if (qual.test(pre)) return true;
+    }
+  }
+  return false;
+}
+
 function statedImpact(story) {
   const impact = story.impact;
   if (!impact || typeof impact !== "object") return null;
@@ -381,6 +410,8 @@ function statedImpact(story) {
   if (FIGURE_BARE_VERB_START.has(first.toLowerCase())) return null;
   if (FIGURE_HEDGED_UNIT.test(label)) return null;
   if (!figureLabelCounts(value, label)) return null;
+  const source = [story.headline, story.excerpt, story.scoring_summary, story.summary].filter(Boolean).join(" ");
+  if (sourceQualifiesFigure(value, source)) return null;
   return { value, label };
 }
 

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T10:00:37.248242+00:00",
+  "generated_at": "2026-12-06T10:30:34.911179+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 44, held for review 238, rejected 900. Carried 104 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 31, held for review 238, rejected 912. Carried 104 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "f87a4ea0b8a4b457",
+      "headline": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
+      "summary": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+          "published_at": "2026-12-06T01:30:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-06T01:30:03+00:00",
+      "positivity_score": 54,
+      "positivity_reason": "positive cues: breakthrough",
+      "why_good": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-06T10:30:01.036488+00:00",
+      "edition": "2026-12-06"
+    },
     {
       "id": "d1939e62879f6e1f",
       "headline": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
@@ -119,10 +145,7 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
-      "impact": {
-        "value": "280,000",
-        "label": "trees to kick-start the regeneration"
-      },
+      "impact": null,
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-04T14:17:49.309898+00:00",
@@ -132,10 +155,10 @@
       "id": "a1066ffaaaed97fe",
       "headline": "Watch: World's largest wildlife crossing opens in California",
       "summary": "",
-      "category": "Science",
+      "category": "World",
       "sources": [
         {
-          "name": "BBC Science & Environment",
+          "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
           "published_at": "2026-12-03T20:03:29+00:00"
         }
