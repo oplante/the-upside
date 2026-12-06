@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-06T15:30:11.199775+00:00",
+  "generated_at": "2026-12-06T16:00:34.286334+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-04",
+      "stories": [
+        {
+          "id": "7fb791a2ca657611",
+          "headline": "Trial strengthens case for changing how doctors take prostate biopsies",
+          "link": "https://medicalxpress.com/news/2026-12-trial-case-doctors-prostate-biopsies.html",
+          "category": "Health",
+          "published_at": "2026-12-03T16:00:01+00:00",
+          "summary": "Transperineal prostate biopsies improved detection of cancers likely to require treatment, and no infections occurred among men who underwent the procedure, even without preventive antibiotics, according to a multisite trial led by investigators at Weill Cornell Medicine and NewYork-Presbyterian.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-trial-case-doctors-prostate-biopsies.html",
+              "published_at": "2026-12-03T16:00:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-04T09:30:00.895200+00:00",
+          "edition": "2026-12-04",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-03",
       "stories": [

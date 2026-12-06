@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T15:30:15.198461+00:00",
+  "generated_at": "2026-12-06T16:00:37.800166+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 37, held for review 249, rejected 890. Carried 98 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 38, held for review 252, rejected 895. Carried 107 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -207,38 +207,12 @@
       "new_today": false,
       "released_at": "2026-12-04T10:00:00.878621+00:00",
       "edition": "2026-12-04"
-    },
-    {
-      "id": "7fb791a2ca657611",
-      "headline": "Trial strengthens case for changing how doctors take prostate biopsies",
-      "summary": "Transperineal prostate biopsies improved detection of cancers likely to require treatment, and no infections occurred among men who underwent the procedure, even without preventive antibiotics, according to a multisite trial led by investigators at Weill Cornell Medicine and NewYork-Presbyterian.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-trial-case-doctors-prostate-biopsies.html",
-          "published_at": "2026-12-03T16:00:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-03T16:00:01+00:00",
-      "positivity_score": 53,
-      "positivity_reason": "positive cues: improved, treatment",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-trial-case-doctors-prostate-biopsies.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-04T09:30:00.895200+00:00",
-      "edition": "2026-12-04"
     }
   ],
   "archive": {
-    "editions": 12,
-    "stories": 57,
-    "newest": "2026-12-03",
+    "editions": 13,
+    "stories": 58,
+    "newest": "2026-12-04",
     "oldest": "2026-11-19"
   }
 }
