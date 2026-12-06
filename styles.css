@@ -704,6 +704,29 @@ main {
 
 .feed-end { margin: 32px 0 0; }
 
+/* Auto-load on scroll (6 Dec 2026). The sentinel takes no space; the loading
+   line is plain text under the button, so nothing above it moves. */
+.feed-sentinel { height: 1px; margin-top: -1px; pointer-events: none; }
+.load-status {
+  margin: 12px 0 0;
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.load-status:empty { display: none; }
+/* The new edition fades in (opacity only, 200ms, ease-out). Auto-load only:
+   the button path never animates. Dropped entirely under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .edition-block.is-new,
+  .archive-divider.is-new { transition: opacity 200ms var(--ease-out); }
+  @starting-style {
+    .edition-block.is-new,
+    .archive-divider.is-new { opacity: 0; }
+  }
+}
+
 /* D4 edition bar and short-edition note (20 Nov 2026). */
 .edition-bar { margin: 0 0 20px; font-family: var(--sans, "Instrument Sans", sans-serif); }
 .edition-bar-text { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }

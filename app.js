@@ -69,7 +69,22 @@ const state = {
   archive: null,
   archiveShown: 0,
   archiveError: false,
+  // Auto-load on scroll (6 Dec 2026): one load at a time; the observer exists
+  // only while there is something left to load.
+  loading: false,
+  autoObserver: null,
 };
+
+// Auto-load on scroll (6 Dec 2026, Olivier via PM). A 1px sentinel sits just
+// above the Load more button. When it is within AUTOLOAD_MARGIN of the
+// viewport, the next edition loads through the same path as the button: the
+// 72-hour feed first, then the archive. The button stays as the fallback (no
+// IntersectionObserver, keyboard users, anyone who prefers to press it).
+// Reduced motion keeps auto-load on: loading content is not motion. Only the
+// optional fade-in is motion, and CSS drops it under prefers-reduced-motion.
+// No analytics, no cookies, no storage: same-origin static files only.
+const AUTOLOAD_MARGIN = "600px 0px";
+const LOADING_TEXT = "Loading earlier editions";
 
 // Archived editions (25 Nov 2026, Olivier via PM): after the editions in the
 // 72-hour feed, Load more goes on into older editions from
@@ -804,37 +819,118 @@ function renderLoadMore(editions, shownCount) {
     : `Load more · ${ARCHIVE_DIVIDER}`);
 }
 
-async function loadMore() {
-  const editions = visibleEditions();
-  if (state.editionsShown < editions.length) {
-    state.editionsShown += 1;
-    const added = editions[state.editionsShown - 1];
-    renderFeed();
-    const heading = $(`edition-${slug(added.key) || "latest"}`);
-    if (heading && typeof heading.focus === "function") heading.focus();
-    return;
-  }
-  if (!archiveRemaining() && !state.archiveError) return;
-  if (!state.archive) {
-    try {
-      state.archive = await fetchArchive();
-      state.archiveError = false;
-    } catch {
-      state.archiveError = true;
-      renderFeed();
-      return;
+// Is there another edition to load? For auto-load a failed archive fetch
+// does not count (the button offers "try again"; no retry loop on scroll).
+function nextEditionAvailable(forAuto = false) {
+  if (!state.data) return false;
+  if (state.editionsShown < visibleEditions().length) return true;
+  if (state.archiveError) return !forAuto;
+  return archiveRemaining();
+}
+
+function setLoadingState(on) {
+  state.loading = on;
+  const status = $("load-status");
+  if (status) status.textContent = on ? LOADING_TEXT : "";
+  const btn = $("load-more");
+  if (btn && typeof btn.setAttribute === "function") btn.setAttribute("aria-busy", on ? "true" : "false");
+}
+
+// Marks the freshly added edition so CSS may fade it in (auto-load only; a
+// keyboard-initiated Load more never animates).
+function markNew(html) {
+  return html.replace(/<section class="edition-block|<div class="archive-divider/g, (m) => `${m} is-new`);
+}
+
+// The one path for Load more and auto-load: the next edition in the 72-hour
+// feed, then the archive. opts.auto = triggered by the sentinel: it never
+// moves focus and adds the new edition without rebuilding the feed, so a
+// reader tabbing through cards keeps their place. The button path keeps the
+// full render and moves focus to the heading it added.
+// Returns true when an edition was added. A load already in flight is ignored.
+async function loadNextEdition(opts = {}) {
+  const auto = Boolean(opts.auto);
+  if (state.loading) return false;
+  if (auto && !nextEditionAvailable(true)) return false;
+  setLoadingState(true);
+  try {
+    const editions = visibleEditions();
+    if (state.editionsShown < editions.length) {
+      state.editionsShown += 1;
+      const added = editions[state.editionsShown - 1];
+      renderFeed(auto ? markNew(editionSectionHtml(added, state.editionsShown - 1, editions.length)) : undefined);
+      if (!auto) focusHeading($(`edition-${slug(added.key) || "latest"}`));
+      return true;
     }
+    if (!archiveRemaining() && !state.archiveError) return false;
+    if (!state.archive) {
+      try {
+        state.archive = await fetchArchive();
+        state.archiveError = false;
+      } catch {
+        state.archiveError = true;
+        renderFeed();
+        return false;
+      }
+    }
+    const archived = archiveEditions();
+    if (state.archiveShown >= archived.length) {
+      renderFeed();
+      return false;
+    }
+    state.archiveShown += 1;
+    const added = archived[state.archiveShown - 1];
+    let fragment;
+    if (auto) {
+      fragment = archiveSectionHtml(added);
+      if (state.archiveShown === 1) {
+        fragment = archiveHtml().split('<section class="edition-block')[0] + fragment;
+      }
+      fragment = markNew(fragment);
+    }
+    renderFeed(fragment);
+    if (!auto) focusHeading($(archiveHeadingId(added.key)));
+    return true;
+  } finally {
+    setLoadingState(false);
   }
-  const archived = archiveEditions();
-  if (state.archiveShown >= archived.length) {
-    renderFeed();
+}
+
+function focusHeading(heading) {
+  if (heading && typeof heading.focus === "function") heading.focus();
+}
+
+// Load more button.
+function loadMore() {
+  return loadNextEdition({ auto: false });
+}
+
+function disconnectAutoLoad() {
+  if (state.autoObserver) {
+    state.autoObserver.disconnect();
+    state.autoObserver = null;
+  }
+}
+
+function onSentinel(entries) {
+  if (entries.some((e) => e.isIntersecting)) loadNextEdition({ auto: true });
+}
+
+// Arm the sentinel while there is more to load; disconnect at the end.
+// Re-observing makes the observer report the current state again, so a
+// short page keeps loading until the sentinel is far enough away.
+function syncAutoLoad() {
+  const sentinel = $("feed-sentinel");
+  if (typeof IntersectionObserver !== "function" || !sentinel) return; // button only
+  if (!state.data || state.data.is_sample || !nextEditionAvailable(true)) {
+    disconnectAutoLoad();
     return;
   }
-  state.archiveShown += 1;
-  const added = archived[state.archiveShown - 1];
-  renderFeed();
-  const heading = $(archiveHeadingId(added.key));
-  if (heading && typeof heading.focus === "function") heading.focus();
+  if (!state.autoObserver) {
+    state.autoObserver = new IntersectionObserver(onSentinel, { rootMargin: AUTOLOAD_MARGIN });
+  }
+  state.autoObserver.unobserve(sentinel);
+  state.autoObserver.observe(sentinel);
 }
 
 function visibleStories() {
@@ -843,7 +939,7 @@ function visibleStories() {
   return all.filter((s) => s.category === state.category);
 }
 
-function renderFeed() {
+function renderFeed(appendHtml) {
   const feed = $("feed");
   const empty = $("empty");
   const status = $("status");
@@ -876,7 +972,13 @@ function renderFeed() {
     }
   } else {
     empty.hidden = true;
-    feed.innerHTML = shownEditions.map((e, i) => editionSectionHtml(e, i, editions.length)).join("") + archiveHtml();
+    if (appendHtml && typeof feed.insertAdjacentHTML === "function") {
+      // Auto-load: add only the new edition; the cards already on the page
+      // (and any focused link) are left untouched.
+      feed.insertAdjacentHTML("beforeend", appendHtml);
+    } else {
+      feed.innerHTML = shownEditions.map((e, i) => editionSectionHtml(e, i, editions.length)).join("") + archiveHtml();
+    }
   }
   renderEditionBar(data);
   renderLoadMore(editions, shownEditions.length);
@@ -887,6 +989,7 @@ function renderFeed() {
     state.category === "All" ? "all categories" : state.category
   }`;
   bindThumbFallbacks(feed);
+  syncAutoLoad();
 }
 
 // "Today's edition · updated 3:30 PM", in the reader's own time zone.
