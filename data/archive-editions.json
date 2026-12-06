@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-06T16:30:33.036840+00:00",
+  "generated_at": "2026-12-06T18:30:39.913331+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-04",
       "stories": [
+        {
+          "id": "5d61e94ca5a7825e",
+          "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+          "link": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+          "category": "Business",
+          "published_at": "2026-12-03T17:18:02+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+              "published_at": "2026-12-03T17:18:02+00:00"
+            },
+            {
+              "name": "Fast Company",
+              "url": "https://www.fastcompany.com/91652424/jobs-layoffs-economy-consumer",
+              "published_at": "2026-12-03T18:00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-04T10:00:00.878621+00:00",
+          "edition": "2026-12-04",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7fb791a2ca657611",
           "headline": "Trial strengthens case for changing how doctors take prostate biopsies",
@@ -86,6 +111,31 @@
             }
           ],
           "released_at": "2026-12-03T10:00:00.414956+00:00",
+          "edition": "2026-12-03",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "3532ffa9b2c8aa11",
+          "headline": "NASA Launches Foundation Model to Support Medical Research",
+          "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+          "category": "Science",
+          "published_at": "2026-12-01T20:00:48+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+              "published_at": "2026-12-01T20:00:48+00:00"
+            },
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+              "published_at": "2026-12-02T16:40:22+00:00"
+            }
+          ],
+          "released_at": "2026-12-03T09:30:00.782385+00:00",
           "edition": "2026-12-03",
           "new_today": false,
           "archived": true
