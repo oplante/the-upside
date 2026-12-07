@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T20:33:47.643831+00:00",
+  "generated_at": "2026-12-07T06:29:07.192768+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 31, held for review 253, rejected 890. Carried 97 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 31, held for review 250, rejected 900. Carried 100 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-06T10:30:01.036488+00:00",
       "edition": "2026-12-06"
     },
