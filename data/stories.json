@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T10:30:35.603651+00:00",
+  "generated_at": "2026-12-07T12:32:49.554071+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 38, held for review 258, rejected 888. Carried 105 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 39, held for review 257, rejected 882. Carried 99 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -150,37 +150,11 @@
       "new_today": false,
       "released_at": "2026-12-04T17:30:00.466230+00:00",
       "edition": "2026-12-04"
-    },
-    {
-      "id": "ec20d4607d2aae07",
-      "headline": "Endangered birds thrive as nature boosts decades-long New Zealand reforestation project",
-      "summary": "Decades after volunteers planted nearly 280,000 trees to kick-start the regeneration of an island sanctuary, nature has stepped in to help finish the job, creating a towering forest canopy where an endangered bird now thrives.",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
-          "published_at": "2026-12-04T12:10:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-04T12:10:04+00:00",
-      "positivity_score": 67,
-      "positivity_reason": "positive cues: reforestation, volunteers, endangered; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-04T14:17:49.309898+00:00",
-      "edition": "2026-12-04"
     }
   ],
   "archive": {
     "editions": 13,
-    "stories": 61,
+    "stories": 62,
     "newest": "2026-12-04",
     "oldest": "2026-11-19"
   }

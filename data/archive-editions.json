@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-07T10:30:32.151545+00:00",
+  "generated_at": "2026-12-07T12:32:46.215764+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-04",
       "stories": [
+        {
+          "id": "ec20d4607d2aae07",
+          "headline": "Endangered birds thrive as nature boosts decades-long New Zealand reforestation project",
+          "link": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
+          "category": "Environment",
+          "published_at": "2026-12-04T12:10:04+00:00",
+          "summary": "Decades after volunteers planted nearly 280,000 trees to kick-start the regeneration of an island sanctuary, nature has stepped in to help finish the job, creating a towering forest canopy where an endangered bird now thrives.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-endangered-birds-nature-boosts-decades.html",
+              "published_at": "2026-12-04T12:10:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-04T14:17:49.309898+00:00",
+          "edition": "2026-12-04",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a1066ffaaaed97fe",
           "headline": "Watch: World's largest wildlife crossing opens in California",
