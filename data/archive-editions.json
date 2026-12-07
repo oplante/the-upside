@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-07T14:32:44.463437+00:00",
+  "generated_at": "2026-12-07T15:55:09.793112+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-04",
       "stories": [
+        {
+          "id": "f799b46d6f89496f",
+          "headline": "Mapping the human subcortex: A new 3D atlas charts the 'deep sea' of the brain",
+          "link": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
+          "category": "Health",
+          "published_at": "2026-12-04T14:40:13+00:00",
+          "summary": "An international research team has developed a 3D atlas of the subcortex.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
+              "published_at": "2026-12-04T14:40:13+00:00"
+            }
+          ],
+          "released_at": "2026-12-04T17:30:00.466230+00:00",
+          "edition": "2026-12-04",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ec20d4607d2aae07",
           "headline": "Endangered birds thrive as nature boosts decades-long New Zealand reforestation project",

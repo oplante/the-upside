@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T14:32:47.989888+00:00",
+  "generated_at": "2026-12-07T15:55:13.624534+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 40, held for review 260, rejected 883. Carried 103 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 40, held for review 254, rejected 886. Carried 102 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -124,37 +124,11 @@
       "new_today": false,
       "released_at": "2026-12-06T12:00:00.543478+00:00",
       "edition": "2026-12-06"
-    },
-    {
-      "id": "f799b46d6f89496f",
-      "headline": "Mapping the human subcortex: A new 3D atlas charts the 'deep sea' of the brain",
-      "summary": "An international research team has developed a 3D atlas of the subcortex.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
-          "published_at": "2026-12-04T14:40:13+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-04T14:40:13+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "positive cues: opens; fact-check pass",
-      "why_good": "An international research team has developed a 3D atlas of the subcortex.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-human-subcortex-3d-atlas-deep.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-04T17:30:00.466230+00:00",
-      "edition": "2026-12-04"
     }
   ],
   "archive": {
     "editions": 13,
-    "stories": 62,
+    "stories": 63,
     "newest": "2026-12-04",
     "oldest": "2026-11-19"
   }
