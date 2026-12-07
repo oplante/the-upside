@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-07T18:19:03.373831+00:00",
+  "generated_at": "2026-12-07T18:34:36.138980+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-06",
+      "stories": [
+        {
+          "id": "fe88d0aba479a1e8",
+          "headline": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+          "link": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle",
+          "category": "World",
+          "published_at": "2026-12-04T17:11+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "STAT",
+              "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle",
+              "published_at": "2026-12-04T17:11+00:00"
+            }
+          ],
+          "released_at": "2026-12-06T12:00:00.543478+00:00",
+          "edition": "2026-12-06",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-05",
       "stories": [
