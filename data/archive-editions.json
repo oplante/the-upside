@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-07T16:32:47.240669+00:00",
+  "generated_at": "2026-12-07T18:19:03.373831+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-05",
+      "stories": [
+        {
+          "id": "064ebdee2d2fa922",
+          "headline": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",
+          "link": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+          "category": "Tech",
+          "published_at": "2026-12-04T18:00:04+00:00",
+          "summary": "Low-dose computed tomography (CT) scans read first by artificial intelligence (AI) detected lung cancer in about 1 in 50 people who had smoked fewer than 100 cigarettes in their lifetime and had a parent, sibling or child with lung cancer.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-ai-ct-screening-early-lung.html",
+              "published_at": "2026-12-04T18:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-05T10:30:34.120000+00:00",
+          "edition": "2026-12-05",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-04",
       "stories": [
