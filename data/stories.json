@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T20:33:42.787734+00:00",
+  "generated_at": "2026-12-08T21:00:38.606622+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 62, held for review 324, rejected 851. Carried 163 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 54. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 46, held for review 316, rejected 882. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,245 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "2211009dc13648c7",
+      "headline": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
+      "summary": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+          "published_at": "2026-12-08T19:00:09+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T19:00:09+00:00",
+      "positivity_score": 58,
+      "positivity_reason": "positive cues: study finds; concrete outcome language",
+      "why_good": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "0e4396f0a9f621d0",
+      "headline": "New civil judge court opens in Kotkhai",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Hindustan Times Cities",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
+          "published_at": "2026-12-08T07:51+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T07:51+05:30",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "2c4e21a877b7ed1b",
+      "headline": "Florida mangroves account for over $14 billion in home asset value, new study finds",
+      "summary": "The way economics professor Galina Hale sees it, we know how to solve climate change.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
+          "published_at": "2026-12-07T20:00:25+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T20:00:25+00:00",
+      "positivity_score": 63,
+      "positivity_reason": "positive cues: study finds, solution; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "af50512931212c25",
+      "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Stuff NZ",
+          "url": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
+          "published_at": "2026-12-07T19:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T19:24+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "285cd34107e2d65a",
+      "headline": "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop",
+      "summary": "When potholes and cracks made a local road impassable for a Texas woman, neighbors paid $20,000 out of their own pockets to turn a dream most parents take for granted into a reality.",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
+          "published_at": "2026-12-07T18:32:32+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T18:32:32+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "solutions-focused source; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "943e664584cf3be2",
+      "headline": "She\u2019s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She\u2019s CNN\u2019s Hero of the Year",
+      "summary": "Shocked by the number of feral cats in her new neighborhood, one San Bernardino resident started a nonprofit that has since put 2,000 of them in homes.",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+          "published_at": "2026-12-07T17:30:27+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T17:30:27+00:00",
+      "positivity_score": 62,
+      "positivity_reason": "solutions-focused source; concrete outcome language; stated figure from the source",
+      "why_good": "Jaina Spagis and Cats of San Bernardino have helped, rehabbed, and found homes for more than 2,000 cats.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "0c4e56bd92105ad3",
+      "headline": "Otters make 'remarkable' return to rivers after 50 years",
+      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+          "published_at": "2026-12-07T06:30:24+00:00"
+        },
+        {
+          "name": "BBC Science & Environment",
+          "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
+          "published_at": "2026-12-07T10:51:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T06:30:24+00:00",
+      "positivity_score": 62,
+      "positivity_reason": "positive cues: conservation, recovery; multiple outcome cues; improvement framing of a grim topic",
+      "why_good": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "75c32082ac776be0",
+      "headline": "Rare relics, local connections: What to see when the Four Classics exhibition opens on Dec 8",
+      "summary": "",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "Straits Times Singapore",
+          "url": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
+          "published_at": "2026-12-07T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-07T00:00+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
+    {
+      "id": "1b51fbd752ff777a",
+      "headline": "Town hall clock hands return after restoration",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "BBC Tees",
+          "url": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
+          "published_at": "2026-12-06T14:23+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-06T14:23+00:00",
+      "positivity_score": 54,
+      "positivity_reason": "positive cues: restoration; improvement framing of a grim topic; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-08T21:00:00.331644+00:00",
+      "edition": "2026-12-08"
+    },
     {
       "id": "f87a4ea0b8a4b457",
       "headline": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
