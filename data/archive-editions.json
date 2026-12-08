@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:30:58.915718+00:00",
+  "generated_at": "2026-12-08T06:32:26.708238+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-05",
       "stories": [
+        {
+          "id": "d1939e62879f6e1f",
+          "headline": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
+          "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+          "category": "Community",
+          "published_at": "2026-12-04T21:07:00+00:00",
+          "summary": "To date, the nonprofit has generated 7.6 million kilowatt-hours of clean energy.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good Good Good",
+              "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
+              "published_at": "2026-12-04T21:07:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-05T10:30:34.120000+00:00",
+          "edition": "2026-12-05",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "064ebdee2d2fa922",
           "headline": "AI-assisted CT screening finds early lung cancers in high-risk never-smokers",

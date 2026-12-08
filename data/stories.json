@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T20:31:02.462184+00:00",
+  "generated_at": "2026-12-08T06:32:30.311515+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 46, held for review 265, rejected 871. Carried 102 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 36. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 56, held for review 264, rejected 878. Carried 118 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 46. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -46,37 +46,11 @@
       "new_today": false,
       "released_at": "2026-12-06T10:30:01.036488+00:00",
       "edition": "2026-12-06"
-    },
-    {
-      "id": "d1939e62879f6e1f",
-      "headline": "Jewish nonprofit helps synagogues across six states go solar ahead of Hanukkah",
-      "summary": "To date, the nonprofit has generated 7.6 million kilowatt-hours of clean energy.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Good Good Good",
-          "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-          "published_at": "2026-12-04T21:07:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-04T21:07:00+00:00",
-      "positivity_score": 58,
-      "positivity_reason": "solutions-focused source; positive cues: clean energy, solar",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-05T10:30:34.120000+00:00",
-      "edition": "2026-12-05"
     }
   ],
   "archive": {
     "editions": 15,
-    "stories": 65,
+    "stories": 66,
     "newest": "2026-12-06",
     "oldest": "2026-11-19"
   }
