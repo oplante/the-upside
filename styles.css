@@ -759,6 +759,9 @@ main {
   text-wrap: balance;
 }
 .feed-end-mark { display: block; margin: 0 auto 10px; color: var(--accent); }
+/* End note: heading "You're up to date." and a second line (8 Dec 2026, PM). */
+.feed-end-heading, .feed-end-line { display: block; }
+.feed-end-line { margin-top: 6px; font-family: var(--sans); font-size: 16px; line-height: 1.4; color: var(--muted); }
 
 /* ---------- Footer ---------- */
 .method {

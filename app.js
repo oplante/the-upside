@@ -63,7 +63,7 @@ const state = {
   data: null,
   category: "All",
   visible: PAGE_SIZE,
-  editionsShown: 1,
+  editionsShown: 2,
   // Archived editions (25 Nov 2026): fetched only when Load more gets past
   // the 72-hour feed. archiveShown = archived editions on the page.
   archive: null,
@@ -84,6 +84,9 @@ const state = {
 // optional fade-in is motion, and CSS drops it under prefers-reduced-motion.
 // No analytics, no cookies, no storage: same-origin static files only.
 const AUTOLOAD_MARGIN = "600px 0px";
+// Editions shown when the page opens (and after a category change): 2
+// (8 Dec 2026, PM). Auto-load adds more on scroll.
+const OPEN_EDITIONS = 2;
 const LOADING_TEXT = "Loading earlier editions";
 
 // Archived editions (25 Nov 2026, Olivier via PM): after the editions in the
@@ -177,7 +180,7 @@ function setCategory(category, push) {
   state.category = category;
   state.archiveShown = 0;
   state.visible = PAGE_SIZE;
-  state.editionsShown = 1;
+  state.editionsShown = OPEN_EDITIONS;
   if (push) {
     const url = new URL(window.location.href);
     if (category === "All") url.searchParams.delete("category");
@@ -270,7 +273,7 @@ function ensureNonEmptyCategory() {
   if (!isEmptyCategory(state.category)) return false;
   state.category = "All";
   state.visible = PAGE_SIZE;
-  state.editionsShown = 1;
+  state.editionsShown = OPEN_EDITIONS;
   state.archiveShown = 0;
   const url = new URL(window.location.href);
   url.searchParams.delete("category");
@@ -949,7 +952,7 @@ function renderFeed(appendHtml) {
 
   if (ensureNonEmptyCategory()) renderFilters();
   const editions = visibleEditions();
-  state.editionsShown = Math.max(1, Math.min(state.editionsShown, editions.length || 1));
+  state.editionsShown = Math.max(Math.min(OPEN_EDITIONS, editions.length || 1), Math.min(state.editionsShown, editions.length || 1));
   const shownEditions = editions.slice(0, state.editionsShown);
   const archivedShown = state.archiveShown ? archiveEditions().slice(0, state.archiveShown) : [];
   const shownCount = shownEditions.reduce((n, e) => n + e.stories.length, 0) +
@@ -1111,6 +1114,15 @@ function placeSignups(feed, hasStories, atEnd) {
   if (end) end.hidden = !hasStories;
   const note = $("feed-end-note");
   if (note) note.hidden = !(hasStories && atEnd);
+  // End-of-archive line (8 Dec 2026, PM): only when archived editions were
+  // shown. With no archive (or none for this category) the note keeps
+  // "Next edition tomorrow."
+  const line = $("feed-end-line");
+  if (line) {
+    line.textContent = state.archiveShown > 0
+      ? "You've reached the start of the archive. New stories arrive through the day."
+      : "Next edition tomorrow.";
+  }
 }
 
 function bindThumbFallbacks(root) {
@@ -1179,7 +1191,7 @@ async function init() {
 window.addEventListener("popstate", () => {
   state.category = currentCategoryFromUrl();
   state.visible = PAGE_SIZE;
-  state.editionsShown = 1;
+  state.editionsShown = OPEN_EDITIONS;
   state.archiveShown = 0;
   ensureNonEmptyCategory();
   renderFilters();
