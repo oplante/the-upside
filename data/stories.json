@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T17:07:42.583594+00:00",
+  "generated_at": "2026-12-09T18:17:48.477898+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 45, held for review 337, rejected 886. Carried 195 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1069 headlines. Accepted 39, held for review 335, rejected 893. Carried 198 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "89f5a9702f335d97",
+      "headline": "In Brazil, restoration projects helps communities lead on conservation",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
+          "published_at": "2026-12-09T14:00:39+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-09T14:00:39+00:00",
+      "positivity_score": 65,
+      "positivity_reason": "positive cues: restoration, conservation; multiple outcome cues; improvement framing of a grim topic; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-09T18:17:12.375549+00:00",
+      "edition": "2026-12-09"
+    },
     {
       "id": "1f9afaeb1f3e8762",
       "headline": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
