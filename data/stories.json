@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T00:45:37.248488+00:00",
+  "generated_at": "2026-12-09T06:36:55.123345+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 34, held for review 313, rejected 894. Carried 164 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 36, held for review 314, rejected 901. Carried 174 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -337,38 +337,12 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "f87a4ea0b8a4b457",
-      "headline": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
-      "summary": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
-          "published_at": "2026-12-06T01:30:03+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-06T01:30:03+00:00",
-      "positivity_score": 54,
-      "positivity_reason": "positive cues: breakthrough",
-      "why_good": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-06T10:30:01.036488+00:00",
-      "edition": "2026-12-06"
     }
   ],
   "archive": {
-    "editions": 15,
-    "stories": 66,
-    "newest": "2026-12-06",
+    "editions": 16,
+    "stories": 69,
+    "newest": "2026-12-08",
     "oldest": "2026-11-19"
   }
 }

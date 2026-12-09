@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-09T00:45:33.978030+00:00",
+  "generated_at": "2026-12-09T06:36:51.934771+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-08",
+      "stories": [
+        {
+          "id": "5795348bf1a0f168",
+          "headline": "Malaysia opens 626m elevated walkway connecting two historic KL landmarks",
+          "link": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
+          "category": "World",
+          "published_at": "2026-12-06T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Straits Times Asia",
+              "url": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
+              "published_at": "2026-12-06T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "ced487e2ef3eecb8",
+          "headline": "Memphis Art Museum / Herzog & de Meuron + archimania",
+          "link": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
+          "category": "Culture",
+          "published_at": "2026-12-06T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ArchDaily",
+              "url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
+              "published_at": "2026-12-06T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-06",
       "stories": [
+        {
+          "id": "f87a4ea0b8a4b457",
+          "headline": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
+          "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+          "category": "Health",
+          "published_at": "2026-12-06T01:30:03+00:00",
+          "summary": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+              "published_at": "2026-12-06T01:30:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-06T10:30:01.036488+00:00",
+          "edition": "2026-12-06",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "fe88d0aba479a1e8",
           "headline": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
