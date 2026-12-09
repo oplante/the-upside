@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T23:34:58.957678+00:00",
+  "generated_at": "2026-12-09T00:45:37.248488+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 37, held for review 314, rejected 882. Carried 156 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 34, held for review 313, rejected 894. Carried 164 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
     },
@@ -95,7 +95,7 @@
       "link": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-08T22:17:00.622395+00:00",
       "edition": "2026-12-08"
     },
@@ -363,58 +363,6 @@
       "new_today": false,
       "released_at": "2026-12-06T10:30:01.036488+00:00",
       "edition": "2026-12-06"
-    },
-    {
-      "id": "5795348bf1a0f168",
-      "headline": "Malaysia opens 626m elevated walkway connecting two historic KL landmarks",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Straits Times Asia",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
-          "published_at": "2026-12-06T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-06T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T22:17:00.622395+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "ced487e2ef3eecb8",
-      "headline": "Memphis Art Museum / Herzog & de Meuron + archimania",
-      "summary": "",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "ArchDaily",
-          "url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
-          "published_at": "2026-12-06T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-06T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T22:17:00.622395+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
