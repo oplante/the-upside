@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T14:13:10.690027+00:00",
+  "generated_at": "2026-12-09T14:32:48.817207+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 42, held for review 331, rejected 896. Carried 191 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 41, held for review 323, rejected 909. Carried 194 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -496,37 +496,11 @@
       "new_today": false,
       "released_at": "2026-12-08T22:17:00.622395+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "1b51fbd752ff777a",
-      "headline": "Town hall clock hands return after restoration",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "BBC Tees",
-          "url": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
-          "published_at": "2026-12-06T14:23+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-06T14:23+00:00",
-      "positivity_score": 54,
-      "positivity_reason": "positive cues: restoration; improvement framing of a grim topic; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
     "editions": 16,
-    "stories": 69,
+    "stories": 70,
     "newest": "2026-12-08",
     "oldest": "2026-11-19"
   }

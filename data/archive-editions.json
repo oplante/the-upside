@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-09T14:13:07.375463+00:00",
+  "generated_at": "2026-12-09T14:32:45.501608+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "1b51fbd752ff777a",
+          "headline": "Town hall clock hands return after restoration",
+          "link": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
+          "category": "Community",
+          "published_at": "2026-12-06T14:23+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Tees",
+              "url": "https://www.bbc.co.uk/news/articles/c804w34g3p9lo",
+              "published_at": "2026-12-06T14:23+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "5795348bf1a0f168",
           "headline": "Malaysia opens 626m elevated walkway connecting two historic KL landmarks",
