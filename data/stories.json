@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T11:30:33.981644+00:00",
+  "generated_at": "2026-12-09T12:24:32.801539+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 39, held for review 319, rejected 906. Carried 186 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 39, held for review 327, rejected 897. Carried 185 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -157,7 +157,7 @@
     {
       "id": "ade54cc3cdfbf7a0",
       "headline": "Corcept gains EC marketing approval for relacorilant combo therapy",
-      "summary": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics’ Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
+      "summary": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
       "category": "Health",
       "sources": [
         {
@@ -170,7 +170,7 @@
       "published_at": "2026-12-08T10:02+00:00",
       "positivity_score": 39,
       "positivity_reason": "positive cues: therapy; fact-check pass",
-      "why_good": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics’ Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
+      "why_good": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
@@ -390,7 +390,7 @@
     },
     {
       "id": "943e664584cf3be2",
-      "headline": "She’s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She’s CNN’s Hero of the Year",
+      "headline": "She\u2019s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She\u2019s CNN\u2019s Hero of the Year",
       "summary": "Shocked by the number of feral cats in her new neighborhood, one San Bernardino resident started a nonprofit that has since put 2,000 of them in homes.",
       "category": "Community",
       "sources": [
