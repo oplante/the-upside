@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T08:13:18.499894+00:00",
+  "generated_at": "2026-12-09T08:32:49.067828+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 36, held for review 314, rejected 905. Carried 178 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 38, held for review 315, rejected 906. Carried 182 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -46,6 +46,113 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
+    },
+    {
+      "id": "7f1616c6a6f376dc",
+      "headline": "Crac-King praise for Aardman Animation founders",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC Bristol",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
+          "published_at": "2026-12-08T17:25+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T17:25+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-09T08:30:08.403658+00:00",
+      "edition": "2026-12-09"
+    },
+    {
+      "id": "fd1c17f1bbe9720a",
+      "headline": "Indian writers Anuj Chopra, Sonia Faleiro win $40,000 Whiting Nonfiction Grant for Works in Progress",
+      "summary": "Chopra and Faleiro are among the ten writers who were awarded the grant this year.",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Scroll.in",
+          "url": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
+          "published_at": "2026-12-08T14:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T14:30+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "positive cues: progress, works; stated figure from the source; fact-check pass",
+      "why_good": "Chopra and Faleiro are among the ten writers who were awarded the grant this year.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
+      "impact": {
+        "value": "$40,000",
+        "label": "Whiting Nonfiction Grant for Works"
+      },
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-09T08:30:08.403658+00:00",
+      "edition": "2026-12-09"
+    },
+    {
+      "id": "3c9befd0c254d0a9",
+      "headline": "More than 6,000 toys donated to Christmas appeal",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC England",
+          "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+          "published_at": "2026-12-08T12:32+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T12:32+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: donated; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-09T08:30:08.403658+00:00",
+      "edition": "2026-12-09"
+    },
+    {
+      "id": "ade54cc3cdfbf7a0",
+      "headline": "Corcept gains EC marketing approval for relacorilant combo therapy",
+      "summary": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Pharmaceutical Technology",
+          "url": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
+          "published_at": "2026-12-08T10:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T10:02+00:00",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: therapy; fact-check pass",
+      "why_good": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-09T08:30:08.403658+00:00",
+      "edition": "2026-12-09"
     },
     {
       "id": "0e4396f0a9f621d0",
@@ -98,6 +205,32 @@
       "new_today": false,
       "released_at": "2026-12-08T22:17:00.622395+00:00",
       "edition": "2026-12-08"
+    },
+    {
+      "id": "7a1994420e414c1a",
+      "headline": "Centenarians at Dublin nursing home celebrate milestones",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "RTE News",
+          "url": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
+          "published_at": "2026-12-08T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T00:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-09T08:30:08.403658+00:00",
+      "edition": "2026-12-09"
     },
     {
       "id": "2c4e21a877b7ed1b",
