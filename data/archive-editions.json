@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-10T18:49:52.122087+00:00",
+  "generated_at": "2026-12-10T20:26:29.703097+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-09",
+      "stories": [
+        {
+          "id": "9de48263f19b89fe",
+          "headline": "Portable Flamingo microscope captures living tissue in 3D at a fraction of commercial systems' cost",
+          "link": "https://phys.org/news/2026-12-portable-flamingo-microscope-captures-tissue.html",
+          "category": "Science",
+          "published_at": "2026-12-07T19:40:02+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-portable-flamingo-microscope-captures-tissue.html",
+              "published_at": "2026-12-07T19:40:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T11:30:00.558696+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "2c4e21a877b7ed1b",
+          "headline": "Florida mangroves account for over $14 billion in home asset value, new study finds",
+          "link": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
+          "category": "Science",
+          "published_at": "2026-12-07T20:00:25+00:00",
+          "summary": "The way economics professor Galina Hale sees it, we know how to solve climate change.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
+              "published_at": "2026-12-07T20:00:25+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "50f4655bd1d13745",
+          "headline": "World's oldest known incense burned nearly 7,000 years ago",
+          "link": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
+          "category": "Science",
+          "published_at": "2026-12-07T20:00:15+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
+              "published_at": "2026-12-07T20:00:15+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "285cd34107e2d65a",
           "headline": "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:49:55.642367+00:00",
+  "generated_at": "2026-12-10T20:26:34.007244+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 44, held for review 362, rejected 897. Carried 223 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 45, held for review 358, rejected 902. Carried 224 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -413,116 +413,12 @@
       "new_today": false,
       "released_at": "2026-12-09T08:30:08.403658+00:00",
       "edition": "2026-12-09"
-    },
-    {
-      "id": "2c4e21a877b7ed1b",
-      "headline": "Florida mangroves account for over $14 billion in home asset value, new study finds",
-      "summary": "The way economics professor Galina Hale sees it, we know how to solve climate change.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
-          "published_at": "2026-12-07T20:00:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T20:00:25+00:00",
-      "positivity_score": 63,
-      "positivity_reason": "positive cues: study finds, solution; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-florida-mangroves-account-billion-home.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "50f4655bd1d13745",
-      "headline": "World's oldest known incense burned nearly 7,000 years ago",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
-          "published_at": "2026-12-07T20:00:15+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T20:00:15+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "concrete outcome language; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-world-oldest-incense-years.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T22:17:00.622395+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "9de48263f19b89fe",
-      "headline": "Portable Flamingo microscope captures living tissue in 3D at a fraction of commercial systems' cost",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-portable-flamingo-microscope-captures-tissue.html",
-          "published_at": "2026-12-07T19:40:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T19:40:02+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "positive cues: affordable; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-portable-flamingo-microscope-captures-tissue.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T11:30:00.558696+00:00",
-      "edition": "2026-12-09"
-    },
-    {
-      "id": "af50512931212c25",
-      "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Stuff NZ",
-          "url": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
-          "published_at": "2026-12-07T19:24+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T19:24+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
-    "editions": 16,
-    "stories": 75,
-    "newest": "2026-12-08",
+    "editions": 17,
+    "stories": 78,
+    "newest": "2026-12-09",
     "oldest": "2026-11-19"
   }
 }
