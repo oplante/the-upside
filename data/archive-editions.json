@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-10T17:14:05.751683+00:00",
+  "generated_at": "2026-12-10T18:11:00.758427+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "943e664584cf3be2",
+          "headline": "She’s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She’s CNN’s Hero of the Year",
+          "link": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+          "category": "Community",
+          "published_at": "2026-12-07T17:30:27+00:00",
+          "summary": "Shocked by the number of feral cats in her new neighborhood, one San Bernardino resident started a nonprofit that has since put 2,000 of them in homes.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+              "published_at": "2026-12-07T17:30:27+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "0c4e56bd92105ad3",
           "headline": "Otters make 'remarkable' return to rivers after 50 years",
