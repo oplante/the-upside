@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T07:30:47.472461+00:00",
+  "generated_at": "2026-12-10T08:22:00.986595+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 49, held for review 375, rejected 887. Carried 231 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 40, held for review 367, rejected 902. Carried 229 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,84 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "72a9bcb4982c3be3",
+      "headline": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+          "published_at": "2026-12-10T01:00:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-10T01:00:04+00:00",
+      "positivity_score": 49,
+      "positivity_reason": "positive cues: graduated; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-10T08:21:00.317640+00:00",
+      "edition": "2026-12-10"
+    },
+    {
+      "id": "b3bf38a8f14a5762",
+      "headline": "Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
+          "published_at": "2026-12-09T22:10:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-09T22:10:08+00:00",
+      "positivity_score": 60,
+      "positivity_reason": "positive cues: study finds, protection, treatment; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-10T08:21:00.317640+00:00",
+      "edition": "2026-12-10"
+    },
+    {
+      "id": "54284a827f5f5b7b",
+      "headline": "NASA\u2019s Chandra Confirms Record-Breaking Black Hole Pair",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+          "published_at": "2026-12-09T19:46:11+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-09T19:46:11+00:00",
+      "positivity_score": 49,
+      "positivity_reason": "positive cues: record-breaking; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-10T08:21:00.317640+00:00",
+      "edition": "2026-12-10"
+    },
     {
       "id": "b0f6e78ec7393798",
       "headline": "In Brazil, restoration projects help communities lead on conservation",
@@ -124,6 +202,32 @@
       "new_today": false,
       "released_at": "2026-12-09T08:30:08.403658+00:00",
       "edition": "2026-12-09"
+    },
+    {
+      "id": "42531fafbdfc60c8",
+      "headline": "Rome opens ruins of gladiator training school to the public after \u20ac3.5m restoration",
+      "summary": "Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after restoration.",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "The Guardian Culture",
+          "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+          "published_at": "2026-12-08T16:56:29+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-08T16:56:29+00:00",
+      "positivity_score": 76,
+      "positivity_reason": "positive cues: restoration, opened, opens; improvement framing of a grim topic; concrete outcome language; stated figure from the source",
+      "why_good": "Built during the reign of the emperor Domitian (AD81-96), Ludus Magnus was the largest gladiatorial school in the ancient city.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-10T08:21:00.317640+00:00",
+      "edition": "2026-12-10"
     },
     {
       "id": "fd1c17f1bbe9720a",
