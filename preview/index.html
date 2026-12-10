@@ -22,6 +22,24 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
 </head>
 <body id="top">
+  <!-- Install banner (preview only). Hidden until install.js decides this
+       browser can add the site to the home screen. -->
+  <aside class="install-banner" id="install-banner" aria-label="Add to home screen" hidden>
+    <svg class="install-mark" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+      <path d="M4 27c9-5 19-5 28 0" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    </svg>
+    <p class="install-text">
+      <span class="install-lead">Add The Upside to your home screen.</span>
+      <span class="install-ios" id="install-ios-hint">Tap <svg class="install-share" viewBox="0 0 24 24" role="img" aria-label="Share"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg> Share, then <strong>Add to Home Screen</strong>.</span>
+    </p>
+    <button type="button" class="install-action" id="install-action" hidden>Install</button>
+    <button type="button" class="install-close" id="install-close" aria-label="Dismiss install banner">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </aside>
+  <script src="install.js"></script>
+
   <a class="skip" href="#feed">Skip to stories</a>
 
   <header class="masthead">

@@ -85,3 +85,80 @@ a, button { touch-action: manipulation; }
 @media (prefers-reduced-motion: reduce) {
   .view-switch button { transition: none; }
 }
+
+/* ---------- Install banner (preview only) ---------- */
+/* Hidden in the HTML; install.js unhides it only on a phone or tablet that can
+   install. In normal flow above the masthead, so it never overlaps it, and a
+   fixed height so the choice does not resize it. */
+.install-banner {
+  --install-h: 60px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--install-h);
+  padding: env(safe-area-inset-top) calc(4px + env(safe-area-inset-right)) 0 calc(var(--gutter) + env(safe-area-inset-left));
+  background: var(--accent-soft);
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--sans);
+}
+
+.install-mark { flex: none; width: 26px; height: 26px; color: var(--accent); }
+
+.install-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.3;
+}
+.install-lead { display: block; font-weight: 700; }
+.install-ios { display: block; color: var(--ink-soft); }
+.install-ios strong { color: var(--ink); font-weight: 700; }
+.install-share {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  vertical-align: -3px;
+  color: var(--accent);
+}
+
+.install-action {
+  appearance: none;
+  flex: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--paper-raised);
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.install-close {
+  appearance: none;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.install-close svg { width: 18px; height: 18px; }
+.install-close:hover { color: var(--ink); }
+
+@media (min-width: 720px) {
+  .install-banner { justify-content: center; }
+  .install-text { flex: 0 1 auto; }
+}

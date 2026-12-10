@@ -8,7 +8,7 @@
      signup post go straight to the network.
    Bump VERSION when a shell file changes; old shell caches are deleted. The
    data cache is kept across versions. */
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL_CACHE = `upside-preview-shell-${VERSION}`;
 const DATA_CACHE = "upside-preview-data";
 const NETWORK_TIMEOUT_MS = 4000;
@@ -22,6 +22,7 @@ const SHELL = [
   "signup.js",
   "mobile.css",
   "pwa.js",
+  "install.js",
   "privacy.html",
   "logo-mark.png",
   "manifest.webmanifest",
