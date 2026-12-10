@@ -180,6 +180,8 @@ const state = {
   // only while there is something left to load.
   loading: false,
   autoObserver: null,
+  // Pull to refresh (installed app only): one refresh at a time.
+  refreshing: false,
 };
 
 // Auto-load on scroll (6 Dec 2026, Olivier via PM). A 1px sentinel sits just
@@ -202,6 +204,7 @@ const LOADING_TEXT = "Loading earlier editions";
 // released and are still released (never pending, failed or pulled), capped
 // at 30 days. They sit under an "Earlier editions" divider, each headed
 // "Edition · {date}". Same cards; the edition bar never counts them.
+const STORIES_URL = "../data/stories.json";
 const ARCHIVE_URL = "../data/archive-editions.json";
 const ARCHIVE_DIVIDER = "Earlier editions";
 
@@ -726,8 +729,8 @@ function cardHtml(story, variant, opts = {}) {
         </li>${newTag}
       </ul>
       <div class="body">
-        ${tileHtml}
         <h4>${headlineHtml}</h4>
+        ${tileHtml}
         ${impactHtml}
         ${headlineOnly ? "" : `<p class="summary">${escapeHtml(story.summary)}</p>`}
         ${whyHtml}
@@ -1386,8 +1389,175 @@ function setDateline() {
   }).format(new Date());
 }
 
+// ---- Pull to refresh (preview, installed app only, 10 Dec 2026) ----
+// Runs only when the page is opened as the installed app (display-mode:
+// standalone, or navigator.standalone on iOS). In a normal browser tab the
+// browser's own pull-to-refresh is left alone and none of this is attached.
+// A pull counts only when it starts with the page scrolled to the very top,
+// is one finger, and is mostly vertical. Past PTR.threshold the release
+// fetches the feed again (no-store, cache-busting query; the service worker
+// passes that request straight to the network) and re-renders in place: the
+// Articles/Videos view, the chosen category and the page position stay put.
+const PTR = { threshold: 70, max: 110, resistance: 0.65, lock: 10, noteMs: 3500, restY: 52 };
+
+function isStandaloneApp() {
+  try {
+    if (window.navigator.standalone === true) return true;
+    return Boolean(window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  } catch (err) {
+    return false;
+  }
+}
+
+function clockTime(date) {
+  const two = (n) => String(n).padStart(2, "0");
+  return `${two(date.getHours())}:${two(date.getMinutes())}`;
+}
+
+function pageScrollTop() {
+  return window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+}
+
+// Fetches the feed again and re-renders in place. Resolves "ok", "fail" or
+// "busy" (a refresh is already running). A failed or malformed answer leaves
+// the page as it was.
+async function refreshFeed() {
+  if (state.refreshing) return "busy";
+  state.refreshing = true;
+  try {
+    const res = await fetch(`${STORIES_URL}?refresh=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("refresh failed");
+    const data = await res.json();
+    if (!data || !Array.isArray(data.stories)) throw new Error("refresh: unexpected data");
+    const unchanged = JSON.stringify(data) === JSON.stringify(state.data);
+    // A playing video is not torn down when nothing new arrived.
+    const playing = Boolean(document.querySelector("#feed iframe.video-frame"));
+    state.data = data;
+    if (!(unchanged && playing)) {
+      if (data.is_sample) $("edition-label").textContent = "Sample feed, not live news.";
+      await ensureArchiveForVideos();
+      ensureNonEmptyCategory();
+      renderFilters();
+      renderFeed();
+    }
+    return "ok";
+  } catch (err) {
+    return "fail";
+  } finally {
+    state.refreshing = false;
+  }
+}
+
+function initPullToRefresh() {
+  if (!isStandaloneApp()) return null;
+  const root = document.documentElement;
+  root.classList.add("ptr-on"); // CSS: overscroll-behavior-y: contain
+  const el = document.createElement("div");
+  el.className = "ptr";
+  el.innerHTML =
+    '<div class="ptr-pill">' +
+    '<svg class="ptr-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 5v13M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+    '<svg class="ptr-spin" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 1 1-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>' +
+    '<span class="ptr-hint" aria-hidden="true"></span>' +
+    '<span class="ptr-live" role="status" aria-live="polite"></span>' +
+    "</div>";
+  document.body.appendChild(el);
+  const hint = el.querySelector(".ptr-hint");
+  const live = el.querySelector(".ptr-live");
+  const g = { phase: "idle", x: 0, y: 0, dist: 0, hideTimer: 0 };
+
+  function paint(dist) {
+    g.dist = dist;
+    const progress = Math.min(1, dist / PTR.threshold);
+    el.style.setProperty("--ptr-y", `${Math.round(dist)}px`);
+    el.style.setProperty("--ptr-o", String(Math.min(1, progress * 1.4)));
+    el.style.setProperty("--ptr-r", `${Math.round(progress * 180)}deg`);
+    el.classList.toggle("is-ready", dist >= PTR.threshold);
+    hint.textContent = dist >= PTR.threshold ? "Release to refresh" : "Pull to refresh";
+  }
+  function show(cls) {
+    clearTimeout(g.hideTimer);
+    el.classList.remove("is-pulling", "is-ready", "is-refreshing", "is-note", "is-error");
+    if (cls) el.classList.add(...cls.split(" "));
+  }
+  function rest() {
+    // Slide away; the text stays until the slide is done.
+    el.classList.remove("is-pulling", "is-ready", "is-refreshing", "is-note", "is-error");
+    el.style.setProperty("--ptr-y", "0px");
+    el.style.setProperty("--ptr-o", "0");
+    g.dist = 0;
+    g.hideTimer = setTimeout(() => { hint.textContent = ""; live.textContent = ""; }, 450);
+  }
+  function note(text, error) {
+    show("is-note" + (error ? " is-error" : ""));
+    hint.textContent = "";
+    live.textContent = text;
+    el.style.setProperty("--ptr-y", `${PTR.restY}px`);
+    el.style.setProperty("--ptr-o", "1");
+    g.hideTimer = setTimeout(rest, PTR.noteMs);
+  }
+  async function run() {
+    g.phase = "refreshing";
+    show("is-refreshing");
+    hint.textContent = "";
+    live.textContent = "Refreshing";
+    el.style.setProperty("--ptr-y", `${PTR.restY}px`);
+    el.style.setProperty("--ptr-o", "1");
+    const result = await refreshFeed();
+    g.phase = "idle";
+    if (result === "ok") note(`Updated ${clockTime(new Date())}`, false);
+    else if (result === "fail") note("Couldn't refresh", true);
+    else rest();
+  }
+  function cancel() {
+    if (g.phase === "pull") rest();
+  }
+
+  function onStart(e) {
+    if (g.phase === "refreshing" || state.refreshing) { g.phase = "ignored"; return; }
+    if (e.touches.length !== 1 || pageScrollTop() > 0) { cancel(); g.phase = "ignored"; return; }
+    g.phase = "pending";
+    g.x = e.touches[0].clientX;
+    g.y = e.touches[0].clientY;
+  }
+  function onMove(e) {
+    if (g.phase !== "pending" && g.phase !== "pull") return;
+    if (e.touches.length !== 1 || pageScrollTop() > 0) { cancel(); g.phase = "ignored"; return; }
+    const dx = e.touches[0].clientX - g.x;
+    const dy = e.touches[0].clientY - g.y;
+    if (g.phase === "pending") {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < PTR.lock) return;
+      if (dy <= 0 || Math.abs(dx) > Math.abs(dy)) { g.phase = "ignored"; return; } // scroll or horizontal swipe
+      g.phase = "pull";
+      show("is-pulling");
+    }
+    if (e.cancelable) e.preventDefault(); // stops the rubber-band while pulling
+    paint(dy <= 0 ? 0 : Math.min(PTR.max, dy * PTR.resistance));
+  }
+  function onEnd(e) {
+    if (g.phase === "pull") {
+      if (g.dist >= PTR.threshold) run();
+      else { g.phase = "idle"; rest(); }
+      return;
+    }
+    if (g.phase === "pending" || (g.phase === "ignored" && e.touches.length === 0)) g.phase = "idle";
+  }
+  function onCancel() {
+    if (g.phase === "pull") { g.phase = "idle"; rest(); } else if (g.phase !== "refreshing") g.phase = "idle";
+  }
+  document.addEventListener("touchstart", onStart, { passive: true });
+  // The one non-passive listener: it must be able to stop the bounce, and it
+  // calls preventDefault only once a downward pull from the top is under way.
+  document.addEventListener("touchmove", onMove, { passive: false });
+  document.addEventListener("touchend", onEnd, { passive: true });
+  document.addEventListener("touchcancel", onCancel, { passive: true });
+  return { el, g };
+}
+// ---- end pull to refresh ----
+
 async function init() {
   setDateline();
+  initPullToRefresh();
   state.category = currentCategoryFromUrl();
   renderViewSwitch();
   bindViewSwitch();
@@ -1408,7 +1578,7 @@ async function init() {
   const more = $("load-more");
   if (more && typeof more.addEventListener === "function") more.addEventListener("click", loadMore);
   try {
-    const res = await fetch("../data/stories.json", { cache: "no-store" });
+    const res = await fetch(STORIES_URL, { cache: "no-store" });
     if (!res.ok) throw new Error("Could not load data/stories.json");
     state.data = await res.json();
     // The masthead keeps its static label; the count lives in the edition bar.

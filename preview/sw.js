@@ -4,11 +4,14 @@
    - data/*.json (stories.json, archive-editions.json): network first, so fresh
      stories always win. Offline, or after NETWORK_TIMEOUT_MS with no answer,
      the last copy that loaded is used.
+   - Pull to refresh asks for data/stories.json?refresh=<time>: network only
+     (no timeout, no stale answer, so a failure is reported to the reader). A
+     good answer also replaces the saved copy used offline.
    - Only same-origin GET requests are handled. Publisher links and the email
      signup post go straight to the network.
    Bump VERSION when a shell file changes; old shell caches are deleted. The
    data cache is kept across versions. */
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL_CACHE = `upside-preview-shell-${VERSION}`;
 const DATA_CACHE = "upside-preview-data";
 const NETWORK_TIMEOUT_MS = 4000;
@@ -87,6 +90,19 @@ async function networkFirst(request) {
   }
 }
 
+// Pull to refresh: straight to the network. Offline or failing, the page gets
+// the error and shows "Couldn't refresh" instead of silently getting old data.
+async function networkOnly(request) {
+  const res = await fetch(request, { cache: "no-store" });
+  if (res && res.ok) {
+    const cache = await caches.open(DATA_CACHE);
+    const key = new URL(request.url);
+    key.search = "";
+    await cache.put(new Request(key.href), res.clone());
+  }
+  return res;
+}
+
 async function shellFirst(request, event) {
   const cache = await caches.open(SHELL_CACHE);
   const hit = await cache.match(request, { ignoreSearch: true });
@@ -121,7 +137,9 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   // Cross-origin (publishers, embedded players, signup): never intercepted or cached.
   if (url.origin !== self.location.origin) return;
-  if (isData(url)) {
+  if (isData(url) && url.searchParams.has("refresh")) {
+    event.respondWith(networkOnly(request));
+  } else if (isData(url)) {
     event.respondWith(networkFirst(request));
   } else if (request.mode === "navigate") {
     event.respondWith(navigation(request));
