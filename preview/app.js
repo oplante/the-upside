@@ -65,7 +65,12 @@ const SIZES_LEAD = "(min-width: 1024px) 740px, calc(100vw - 40px)";
 // bbc.co.uk/news/videos/..., thebetterindia.com/videos/..., mongabay.com/video/...
 // That is the only signal in stories.json; there is no type field. A story whose
 // card is an article but that lists a video as an extra source stays an article.
-// Videos are publisher links only: no embeds, no thumbnails, no images.
+// Also a video: a YouTube link (youtube.com/watch?v=, /shorts/, /embed/, youtu.be/),
+// with a valid 11-character ID. Every video card shows a branded tile (CSS and
+// SVG only: no publisher images, no thumbnails, nothing fetched). A YouTube
+// tile is a button: the official player (youtube-nocookie.com) is created only
+// after the tap, so nothing from YouTube loads before that. Other videos open
+// the publisher, as before.
 // The choice is remembered on this device (localStorage), nowhere else.
 const VIEW_KEY = "upside-view";
 const VIEWS = ["articles", "videos"];
@@ -79,13 +84,85 @@ function readView() {
   }
 }
 
-function isVideoStory(story) {
+// YouTube link -> { id, short } or null. Exact hosts only (so youtube.com.evil.example
+// and notyoutube.com never match); http(s) only; the ID must be 11 characters of
+// A-Z a-z 0-9 _ -.
+const YT_HOSTS = new Set(["youtube.com", "www.youtube.com", "m.youtube.com"]);
+const YT_ID = /^[A-Za-z0-9_-]{11}$/;
+function parseYouTube(value) {
+  let url;
   try {
-    const url = new URL(storyHref(story));
+    url = new URL(String(value ?? "").trim());
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+  if (url.username || url.password) return null;
+  const host = url.hostname.toLowerCase();
+  const parts = url.pathname.split("/").filter(Boolean);
+  let id = "";
+  let short = false;
+  if (host === "youtu.be") {
+    if (parts.length !== 1) return null;
+    id = parts[0];
+  } else if (YT_HOSTS.has(host)) {
+    if (parts.length === 1 && parts[0] === "watch") id = url.searchParams.get("v") || "";
+    else if (parts.length === 2 && (parts[0] === "shorts" || parts[0] === "embed")) {
+      id = parts[1];
+      short = parts[0] === "shorts";
+    } else return null;
+  } else {
+    return null;
+  }
+  return YT_ID.test(id) ? { id, short } : null;
+}
+
+function isVideoStory(story) {
+  const href = storyHref(story);
+  if (parseYouTube(href)) return true;
+  try {
+    const url = new URL(href);
     return url.pathname.split("/").some((seg) => /^videos?$/i.test(seg));
   } catch {
     return false;
   }
+}
+
+// The branded tile on every video card: play icon, publisher name, and the
+// card's category colour (--cat, set from data-category). No images.
+const PLAY_ICON = `<svg class="video-tile-play" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 15.5v17l14-8.5z" fill="currentColor"/></svg>`;
+
+function videoTileHtml(story, sourceName, href) {
+  const yt = parseYouTube(storyHref(story));
+  const name = escapeHtml(sourceName);
+  const inner = `${PLAY_ICON}<span class="video-tile-text"><span class="video-tile-name">${name}</span><span class="video-tile-hint">${yt ? "Tap to play here" : "Opens at the publisher"}</span></span>`;
+  if (yt) {
+    return `<div class="video-slot is-yt${yt.short ? " is-short" : ""}"><button type="button" class="video-tile is-youtube" data-yt="${escapeHtml(yt.id)}" data-yt-short="${yt.short ? "true" : "false"}" aria-label="Play video: ${escapeHtml(story.headline)}">${inner}</button></div>`;
+  }
+  // Same destination as the title and "Watch at": a plain link, same tab. The
+  // title link carries the name for screen readers, so the tile is skipped.
+  return href
+    ? `<div class="video-slot"><a class="video-tile" ${href} tabindex="-1" aria-hidden="true">${inner}</a></div>`
+    : `<div class="video-slot"><div class="video-tile" aria-hidden="true">${inner}</div></div>`;
+}
+
+// Click to load: the player iframe is created only now. youtube-nocookie.com is
+// YouTube's privacy-enhanced embed host. No cookies are needed from us.
+function loadYouTubePlayer(button) {
+  const id = button.dataset.yt;
+  if (!YT_ID.test(id || "")) return;
+  const slot = button.closest(".video-slot");
+  if (!slot) return;
+  const title = (button.getAttribute("aria-label") || "Video").replace(/^Play video: /, "Video player: ");
+  const frame = document.createElement("iframe");
+  frame.className = "video-frame";
+  frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0`;
+  frame.title = title;
+  frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+  frame.setAttribute("allowfullscreen", "");
+  frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+  slot.replaceChildren(frame);
+  frame.focus();
 }
 
 const state = {
@@ -624,6 +701,8 @@ function cardHtml(story, variant, opts = {}) {
     : escapeHtml(story.headline);
   const video = isVideoStory(story);
   const videoTag = video ? `<li class="tag-video">Video</li>` : "";
+  const tileHtml = video ? videoTileHtml(story, primarySourceName(story), href) : "";
+  const ytWatch = video ? parseYouTube(storyHref(story)) : null;
   const readHtml = preview
     ? `<a class="read" ${href}>${video ? "Watch" : "Read"} at ${source}&nbsp;<svg class="read-arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6h8M7 3l3 3-3 3"/></svg></a>`
     : "";
@@ -633,7 +712,7 @@ function cardHtml(story, variant, opts = {}) {
       story.category
     )}" data-sample="${
       story.is_sample ? "true" : "false"
-    }" data-video="${video ? "true" : "false"}" data-impact="${impact ? "true" : "false"}" data-headline-only="${headlineOnly ? "true" : "false"}" data-image="${
+    }" data-video="${video ? "true" : "false"}"${ytWatch ? ' data-youtube="true"' : ""} data-impact="${impact ? "true" : "false"}" data-headline-only="${headlineOnly ? "true" : "false"}" data-image="${
       showImage ? "true" : "false"
     }">
       ${showImage ? cardImage(story, isLead, variant === "river" ? SIZES_THUMB : variant === "rail" ? "(min-width: 1024px) 340px, (min-width: 720px) calc(100vw - 64px), 80px" : "") : ""}
@@ -647,12 +726,13 @@ function cardHtml(story, variant, opts = {}) {
         </li>${newTag}
       </ul>
       <div class="body">
+        ${tileHtml}
         <h4>${headlineHtml}</h4>
         ${impactHtml}
         ${headlineOnly ? "" : `<p class="summary">${escapeHtml(story.summary)}</p>`}
         ${whyHtml}
         <div class="card-foot">
-          ${readHtml}
+          ${readHtml}${ytWatch ? ` <a class="yt-fallback" ${href}>Open on YouTube</a>` : ""}
         </div>
       </div>
     </article>
@@ -980,6 +1060,16 @@ async function setView(view) {
   window.scrollTo(0, 0);
 }
 
+// Tap on a YouTube tile (event delegation: cards are re-rendered often).
+function bindVideoTiles() {
+  const feed = $("feed");
+  if (!feed) return;
+  feed.addEventListener("click", (event) => {
+    const btn = event.target.closest && event.target.closest("button.video-tile[data-yt]");
+    if (btn) loadYouTubePlayer(btn);
+  });
+}
+
 function bindViewSwitch() {
   const group = $("view-switch");
   if (!group) return;
@@ -1301,6 +1391,7 @@ async function init() {
   state.category = currentCategoryFromUrl();
   renderViewSwitch();
   bindViewSwitch();
+  bindVideoTiles();
   renderFilters();
   $("filters").addEventListener("keydown", (event) => {
     if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;

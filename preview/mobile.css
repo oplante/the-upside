@@ -162,3 +162,57 @@ a, button { touch-action: manipulation; }
   .install-banner { justify-content: center; }
   .install-text { flex: 0 1 auto; }
 }
+
+/* ---------- Video cards: branded tile and click-to-load player ---------- */
+/* Pure CSS and SVG in the card's category colour (--cat, from data-category).
+   No images and no requests. A YouTube card swaps the tile for the player
+   iframe in the same 16:9 (or 9:16) slot, so nothing moves when it loads. */
+.video-slot { margin: 0 0 14px; }
+.video-slot.is-yt { aspect-ratio: 16 / 9; }
+.video-slot.is-short { aspect-ratio: 9 / 16; max-width: 240px; }
+
+.video-tile {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  margin: 0;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(135deg, rgb(255 255 255 / 0.12), rgb(0 0 0 / 0.14)),
+    var(--cat, var(--accent));
+  color: var(--paper-raised);
+  font-family: var(--sans);
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  aspect-ratio: 16 / 7;
+}
+.video-slot.is-yt .video-tile { height: 100%; aspect-ratio: auto; }
+.video-slot.is-short .video-tile { flex-direction: column; justify-content: center; text-align: center; padding: 0 12px; }
+.video-tile:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.video-tile-play { flex: none; width: 48px; height: 48px; }
+.video-tile-text { display: grid; gap: 2px; min-width: 0; }
+.video-tile-name {
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.video-tile-hint { font-size: 13px; font-weight: 500; opacity: 0.92; }
+@media (hover: hover) {
+  .video-tile:hover { filter: brightness(1.08); }
+}
+
+.video-frame { display: block; width: 100%; height: 100%; border: 0; border-radius: var(--radius); background: #000; }
+
+.yt-fallback {
+  margin-left: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}

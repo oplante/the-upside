@@ -8,7 +8,7 @@
      signup post go straight to the network.
    Bump VERSION when a shell file changes; old shell caches are deleted. The
    data cache is kept across versions. */
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL_CACHE = `upside-preview-shell-${VERSION}`;
 const DATA_CACHE = "upside-preview-data";
 const NETWORK_TIMEOUT_MS = 4000;
@@ -119,6 +119,7 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
+  // Cross-origin (publishers, embedded players, signup): never intercepted or cached.
   if (url.origin !== self.location.origin) return;
   if (isData(url)) {
     event.respondWith(networkFirst(request));
