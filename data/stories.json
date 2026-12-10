@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:03:28.059764+00:00",
+  "generated_at": "2026-12-10T14:31:03.909640+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 51, held for review 369, rejected 882. Carried 224 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 40, held for review 354, rejected 905. Carried 221 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "598a18e7184b2485",
+      "headline": "Guardian readers raise over \u00a3100,000 for charity appeal in less than a week",
+      "summary": "Guardian readers have raised more than \u00a3100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires.",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "The Guardian Climate Crisis",
+          "url": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
+          "published_at": "2026-12-10T12:40:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-10T12:40:10+00:00",
+      "positivity_score": 59,
+      "positivity_reason": "positive cues: recovery; improvement framing of a grim topic; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-10T14:30:00.750112+00:00",
+      "edition": "2026-12-10"
+    },
     {
       "id": "72a9bcb4982c3be3",
       "headline": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
