@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:11:04.653932+00:00",
+  "generated_at": "2026-12-10T18:49:55.642367+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 41, held for review 359, rejected 909. Carried 229 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 44, held for review 362, rejected 897. Carried 223 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -517,37 +517,11 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "285cd34107e2d65a",
-      "headline": "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop",
-      "summary": "When potholes and cracks made a local road impassable for a Texas woman, neighbors paid $20,000 out of their own pockets to turn a dream most parents take for granted into a reality.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
-          "published_at": "2026-12-07T18:32:32+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T18:32:32+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
     "editions": 16,
-    "stories": 74,
+    "stories": 75,
     "newest": "2026-12-08",
     "oldest": "2026-11-19"
   }
