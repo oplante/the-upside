@@ -921,6 +921,10 @@ main {
 .edition-heading:focus { outline: none; }
 .edition-heading:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .edition-heading-count {
+  /* 10 Dec 2026: the count is its own line under the date and never splits. */
+  display: block;
+  margin-top: 4px;
+  white-space: nowrap;
   font-family: var(--sans);
   font-size: 14px;
   font-weight: 500;

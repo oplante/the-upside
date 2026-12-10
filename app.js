@@ -363,6 +363,23 @@ function editionDate(key) {
   return new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(d);
 }
 
+// Edition divider header (10 Dec 2026, Olivier via PM): line 1 is the full
+// date, "Tuesday 8 December"; line 2 is the count, "3 stories" / "1 story",
+// on its own small muted line. No "edition", no repeated short day. An
+// undated edition keeps "Latest edition" on line 1.
+function editionHeaderDate(key) {
+  const d = DAY_KEY.test(key) ? dayFromKey(key) : null;
+  if (!d) return "Latest edition";
+  return new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }).format(d);
+}
+
+function editionHeaderHtml(key, n) {
+  return (
+    `<span class="edition-heading-date">${escapeHtml(editionHeaderDate(key))}</span>` +
+    `<span class="edition-heading-count">${n} ${n === 1 ? "story" : "stories"}</span>`
+  );
+}
+
 // The story belongs to the view that is showing (Articles or Videos).
 function inView(story) {
   return isVideoStory(story) === (state.view === "videos");
@@ -841,7 +858,7 @@ function editionSectionHtml(edition, index, count) {
   const heading =
     index === 0
       ? `<h2 class="edition-heading visually-hidden" id="${id}">${escapeHtml(label)}</h2>`
-      : `<h2 class="edition-heading" id="${id}" tabindex="-1">${escapeHtml(keepDots(label))}<span class="edition-heading-count"> ·${NBSP}${n} ${n === 1 ? "story" : "stories"}</span></h2>`;
+      : `<h2 class="edition-heading" id="${id}" tabindex="-1">${editionHeaderHtml(edition.key, n)}</h2>`;
   return (
     `<section class="edition-block${index === 0 ? " is-latest" : " is-older"}" data-edition="${escapeHtml(edition.key)}" aria-labelledby="${id}">` +
     heading +
@@ -889,13 +906,13 @@ function archiveHeadingId(key) {
   return `archive-${slug(key) || "edition"}`;
 }
 
-// "Edition · Sun 22 Nov · 3 stories". Facts only: no checked/passed wording.
+// "Sunday 22 November" / "3 stories" (two lines, 10 Dec 2026). Facts only: no checked/passed wording.
 function archiveSectionHtml(edition) {
   const id = archiveHeadingId(edition.key);
   const n = edition.stories.length;
   return (
     `<section class="edition-block is-older is-archive" data-edition="${escapeHtml(edition.key)}" data-archive="true" aria-labelledby="${id}">` +
-    `<h2 class="edition-heading" id="${id}" tabindex="-1">Edition ·${NBSP}${escapeHtml(editionDate(edition.key))}<span class="edition-heading-count"> ·${NBSP}${n} ${n === 1 ? "story" : "stories"}</span></h2>` +
+    `<h2 class="edition-heading" id="${id}" tabindex="-1">${editionHeaderHtml(edition.key, n)}</h2>` +
     layoutHtml(edition.stories, { lead: false, signup: false, key: `archive-${edition.key}` }) +
     `</section>`
   );
