@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:26:29.703097+00:00",
+  "generated_at": "2026-12-10T20:31:28.905625+00:00",
   "days": 30,
   "editions": [
     {
@@ -66,6 +66,26 @@
             }
           ],
           "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "af50512931212c25",
+          "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
+          "link": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
+          "category": "World",
+          "published_at": "2026-12-07T19:24+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Stuff NZ",
+              "url": "https://www.stuff.co.nz/society/361068317/say-i-do-stonehenge-after-custodians-ancient-stone",
+              "published_at": "2026-12-07T19:24+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
           "edition": "2026-12-08",
           "new_today": false,
           "archived": true
