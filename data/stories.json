@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:33:56.951830+00:00",
+  "generated_at": "2026-12-10T00:48:10.595138+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1072 headlines. Accepted 45, held for review 343, rejected 880. Carried 196 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 49, held for review 365, rejected 883. Carried 220 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -22,8 +22,8 @@
   },
   "stories": [
     {
-      "id": "89f5a9702f335d97",
-      "headline": "In Brazil, restoration projects helps communities lead on conservation",
+      "id": "b0f6e78ec7393798",
+      "headline": "In Brazil, restoration projects help communities lead on conservation",
       "summary": "",
       "category": "Environment",
       "sources": [
@@ -43,7 +43,7 @@
       "link": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-09T18:17:12.375549+00:00",
       "edition": "2026-12-09"
     },
@@ -469,58 +469,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "75c32082ac776be0",
-      "headline": "Rare relics, local connections: What to see when the Four Classics exhibition opens on Dec 8",
-      "summary": "",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "Straits Times Singapore",
-          "url": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
-          "published_at": "2026-12-07T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "9bcfcded8896a8f1",
-      "headline": "Stunningly simple plan rebuilds koala populations across Brisbane",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "ABC AU Just In",
-          "url": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
-          "published_at": "2026-12-06T21:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-06T21:01+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T22:17:00.622395+00:00",
       "edition": "2026-12-08"
     }
   ],
