@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T00:48:10.595138+00:00",
+  "generated_at": "2026-12-10T06:32:43.498437+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 49, held for review 365, rejected 883. Carried 220 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 49, held for review 374, rejected 880. Carried 226 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -439,42 +439,11 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "0c4e56bd92105ad3",
-      "headline": "Otters make 'remarkable' return to rivers after 50 years",
-      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
-          "published_at": "2026-12-07T06:30:24+00:00"
-        },
-        {
-          "name": "BBC Science & Environment",
-          "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
-          "published_at": "2026-12-07T10:51:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-07T06:30:24+00:00",
-      "positivity_score": 62,
-      "positivity_reason": "positive cues: conservation, recovery; multiple outcome cues; improvement framing of a grim topic",
-      "why_good": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
     "editions": 16,
-    "stories": 70,
+    "stories": 73,
     "newest": "2026-12-08",
     "oldest": "2026-11-19"
   }

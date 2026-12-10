@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-10T00:48:07.214120+00:00",
+  "generated_at": "2026-12-10T06:32:39.970021+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "0c4e56bd92105ad3",
+          "headline": "Otters make 'remarkable' return to rivers after 50 years",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+          "category": "Environment",
+          "published_at": "2026-12-07T06:30:24+00:00",
+          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+              "published_at": "2026-12-07T06:30:24+00:00"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
+              "published_at": "2026-12-07T10:51:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "75c32082ac776be0",
+          "headline": "Rare relics, local connections: What to see when the Four Classics exhibition opens on Dec 8",
+          "link": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
+          "category": "Culture",
+          "published_at": "2026-12-07T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Straits Times Singapore",
+              "url": "https://www.straitstimes.com/singapore/community/rare-relics-local-connections-what-to-see-when-the-four-classics-exhibition-opens-on-dec-8",
+              "published_at": "2026-12-07T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "9bcfcded8896a8f1",
+          "headline": "Stunningly simple plan rebuilds koala populations across Brisbane",
+          "link": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
+          "category": "World",
+          "published_at": "2026-12-06T21:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ABC AU Just In",
+              "url": "https://www.abc.net.au/news/2026-12-07/koala-resurgence-in-brisbane-bushland/107461098",
+              "published_at": "2026-12-06T21:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "1b51fbd752ff777a",
           "headline": "Town hall clock hands return after restoration",
