@@ -1,4 +1,4 @@
-// Install banner (preview only, 10 Dec 2026). A slim strip above the masthead
+// Install banner (10 Dec 2026). A slim strip above the masthead
 // that invites the reader to add The Upside to their home screen. It is hidden
 // in the HTML and shown only when the device can install:
 //   - iOS Safari: "Tap Share, then Add to Home Screen" (Safari has no prompt);

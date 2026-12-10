@@ -59,7 +59,114 @@ const SIZES_CARD = "(min-width: 1024px) 380px, calc(100vw - 40px)";
 const SIZES_THUMB = "(min-width: 1024px) 120px, (min-width: 720px) 104px, 80px";
 const SIZES_LEAD = "(min-width: 1024px) 740px, calc(100vw - 40px)";
 
+// ---------- Articles / Videos (mobile MVP, 10 Dec 2026) ----------
+// A master switch. A story is a video when its card link (the first source URL
+// when it has no link) has a path segment "video" or "videos", e.g.
+// bbc.co.uk/news/videos/..., thebetterindia.com/videos/..., mongabay.com/video/...
+// That is the only signal in stories.json; there is no type field. A story whose
+// card is an article but that lists a video as an extra source stays an article.
+// Also a video: a YouTube link (youtube.com/watch?v=, /shorts/, /embed/, youtu.be/),
+// with a valid 11-character ID. Every video card shows a branded tile (CSS and
+// SVG only: no publisher images, no thumbnails, nothing fetched). A YouTube
+// tile is a button: the official player (youtube-nocookie.com) is created only
+// after the tap, so nothing from YouTube loads before that. Other videos open
+// the publisher, as before.
+// The choice is remembered on this device (localStorage), nowhere else.
+const VIEW_KEY = "upside-view";
+const VIEWS = ["articles", "videos"];
+
+function readView() {
+  try {
+    const v = window.localStorage.getItem(VIEW_KEY);
+    return VIEWS.includes(v) ? v : "articles";
+  } catch {
+    return "articles";
+  }
+}
+
+// YouTube link -> { id, short } or null. Exact hosts only (so youtube.com.evil.example
+// and notyoutube.com never match); http(s) only; the ID must be 11 characters of
+// A-Z a-z 0-9 _ -.
+const YT_HOSTS = new Set(["youtube.com", "www.youtube.com", "m.youtube.com"]);
+const YT_ID = /^[A-Za-z0-9_-]{11}$/;
+function parseYouTube(value) {
+  let url;
+  try {
+    url = new URL(String(value ?? "").trim());
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+  if (url.username || url.password) return null;
+  const host = url.hostname.toLowerCase();
+  const parts = url.pathname.split("/").filter(Boolean);
+  let id = "";
+  let short = false;
+  if (host === "youtu.be") {
+    if (parts.length !== 1) return null;
+    id = parts[0];
+  } else if (YT_HOSTS.has(host)) {
+    if (parts.length === 1 && parts[0] === "watch") id = url.searchParams.get("v") || "";
+    else if (parts.length === 2 && (parts[0] === "shorts" || parts[0] === "embed")) {
+      id = parts[1];
+      short = parts[0] === "shorts";
+    } else return null;
+  } else {
+    return null;
+  }
+  return YT_ID.test(id) ? { id, short } : null;
+}
+
+function isVideoStory(story) {
+  const href = storyHref(story);
+  if (parseYouTube(href)) return true;
+  try {
+    const url = new URL(href);
+    return url.pathname.split("/").some((seg) => /^videos?$/i.test(seg));
+  } catch {
+    return false;
+  }
+}
+
+// The branded tile on every video card: play icon, publisher name, and the
+// card's category colour (--cat, set from data-category). No images.
+const PLAY_ICON = `<svg class="video-tile-play" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 15.5v17l14-8.5z" fill="currentColor"/></svg>`;
+
+function videoTileHtml(story, sourceName, href) {
+  const yt = parseYouTube(storyHref(story));
+  const name = escapeHtml(sourceName);
+  const inner = `${PLAY_ICON}<span class="video-tile-text"><span class="video-tile-name">${name}</span><span class="video-tile-hint">${yt ? "Tap to play here" : "Opens at the publisher"}</span></span>`;
+  if (yt) {
+    return `<div class="video-slot is-yt${yt.short ? " is-short" : ""}"><button type="button" class="video-tile is-youtube" data-yt="${escapeHtml(yt.id)}" data-yt-short="${yt.short ? "true" : "false"}" aria-label="Play video: ${escapeHtml(story.headline)}">${inner}</button></div>`;
+  }
+  // Same destination as the title and "Watch at": a plain link, same tab. The
+  // title link carries the name for screen readers, so the tile is skipped.
+  return href
+    ? `<div class="video-slot"><a class="video-tile" ${href} tabindex="-1" aria-hidden="true">${inner}</a></div>`
+    : `<div class="video-slot"><div class="video-tile" aria-hidden="true">${inner}</div></div>`;
+}
+
+// Click to load: the player iframe is created only now. youtube-nocookie.com is
+// YouTube's privacy-enhanced embed host. No cookies are needed from us.
+function loadYouTubePlayer(button) {
+  const id = button.dataset.yt;
+  if (!YT_ID.test(id || "")) return;
+  const slot = button.closest(".video-slot");
+  if (!slot) return;
+  const title = (button.getAttribute("aria-label") || "Video").replace(/^Play video: /, "Video player: ");
+  const frame = document.createElement("iframe");
+  frame.className = "video-frame";
+  frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0`;
+  frame.title = title;
+  frame.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+  frame.setAttribute("allowfullscreen", "");
+  frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+  slot.replaceChildren(frame);
+  frame.focus();
+}
+
 const state = {
+  view: readView(),
   data: null,
   category: "All",
   visible: PAGE_SIZE,
@@ -73,6 +180,8 @@ const state = {
   // only while there is something left to load.
   loading: false,
   autoObserver: null,
+  // Pull to refresh (installed app only): one refresh at a time.
+  refreshing: false,
 };
 
 // Auto-load on scroll (6 Dec 2026, Olivier via PM). A 1px sentinel sits just
@@ -95,6 +204,7 @@ const LOADING_TEXT = "Loading earlier editions";
 // released and are still released (never pending, failed or pulled), capped
 // at 30 days. They sit under an "Earlier editions" divider, each headed
 // "Edition · {date}". Same cards; the edition bar never counts them.
+const STORIES_URL = "data/stories.json";
 const ARCHIVE_URL = "data/archive-editions.json";
 const ARCHIVE_DIVIDER = "Earlier editions";
 
@@ -214,7 +324,7 @@ function editionKeyOf(story, data) {
 function buildEditions(data) {
   const byKey = new Map();
   for (const story of data?.stories || []) {
-    if (!story) continue;
+    if (!story || !inView(story)) continue;
     const key = editionKeyOf(story, data);
     if (!byKey.has(key)) byKey.set(key, []);
     byKey.get(key).push(story);
@@ -253,6 +363,11 @@ function editionDate(key) {
   return new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(d);
 }
 
+// The story belongs to the view that is showing (Articles or Videos).
+function inView(story) {
+  return isVideoStory(story) === (state.view === "videos");
+}
+
 function categoryCounts(data) {
   const counts = Object.fromEntries(TAXONOMY.map((c) => [c, 0]));
   for (const story of editionStories(data)) {
@@ -264,7 +379,7 @@ function categoryCounts(data) {
 }
 
 function isEmptyCategory(category) {
-  if (!state.data || category === "All") return false;
+  if (!state.data || category === "All" || state.view !== "articles") return false;
   return (categoryCounts(state.data)[category] || 0) === 0;
 }
 
@@ -284,7 +399,8 @@ function ensureNonEmptyCategory() {
 function renderFilters() {
   const nav = $("filters");
   nav.innerHTML = "";
-  const counts = state.data ? categoryCounts(state.data) : null;
+  // Videos view: no chip is hidden, because most videos sit in earlier editions.
+  const counts = state.data && state.view === "articles" ? categoryCounts(state.data) : null;
   for (const cat of ["All", ...TAXONOMY]) {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -586,8 +702,12 @@ function cardHtml(story, variant, opts = {}) {
   const headlineHtml = preview
     ? `<a class="title-link" ${href}>${escapeHtml(story.headline)}</a>`
     : escapeHtml(story.headline);
+  const video = isVideoStory(story);
+  const videoTag = video ? `<li class="tag-video">Video</li>` : "";
+  const tileHtml = video ? videoTileHtml(story, primarySourceName(story), href) : "";
+  const ytWatch = video ? parseYouTube(storyHref(story)) : null;
   const readHtml = preview
-    ? `<a class="read" ${href}>Read at ${source}&nbsp;<svg class="read-arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6h8M7 3l3 3-3 3"/></svg></a>`
+    ? `<a class="read" ${href}>${video ? "Watch" : "Read"} at ${source}&nbsp;<svg class="read-arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6h8M7 3l3 3-3 3"/></svg></a>`
     : "";
   const whyHtml = whyNoteHtml(story, reasonId);
   return `
@@ -595,12 +715,12 @@ function cardHtml(story, variant, opts = {}) {
       story.category
     )}" data-sample="${
       story.is_sample ? "true" : "false"
-    }" data-impact="${impact ? "true" : "false"}" data-headline-only="${headlineOnly ? "true" : "false"}" data-image="${
+    }" data-video="${video ? "true" : "false"}"${ytWatch ? ' data-youtube="true"' : ""} data-impact="${impact ? "true" : "false"}" data-headline-only="${headlineOnly ? "true" : "false"}" data-image="${
       showImage ? "true" : "false"
     }">
       ${showImage ? cardImage(story, isLead, variant === "river" ? SIZES_THUMB : variant === "rail" ? "(min-width: 1024px) 340px, (min-width: 720px) calc(100vw - 64px), 80px" : "") : ""}
       <ul class="meta">
-        <li class="cat">${escapeHtml(story.category || "World")}${sample}</li>
+        <li class="cat">${escapeHtml(story.category || "World")}${sample}</li>${videoTag}
         <li class="src">${escapeHtml(sourceLine(story))}</li>
         <li class="when">
           <time datetime="${escapeHtml(story.published_at || "")}" title="${escapeHtml(
@@ -610,11 +730,12 @@ function cardHtml(story, variant, opts = {}) {
       </ul>
       <div class="body">
         <h4>${headlineHtml}</h4>
+        ${tileHtml}
         ${impactHtml}
         ${headlineOnly ? "" : `<p class="summary">${escapeHtml(story.summary)}</p>`}
         ${whyHtml}
         <div class="card-foot">
-          ${readHtml}
+          ${readHtml}${ytWatch ? ` <a class="yt-fallback" ${href}>Open on YouTube</a>` : ""}
         </div>
       </div>
     </article>
@@ -749,7 +870,7 @@ function hasArchive(data = state.data) {
 function archiveEditions() {
   const all = (state.archive?.editions || [])
     .filter((e) => e && DAY_KEY.test(String(e.key || "")) && Array.isArray(e.stories))
-    .map((e) => ({ key: e.key, stories: e.stories.filter(Boolean).slice(0, EDITION_CAP) }))
+    .map((e) => ({ key: e.key, stories: e.stories.filter((s) => s && inView(s)).slice(0, EDITION_CAP) }))
     .filter((e) => e.stories.length);
   if (state.category === "All") return all;
   return all
@@ -903,6 +1024,80 @@ function focusHeading(heading) {
   if (heading && typeof heading.focus === "function") heading.focus();
 }
 
+// ---------- Articles / Videos switch ----------
+function renderViewSwitch() {
+  const group = $("view-switch");
+  if (!group || typeof group.querySelectorAll !== "function") return;
+  group.querySelectorAll("button").forEach((btn) => {
+    btn.setAttribute("aria-pressed", btn.dataset.view === state.view ? "true" : "false");
+  });
+}
+
+// The Videos view opens every archived edition, so the archive file is fetched
+// first. A failed fetch is left to the usual "try again" Load more.
+async function ensureArchiveForVideos() {
+  if (state.view !== "videos" || !hasArchive() || state.archive) return;
+  try {
+    state.archive = await fetchArchive();
+    state.archiveError = false;
+  } catch {
+    state.archiveError = true;
+  }
+}
+
+async function setView(view) {
+  if (!VIEWS.includes(view) || view === state.view) return;
+  state.view = view;
+  try {
+    window.localStorage.setItem(VIEW_KEY, view);
+  } catch {
+    /* storage blocked: the choice just is not remembered */
+  }
+  state.visible = PAGE_SIZE;
+  state.editionsShown = OPEN_EDITIONS;
+  state.archiveShown = 0;
+  renderViewSwitch();
+  if (!state.data) return;
+  await ensureArchiveForVideos();
+  if (state.view !== view) return; // switched again while the archive loaded
+  renderFilters();
+  renderFeed();
+  window.scrollTo(0, 0);
+}
+
+// Tap on a YouTube tile (event delegation: cards are re-rendered often).
+function bindVideoTiles() {
+  const feed = $("feed");
+  if (!feed) return;
+  feed.addEventListener("click", (event) => {
+    const btn = event.target.closest && event.target.closest("button.video-tile[data-yt]");
+    if (btn) loadYouTubePlayer(btn);
+  });
+}
+
+function bindViewSwitch() {
+  const group = $("view-switch");
+  if (!group) return;
+  group.addEventListener("click", (event) => {
+    const btn = event.target.closest && event.target.closest("button[data-view]");
+    if (btn) setView(btn.dataset.view);
+  });
+  // Arrow keys move between the two options and select, like a radio group.
+  group.addEventListener("keydown", (event) => {
+    if (!["ArrowRight", "ArrowLeft", "Home", "End"].includes(event.key)) return;
+    const buttons = [...group.querySelectorAll("button")];
+    const i = buttons.indexOf(document.activeElement);
+    if (i < 0) return;
+    event.preventDefault();
+    const next = event.key === "Home" ? 0 : event.key === "End" ? buttons.length - 1
+      : event.key === "ArrowRight" ? (i + 1) % buttons.length : (i - 1 + buttons.length) % buttons.length;
+    buttons[next].focus();
+    setView(buttons[next].dataset.view);
+  });
+  const empty = $("video-empty-back");
+  if (empty) empty.addEventListener("click", () => setView("articles"));
+}
+
 // Load more button.
 function loadMore() {
   return loadNextEdition({ auto: false });
@@ -952,6 +1147,12 @@ function renderFeed(appendHtml) {
 
   if (ensureNonEmptyCategory()) renderFilters();
   const editions = visibleEditions();
+  // Videos view: every edition that has a video is open (there are few), so
+  // nothing hides behind auto-load. Articles view keeps the 2 + auto-load.
+  if (state.view === "videos" && !appendHtml) {
+    state.editionsShown = editions.length;
+    if (state.archive) state.archiveShown = archiveEditions().length;
+  }
   state.editionsShown = Math.max(Math.min(OPEN_EDITIONS, editions.length || 1), Math.min(state.editionsShown, editions.length || 1));
   const shownEditions = editions.slice(0, state.editionsShown);
   const archivedShown = state.archiveShown ? archiveEditions().slice(0, state.archiveShown) : [];
@@ -964,7 +1165,11 @@ function renderFeed(appendHtml) {
     empty.hidden = false;
     const cat = state.category === "All" ? "today" : state.category;
     empty.textContent =
-      state.category === "All"
+      state.view === "videos"
+        ? state.category === "All"
+          ? "No new videos in the last 72 hours."
+          : `No new ${state.category} videos in the last 72 hours.`
+        : state.category === "All"
         ? "Nothing new in the feed yet today. Check back this afternoon."
         : `Nothing new in ${cat} yet today. Check back this afternoon.`;
     // With archived editions open, the note moves above them (same text).
@@ -983,12 +1188,34 @@ function renderFeed(appendHtml) {
       feed.innerHTML = shownEditions.map((e, i) => editionSectionHtml(e, i, editions.length)).join("") + archiveHtml();
     }
   }
+  // Videos view with nothing to show anywhere: a calm empty state instead.
+  const videoEmpty = $("video-empty");
+  const noVideos = state.view === "videos" && shownCount === 0;
+  if (videoEmpty) {
+    videoEmpty.hidden = !noVideos;
+    const line = $("video-empty-line");
+    if (line) {
+      line.textContent = state.category === "All"
+        ? "No video stories right now."
+        : `No ${state.category} video stories right now.`;
+    }
+  }
+  if (noVideos) empty.hidden = true;
+  // The email signup also sits in the Videos view: when no card carries its
+  // slot, it goes at the end of the feed.
+  if (state.view === "videos" && feed.querySelector && !feed.querySelector('[data-signup-slot="mid"]') &&
+      typeof feed.insertAdjacentHTML === "function") {
+    feed.insertAdjacentHTML("beforeend", '<div data-signup-slot="mid"></div>');
+  }
   renderEditionBar(data);
   renderLoadMore(editions, shownEditions.length);
   placeSignups(feed, shownCount > 0, shownEditions.length >= editions.length && !archiveRemaining());
 
   // Screen-reader status only; the visible count lives in the edition bar.
-  status.textContent = `Showing ${shownCount} ${shownCount === 1 ? "story" : "stories"} · ${
+  const noun = state.view === "videos"
+    ? (shownCount === 1 ? "video" : "videos")
+    : (shownCount === 1 ? "story" : "stories");
+  status.textContent = `Showing ${shownCount} ${noun} · ${
     state.category === "All" ? "all categories" : state.category
   }`;
   bindThumbFallbacks(feed);
@@ -1077,15 +1304,25 @@ function editionNote(data) {
   return n > 0 && n < SHORT_EDITION_UNDER ? SHORT_EDITION_NOTE : "";
 }
 
+// Videos view: facts only. Every video story the page can reach, in all editions.
+function videosBarText() {
+  const n = visibleEditions().reduce((t, e) => t + e.stories.length, 0) +
+    (state.archive ? archiveEditions().reduce((t, e) => t + e.stories.length, 0) : 0);
+  return n === 0
+    ? "Video stories · none right now"
+    : `Video stories · ${n} ${n === 1 ? "video" : "videos"} · each opens at the publisher`;
+}
+
 function renderEditionBar(data) {
   const bar = $("edition-bar");
   const note = $("edition-note");
   if (bar) {
     if (data && data.is_sample) bar.textContent = "Sample feed, not live news.";
+    else if (state.view === "videos") bar.textContent = videosBarText();
     else bar.innerHTML = editionBarHtml(data);
   }
   if (note) {
-    const t = data && !data.is_sample ? editionNote(data) : "";
+    const t = data && !data.is_sample && state.view === "articles" ? editionNote(data) : "";
     note.textContent = t;
     note.hidden = !t;
   }
@@ -1154,9 +1391,179 @@ function setDateline() {
   }).format(new Date());
 }
 
+// ---- Pull to refresh (preview, installed app only, 10 Dec 2026) ----
+// Runs only when the page is opened as the installed app (display-mode:
+// standalone, or navigator.standalone on iOS). In a normal browser tab the
+// browser's own pull-to-refresh is left alone and none of this is attached.
+// A pull counts only when it starts with the page scrolled to the very top,
+// is one finger, and is mostly vertical. Past PTR.threshold the release
+// fetches the feed again (no-store, cache-busting query; the service worker
+// passes that request straight to the network) and re-renders in place: the
+// Articles/Videos view, the chosen category and the page position stay put.
+const PTR = { threshold: 70, max: 110, resistance: 0.65, lock: 10, noteMs: 3500, restY: 52 };
+
+function isStandaloneApp() {
+  try {
+    if (window.navigator.standalone === true) return true;
+    return Boolean(window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  } catch (err) {
+    return false;
+  }
+}
+
+function clockTime(date) {
+  const two = (n) => String(n).padStart(2, "0");
+  return `${two(date.getHours())}:${two(date.getMinutes())}`;
+}
+
+function pageScrollTop() {
+  return window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+}
+
+// Fetches the feed again and re-renders in place. Resolves "ok", "fail" or
+// "busy" (a refresh is already running). A failed or malformed answer leaves
+// the page as it was.
+async function refreshFeed() {
+  if (state.refreshing) return "busy";
+  state.refreshing = true;
+  try {
+    const res = await fetch(`${STORIES_URL}?refresh=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("refresh failed");
+    const data = await res.json();
+    if (!data || !Array.isArray(data.stories)) throw new Error("refresh: unexpected data");
+    const unchanged = JSON.stringify(data) === JSON.stringify(state.data);
+    // A playing video is not torn down when nothing new arrived.
+    const playing = Boolean(document.querySelector("#feed iframe.video-frame"));
+    state.data = data;
+    if (!(unchanged && playing)) {
+      if (data.is_sample) $("edition-label").textContent = "Sample feed, not live news.";
+      await ensureArchiveForVideos();
+      ensureNonEmptyCategory();
+      renderFilters();
+      renderFeed();
+    }
+    return "ok";
+  } catch (err) {
+    return "fail";
+  } finally {
+    state.refreshing = false;
+  }
+}
+
+function initPullToRefresh() {
+  if (!isStandaloneApp()) return null;
+  const root = document.documentElement;
+  root.classList.add("ptr-on"); // CSS: overscroll-behavior-y: contain
+  const el = document.createElement("div");
+  el.className = "ptr";
+  el.innerHTML =
+    '<div class="ptr-pill">' +
+    '<svg class="ptr-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 5v13M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+    '<svg class="ptr-spin" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 1 1-8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>' +
+    '<span class="ptr-hint" aria-hidden="true"></span>' +
+    '<span class="ptr-live" role="status" aria-live="polite"></span>' +
+    "</div>";
+  document.body.appendChild(el);
+  const hint = el.querySelector(".ptr-hint");
+  const live = el.querySelector(".ptr-live");
+  const g = { phase: "idle", x: 0, y: 0, dist: 0, hideTimer: 0 };
+
+  function paint(dist) {
+    g.dist = dist;
+    const progress = Math.min(1, dist / PTR.threshold);
+    el.style.setProperty("--ptr-y", `${Math.round(dist)}px`);
+    el.style.setProperty("--ptr-o", String(Math.min(1, progress * 1.4)));
+    el.style.setProperty("--ptr-r", `${Math.round(progress * 180)}deg`);
+    el.classList.toggle("is-ready", dist >= PTR.threshold);
+    hint.textContent = dist >= PTR.threshold ? "Release to refresh" : "Pull to refresh";
+  }
+  function show(cls) {
+    clearTimeout(g.hideTimer);
+    el.classList.remove("is-pulling", "is-ready", "is-refreshing", "is-note", "is-error");
+    if (cls) el.classList.add(...cls.split(" "));
+  }
+  function rest() {
+    // Slide away; the text stays until the slide is done.
+    el.classList.remove("is-pulling", "is-ready", "is-refreshing", "is-note", "is-error");
+    el.style.setProperty("--ptr-y", "0px");
+    el.style.setProperty("--ptr-o", "0");
+    g.dist = 0;
+    g.hideTimer = setTimeout(() => { hint.textContent = ""; live.textContent = ""; }, 450);
+  }
+  function note(text, error) {
+    show("is-note" + (error ? " is-error" : ""));
+    hint.textContent = "";
+    live.textContent = text;
+    el.style.setProperty("--ptr-y", `${PTR.restY}px`);
+    el.style.setProperty("--ptr-o", "1");
+    g.hideTimer = setTimeout(rest, PTR.noteMs);
+  }
+  async function run() {
+    g.phase = "refreshing";
+    show("is-refreshing");
+    hint.textContent = "";
+    live.textContent = "Refreshing";
+    el.style.setProperty("--ptr-y", `${PTR.restY}px`);
+    el.style.setProperty("--ptr-o", "1");
+    const result = await refreshFeed();
+    g.phase = "idle";
+    if (result === "ok") note(`Updated ${clockTime(new Date())}`, false);
+    else if (result === "fail") note("Couldn't refresh", true);
+    else rest();
+  }
+  function cancel() {
+    if (g.phase === "pull") rest();
+  }
+
+  function onStart(e) {
+    if (g.phase === "refreshing" || state.refreshing) { g.phase = "ignored"; return; }
+    if (e.touches.length !== 1 || pageScrollTop() > 0) { cancel(); g.phase = "ignored"; return; }
+    g.phase = "pending";
+    g.x = e.touches[0].clientX;
+    g.y = e.touches[0].clientY;
+  }
+  function onMove(e) {
+    if (g.phase !== "pending" && g.phase !== "pull") return;
+    if (e.touches.length !== 1 || pageScrollTop() > 0) { cancel(); g.phase = "ignored"; return; }
+    const dx = e.touches[0].clientX - g.x;
+    const dy = e.touches[0].clientY - g.y;
+    if (g.phase === "pending") {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < PTR.lock) return;
+      if (dy <= 0 || Math.abs(dx) > Math.abs(dy)) { g.phase = "ignored"; return; } // scroll or horizontal swipe
+      g.phase = "pull";
+      show("is-pulling");
+    }
+    if (e.cancelable) e.preventDefault(); // stops the rubber-band while pulling
+    paint(dy <= 0 ? 0 : Math.min(PTR.max, dy * PTR.resistance));
+  }
+  function onEnd(e) {
+    if (g.phase === "pull") {
+      if (g.dist >= PTR.threshold) run();
+      else { g.phase = "idle"; rest(); }
+      return;
+    }
+    if (g.phase === "pending" || (g.phase === "ignored" && e.touches.length === 0)) g.phase = "idle";
+  }
+  function onCancel() {
+    if (g.phase === "pull") { g.phase = "idle"; rest(); } else if (g.phase !== "refreshing") g.phase = "idle";
+  }
+  document.addEventListener("touchstart", onStart, { passive: true });
+  // The one non-passive listener: it must be able to stop the bounce, and it
+  // cancels the default only once a downward pull from the top is under way.
+  document.addEventListener("touchmove", onMove, { passive: false });
+  document.addEventListener("touchend", onEnd, { passive: true });
+  document.addEventListener("touchcancel", onCancel, { passive: true });
+  return { el, g };
+}
+// ---- end pull to refresh ----
+
 async function init() {
   setDateline();
+  initPullToRefresh();
   state.category = currentCategoryFromUrl();
+  renderViewSwitch();
+  bindViewSwitch();
+  bindVideoTiles();
   renderFilters();
   $("filters").addEventListener("keydown", (event) => {
     if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
@@ -1173,11 +1580,12 @@ async function init() {
   const more = $("load-more");
   if (more && typeof more.addEventListener === "function") more.addEventListener("click", loadMore);
   try {
-    const res = await fetch("data/stories.json", { cache: "no-store" });
+    const res = await fetch(STORIES_URL, { cache: "no-store" });
     if (!res.ok) throw new Error("Could not load data/stories.json");
     state.data = await res.json();
     // The masthead keeps its static label; the count lives in the edition bar.
     if (state.data.is_sample) $("edition-label").textContent = "Sample feed, not live news.";
+    await ensureArchiveForVideos();
     ensureNonEmptyCategory();
     renderFilters();
     renderFeed();

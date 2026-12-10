@@ -2,17 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Calm, positive news from public news feeds. Each story links to the original article and stays up for 72 hours.">
   <meta name="theme-color" content="#F3EFE6">
+  <!-- Installable web app (mobile MVP): manifest, iOS home-screen tags, icons. -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="The Upside">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
   <title>The Upside - news that's going right</title>
   <link rel="preload" href="fonts/font-6.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="mobile.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
 </head>
 <body id="top">
+  <!-- Install banner. Hidden until install.js decides this
+       browser can add the site to the home screen. -->
+  <aside class="install-banner" id="install-banner" aria-label="Add to home screen" hidden>
+    <svg class="install-mark" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+      <path d="M4 27c9-5 19-5 28 0" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    </svg>
+    <p class="install-text">
+      <span class="install-lead">Add The Upside to your home screen.</span>
+      <span class="install-ios" id="install-ios-hint">Tap <svg class="install-share" viewBox="0 0 24 24" role="img" aria-label="Share"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg> Share, then <strong>Add to Home Screen</strong>.</span>
+    </p>
+    <button type="button" class="install-action" id="install-action" hidden>Install</button>
+    <button type="button" class="install-close" id="install-close" aria-label="Dismiss install banner">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </aside>
+  <script src="install.js"></script>
+
   <a class="skip" href="#feed">Skip to stories</a>
 
   <header class="masthead">
@@ -32,6 +58,15 @@
       <p class="masthead-email"><a href="#signup-end">Get the weekday email</a></p>
     </div>
   </header>
+
+  <!-- Articles / Videos switch (mobile MVP). app.js wires it up and remembers
+       the choice on this device only. -->
+  <div class="view-bar">
+    <div class="view-switch" id="view-switch" role="group" aria-label="Show">
+      <button type="button" data-view="articles" aria-pressed="true">Articles</button>
+      <button type="button" data-view="videos" aria-pressed="false">Videos</button>
+    </div>
+  </div>
 
   <div class="filter-bar">
     <div class="filter-bar-inner">
@@ -73,6 +108,15 @@
       </section>
     </template>
 
+    <!-- Videos view with no video stories at all (mobile MVP). -->
+    <section class="video-empty" id="video-empty" aria-labelledby="video-empty-title" hidden>
+      <svg class="video-empty-mark" width="32" height="32" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path d="M4 27c9-5 19-5 28 0" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/></svg>
+      <h2 class="video-empty-title" id="video-empty-title">Nothing to watch yet.</h2>
+      <p class="video-empty-line" id="video-empty-line">No video stories right now.</p>
+      <p class="video-empty-note">We link to a video only when a good-news story is one, and always at the publisher. New stories arrive through the day.</p>
+      <button type="button" class="load-more video-empty-back" id="video-empty-back">Read the articles</button>
+    </section>
+
     <section id="feed" class="feed" aria-label="Good news stories"></section>
     <p class="empty" id="empty" hidden></p>
     <!-- Load more (21 Nov 2026, Olivier): adds the previous edition still in
@@ -110,5 +154,6 @@
 
   <script src="app.js"></script>
   <script src="signup.js" defer></script>
+  <script src="pwa.js" defer></script>
 </body>
 </html>
