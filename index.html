@@ -29,7 +29,7 @@
       <circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/>
     </svg>
     <p class="install-text">
-      <span class="install-lead">Add The Upside to your home screen.</span>
+      <span class="install-lead">Add The Upside to your home screen for a one-tap morning check.</span>
       <span class="install-ios" id="install-ios-hint">Tap <svg class="install-share" viewBox="0 0 24 24" role="img" aria-label="Share"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg> Share, then <strong>Add to Home Screen</strong>.</span>
     </p>
     <button type="button" class="install-action" id="install-action" hidden>Install</button>
@@ -55,7 +55,12 @@
         <p class="title"><a href="./">The Upside</a></p>
       </div>
       <p class="tag">News that's going right.</p>
-      <p class="masthead-email"><a href="#signup-end">Get the weekday email</a></p>
+      <!-- Q1 2027 (staged): sub-line + action row (copy pack, Version A cadence-safe). -->
+      <p class="masthead-sub">Good news that actually happened, from public feeds. Free, no ads, and then it ends.</p>
+      <ul class="masthead-actions">
+        <li><a href="#signup-end">Get the email</a></li>
+        <li><a href="quiz.html" class="is-secondary">Check your Daily Signal&nbsp;&rarr;</a></li>
+      </ul>
     </div>
   </header>
 
@@ -92,7 +97,7 @@
       <section class="signup" data-slot="__SLOT__" id="signup__S__" aria-labelledby="signup-title__S__">
         <div class="signup-copy">
           <h2 id="signup-title__S__">Three good things</h2>
-          <p class="signup-lede">Every weekday morning. Free.</p>
+          <p class="signup-lede">Free, no ads, two minutes—then you're done.</p>
         </div>
         <form class="signup-form" id="signup-form__S__" action="https://assets.mailerlite.com/jsonp/2798749/forms/204243387640972358/subscribe" method="post" novalidate>
           <label class="signup-label" for="signup-email__S__">Email address</label>
@@ -138,13 +143,28 @@
       <div class="method-note">
         <h2>How we choose stories</h2>
         <p>
-          We follow public news feeds and keep stories that describe a concrete outcome, something that improved, opened, or was achieved.
-          Matching reports are grouped so one card can list several sources. There is no paid placement. Each card links to the original article.
+          Every live story is checked against its original source. We scan public news feeds and keep only stories that report a concrete outcome—something that improved, opened, or was achieved within the last 72 hours. Most candidates do not make it.
+          Any summary line is the publisher's own sentence, there are no ads or cookies, and every card links straight to the original article.
         </p>
+        <dl class="method-rules">
+          <div class="method-rule">
+            <dt>Concrete outcomes</dt>
+            <dd>Something that improved, opened, or was achieved. No forecasts or hype.</dd>
+          </div>
+          <div class="method-rule">
+            <dt>72-hour window</dt>
+            <dd>Every story is recent and links straight to the original publisher.</dd>
+          </div>
+          <div class="method-rule">
+            <dt>No ads, no tracking</dt>
+            <dd>Free to read. No cookies, no site analytics, and no paid placement.</dd>
+          </div>
+        </dl>
       </div>
       <ul class="method-links">
         <li><a href="privacy.html">Privacy</a></li>
-        <li><a href="#signup-end">Get the weekday email</a></li>
+        <li><a href="quiz.html">Daily Signal quiz</a></li>
+        <li><a href="#signup-end">Get the email</a></li>
         <li><a href="#top" class="to-top">Back to top</a></li>
       </ul>
     </div>

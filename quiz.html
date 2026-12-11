@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="12 quick questions on how you take in the news. No signup needed to see your result.">
+  <meta name="theme-color" content="#F3EFE6">
+  <!-- Daily Signal quiz email form (MailerLite Form #2). Go-live config hook:
+       paste the form's JSONP subscribe URL, e.g.
+       https://assets.mailerlite.com/jsonp/2798749/forms/<FORM_ID>/subscribe
+       While empty, the email box on the results screen does not submit. -->
+  <meta name="upside-quiz-form-action" content="">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <title>What's your Daily Signal score? — The Upside</title>
+  <link rel="preload" href="fonts/font-6.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="signup.css">
+  <link rel="stylesheet" href="quiz.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="quiz-header">
+    <div class="quiz-header-inner">
+      <a class="quiz-brand" href="./">
+        <svg class="mark" width="24" height="24" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <path d="M4 27c9-5 19-5 28 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="18" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        </svg>
+        <span class="quiz-brand-title">The Upside</span>
+      </a>
+      <a class="quiz-back-link" href="./">&larr; Today's edition</a>
+    </div>
+  </header>
+
+  <main class="quiz-main" id="quiz-app">
+    <!-- 1. Intro -->
+    <section id="view-intro" aria-labelledby="quiz-title">
+      <p class="quiz-eyebrow">Daily Signal &middot; 12 questions &middot; Under 3 min</p>
+      <h1 class="quiz-title" id="quiz-title">What's your Daily Signal score?</h1>
+      <p class="quiz-sub">12 quick questions on how you take in the news, then a calmer way to stay informed. Takes under 3 minutes. No signup needed to see your result.</p>
+      <div class="quiz-trust-box">
+        <p>You get a score across four news-habit areas and one practical change to try this week.</p>
+        <p>Every live story on The Upside is checked against its original source, links straight to the publisher, and stays up for 72 hours.</p>
+      </div>
+      <button type="button" class="btn-primary" id="btn-start">Start the 12 questions</button>
+      <p class="quiz-meta-note">Free &middot; No account &middot; Answers stay on your device</p>
+    </section>
+
+    <!-- 2. One question per screen -->
+    <section id="view-question" hidden>
+      <div class="quiz-progress-head">
+        <span class="quiz-eyebrow quiz-eyebrow--accent" id="q-dim" style="margin:0;">Load</span>
+        <span class="quiz-step-count" id="q-count">Question 1 of 12</span>
+      </div>
+      <div class="quiz-track" aria-hidden="true"><div class="quiz-track-fill" id="q-fill" style="width:8.33%"></div></div>
+      <p class="quiz-eyebrow quiz-eyebrow--warm" id="q-badge" hidden>Knowledge check</p>
+      <h1 class="quiz-q-title" id="q-title" tabindex="-1"></h1>
+      <p class="quiz-q-hint" id="q-hint" hidden></p>
+      <div class="quiz-options" id="q-options" role="radiogroup" aria-labelledby="q-title"></div>
+      <div class="quiz-nav">
+        <button type="button" class="btn-back" id="btn-prev">&larr; Back</button>
+        <button type="button" class="btn-primary" id="btn-next" disabled>Next &rarr;</button>
+      </div>
+    </section>
+
+    <!-- 3. Results: never gated. Email signup sits below the score. -->
+    <section id="view-results" hidden>
+      <div class="result-card-box">
+        <p class="quiz-eyebrow">Your Daily Signal score</p>
+        <div class="score-lockup">
+          <span class="score-num" id="res-score">0</span>
+          <span class="score-denom">/ 55</span>
+        </div>
+        <h1 class="tier-name" id="res-tier" tabindex="-1"></h1>
+        <p class="tier-msg" id="res-msg"></p>
+        <div class="dim-list" id="res-dims"></div>
+      </div>
+
+      <div class="tip-callout">
+        <p class="quiz-eyebrow quiz-eyebrow--accent" id="res-tip-label" style="margin-bottom:6px;">One change to try</p>
+        <p id="res-tip-text"></p>
+        <p id="res-time-text" style="margin-top:8px;"></p>
+      </div>
+
+      <p class="q8-note" id="res-q8-note"></p>
+
+      <div id="res-blocks">
+        <section class="signup quiz-results-signup" data-slot="end" id="quiz-signup" aria-labelledby="quiz-signup-title">
+          <div class="signup-copy">
+            <h2 id="quiz-signup-title">Three good things</h2>
+            <p class="signup-lede">Free, no ads, two minutes—then you're done.</p>
+          </div>
+          <form class="quiz-signup-form" id="quiz-signup-form" method="post" novalidate>
+            <label class="signup-label" for="quiz-email">Email address</label>
+            <div class="signup-row">
+              <input class="signup-input" id="quiz-email" name="fields[email]" type="email" autocomplete="email" inputmode="email" required placeholder="john@smith.com" aria-describedby="quiz-consent quiz-signup-msg">
+              <input type="hidden" name="fields[signal_tier]" id="quiz-signal-tier" value="">
+              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="anticsrf" value="true">
+              <button class="signup-button" type="submit">Subscribe</button>
+            </div>
+            <p class="signup-consent" id="quiz-consent">Quiz answers stay on your device. If you subscribe, we send only your email address and result tier to MailerLite. We'll send a link to confirm first. Unsubscribe any time. <a href="privacy.html">How we handle your email</a>.</p>
+            <p class="signup-msg" id="quiz-signup-msg" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <a class="quiz-home-link" id="res-home-link" href="./" hidden>Add The Upside to your home screen</a>
+
+        <section class="share-section" id="quiz-share" aria-labelledby="share-heading">
+          <h2 id="share-heading">Share your Daily Signal score</h2>
+          <div class="share-canvas-wrap">
+            <canvas id="result-canvas" width="1080" height="1350" role="img" aria-label="Your Daily Signal result card"></canvas>
+          </div>
+          <div class="share-actions">
+            <button type="button" class="btn-primary" id="btn-share-card">Share result card</button>
+            <button type="button" class="btn-secondary" id="btn-download-card">Download card (PNG)</button>
+            <button type="button" class="btn-secondary" id="btn-copy-link">Copy quiz link</button>
+          </div>
+          <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+        </section>
+      </div>
+
+      <div class="quiz-footer-links">
+        <button type="button" id="btn-retake">Retake quiz</button>
+        <a href="./">Read today's edition &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="quiz.js"></script>
+  <script src="signup.js" defer></script>
+</body>
+</html>

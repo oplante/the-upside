@@ -11,7 +11,7 @@
      signup post go straight to the network.
    Bump VERSION when a shell file changes; old shell caches are deleted. The
    data cache is kept across versions. */
-const VERSION = "v8";
+const VERSION = "v9";
 // Cache Storage is shared by every page on oplante.github.io, so every name
 // carries this app's prefix. On activate, any other "upside-" cache is deleted
 // (older shells, and the retired /preview/ caches "upside-preview-*").
@@ -31,6 +31,9 @@ const SHELL = [
   "pwa.js",
   "install.js",
   "privacy.html",
+  "quiz.html",
+  "quiz.css",
+  "quiz.js",
   "go.html",
   "logo-mark.png",
   "manifest.webmanifest",

@@ -728,6 +728,7 @@ function cardHtml(story, variant, opts = {}) {
     ? `<a class="read" ${href}>${video ? "Watch" : "Read"} at ${source}&nbsp;<svg class="read-arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 6h8M7 3l3 3-3 3"/></svg></a>`
     : "";
   const whyHtml = whyNoteHtml(story, reasonId);
+  const shareHtml = preview && !story.is_sample ? shareButtonHtml(story, preview) : "";
   return `
     <article class="card${leadClass}" data-testid="story-card" data-category="${escapeHtml(
       story.category
@@ -753,12 +754,109 @@ function cardHtml(story, variant, opts = {}) {
         ${headlineOnly ? "" : `<p class="summary">${escapeHtml(story.summary)}</p>`}
         ${whyHtml}
         <div class="card-foot">
-          ${readHtml}${ytWatch ? ` <a class="yt-fallback" ${href}>Open on YouTube</a>` : ""}
+          ${readHtml}${ytWatch ? ` <a class="yt-fallback" ${href}>Open on YouTube</a>` : ""}${shareHtml}
         </div>
       </div>
     </article>
   `;
 }
+
+// ---- Per-card Share (Q1 2027, staged) ----
+// One tap: the system share sheet where there is one, else copy to clipboard
+// and show "Link copied" for 2 s. The payload is only the publisher's headline,
+// the original article URL (tracking parameters removed, none added) and
+// "via The Upside". No analytics, no network call.
+const SHARE_SITE_URL = "https://oplante.github.io/the-upside/";
+const SHARE_COPIED_MS = 2000;
+const TRACKING_PARAM = /^(utm_[a-z_]+|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|igshid|yclid|_hsenc|_hsmi|ref_src)$/i;
+
+function cleanShareUrl(value) {
+  const href = absoluteHttpUrl(value);
+  if (!href) return "";
+  const url = new URL(href);
+  for (const key of [...url.searchParams.keys()]) {
+    if (TRACKING_PARAM.test(key)) url.searchParams.delete(key);
+  }
+  return url.href;
+}
+
+function sharePayload(story) {
+  const headline = String(story?.headline || "").trim();
+  const url = cleanShareUrl(storyHref(story));
+  if (!headline || !url) return null;
+  return { title: headline, text: `${headline} — ${url} (via The Upside: ${SHARE_SITE_URL})` };
+}
+
+function shareButtonHtml(story, preview) {
+  const url = cleanShareUrl(preview);
+  if (!url || !String(story.headline || "").trim()) return "";
+  return `<button type="button" class="card-share" data-share-title="${escapeHtml(story.headline)}" data-share-url="${escapeHtml(url)}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M8 8l4-4 4 4"/><path d="M6 13v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-6"/></svg><span class="card-share-label" aria-live="polite">Share</span><span class="visually-hidden"> this story</span></button>`;
+}
+
+function copyText(text) {
+  const nav = typeof navigator !== "undefined" ? navigator : null;
+  if (nav && nav.clipboard && typeof nav.clipboard.writeText === "function") {
+    return nav.clipboard.writeText(text).then(() => true, () => legacyCopy(text));
+  }
+  return Promise.resolve(legacyCopy(text));
+}
+
+function legacyCopy(text) {
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand("copy");
+    ta.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
+function showShareCopied(btn, ok) {
+  const label = btn.querySelector(".card-share-label");
+  if (!label) return;
+  clearTimeout(btn._shareTimer);
+  label.textContent = ok ? "Link copied" : "Couldn't copy";
+  btn.classList.add("is-copied");
+  btn._shareTimer = setTimeout(() => {
+    label.textContent = "Share";
+    btn.classList.remove("is-copied");
+  }, SHARE_COPIED_MS);
+}
+
+async function shareStory(btn) {
+  const payload = sharePayload({ headline: btn.dataset.shareTitle, link: btn.dataset.shareUrl });
+  if (!payload) return "none";
+  const nav = typeof navigator !== "undefined" ? navigator : null;
+  if (nav && typeof nav.share === "function") {
+    try {
+      await nav.share(payload);
+      return "shared";
+    } catch (err) {
+      if (err && err.name === "AbortError") return "cancelled";
+      // Share sheet unavailable (e.g. not allowed here): fall back to copy.
+    }
+  }
+  const ok = await copyText(payload.text);
+  showShareCopied(btn, ok);
+  return ok ? "copied" : "failed";
+}
+
+function bindShareButtons() {
+  const feed = $("feed");
+  if (!feed) return;
+  feed.addEventListener("click", (event) => {
+    const btn = event.target.closest && event.target.closest("button.card-share");
+    if (btn) shareStory(btn);
+  });
+}
+// ---- end per-card Share ----
 
 // Front-page layout: lead + 2-story rail, a second row of 3, the mid-feed
 // signup slot (after story SIGNUP_AFTER), then a dense river of the rest.
@@ -1671,6 +1769,7 @@ async function init() {
   renderViewSwitch();
   bindViewSwitch();
   bindVideoTiles();
+  bindShareButtons();
   renderFilters();
   $("filters").addEventListener("keydown", (event) => {
     if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
