@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T12:01:06.831355+00:00",
+  "generated_at": "2026-12-11T12:31:02.664144+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 32, held for review 345, rejected 935. Carried 230 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 32, held for review 342, rejected 936. Carried 229 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -22,8 +22,8 @@
   },
   "stories": [
     {
-      "id": "009a1bf86f168672",
-      "headline": "\u2018Your Salvation Is in Getting Educated\u2019: How Her Mother\u2019s Words Shaped Nobel Laureate Navi Pillay",
+      "id": "923f27de1fe2ad74",
+      "headline": "Her Family Left a Tamil Nadu Village for Africa. Now, the Bus Driver's Daughter Has Won the Nobel Peace Prize",
       "summary": "",
       "category": "Community",
       "sources": [
