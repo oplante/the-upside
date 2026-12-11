@@ -1,10 +1,34 @@
 {
-  "generated_at": "2026-12-11T14:11:12.005974+00:00",
+  "generated_at": "2026-12-11T14:31:32.473751+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "fd1c17f1bbe9720a",
+          "headline": "Indian writers Anuj Chopra, Sonia Faleiro win $40,000 Whiting Nonfiction Grant for Works in Progress",
+          "link": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
+          "category": "World",
+          "published_at": "2026-12-08T14:30+00:00",
+          "summary": "Chopra and Faleiro are among the ten writers who were awarded the grant this year.",
+          "impact": {
+            "value": "$40,000",
+            "label": "Whiting Nonfiction Grant for Works in Progress"
+          },
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Scroll.in",
+              "url": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
+              "published_at": "2026-12-08T14:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T08:30:08.403658+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "3c9befd0c254d0a9",
           "headline": "More than 6,000 toys donated to Christmas appeal",

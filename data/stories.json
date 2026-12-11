@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T14:11:15.583586+00:00",
+  "generated_at": "2026-12-11T14:31:35.969214+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1071 headlines. Accepted 37, held for review 347, rejected 912. Carried 225 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 35, held for review 334, rejected 935. Carried 223 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "562340580c60c4bf",
+      "headline": "New Brazil jaguar reserve secures key wildlife corridor with Bolivia",
+      "summary": "Brazil on Thursday created a new jaguar refuge in the Pantanal wetlands that will link protected areas across Brazil and Bolivia in a zone larger than Belgium, a conservation group said in a statement.",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+          "published_at": "2026-12-11T11:20:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-11T11:20:01+00:00",
+      "positivity_score": 61,
+      "positivity_reason": "positive cues: conservation, protected; multiple outcome cues",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-11T14:30:00.906079+00:00",
+      "edition": "2026-12-11"
+    },
     {
       "id": "923f27de1fe2ad74",
       "headline": "Her Family Left a Tamil Nadu Village for Africa. Now, the Bus Driver's Daughter Has Won the Nobel Peace Prize",
@@ -306,40 +332,11 @@
       "new_today": false,
       "released_at": "2026-12-10T08:21:00.317640+00:00",
       "edition": "2026-12-10"
-    },
-    {
-      "id": "fd1c17f1bbe9720a",
-      "headline": "Indian writers Anuj Chopra, Sonia Faleiro win $40,000 Whiting Nonfiction Grant for Works in Progress",
-      "summary": "Chopra and Faleiro are among the ten writers who were awarded the grant this year.",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Scroll.in",
-          "url": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
-          "published_at": "2026-12-08T14:30+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T14:30+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "positive cues: progress, works; stated figure from the source; fact-check pass",
-      "why_good": "Chopra and Faleiro are among the ten writers who were awarded the grant this year.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://scroll.in/article/1097582/indian-writers-anuj-chopra-sonia-faleiro-win-40000-whiting-nonfiction-grant-for-works-in-progress",
-      "impact": {
-        "value": "$40,000",
-        "label": "Whiting Nonfiction Grant for Works in Progress"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T08:30:08.403658+00:00",
-      "edition": "2026-12-09"
     }
   ],
   "archive": {
     "editions": 17,
-    "stories": 84,
+    "stories": 85,
     "newest": "2026-12-09",
     "oldest": "2026-11-19"
   }
