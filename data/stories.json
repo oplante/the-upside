@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:02:26.285252+00:00",
+  "generated_at": "2026-12-11T00:42:07.756803+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1071 headlines. Accepted 48, held for review 356, rejected 898. Carried 231 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 49, held for review 361, rejected 914. Carried 243 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-10T14:30:00.750112+00:00",
       "edition": "2026-12-10"
     },
@@ -69,7 +69,7 @@
       "link": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-10T08:21:00.317640+00:00",
       "edition": "2026-12-10"
     },
@@ -361,63 +361,11 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "a049694f6d4bc642",
-      "headline": "Gobi Desert fossils reveal multiple velociraptor species",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
-          "published_at": "2026-12-08T00:20:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T00:20:08+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "concrete outcome language; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T22:17:00.622395+00:00",
-      "edition": "2026-12-08"
-    },
-    {
-      "id": "7a1994420e414c1a",
-      "headline": "Centenarians at Dublin nursing home celebrate milestones",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "RTE News",
-          "url": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
-          "published_at": "2026-12-08T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T08:30:08.403658+00:00",
-      "edition": "2026-12-09"
     }
   ],
   "archive": {
     "editions": 17,
-    "stories": 79,
+    "stories": 80,
     "newest": "2026-12-09",
     "oldest": "2026-11-19"
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:02:22.830701+00:00",
+  "generated_at": "2026-12-11T00:42:04.173103+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "a049694f6d4bc642",
+          "headline": "Gobi Desert fossils reveal multiple velociraptor species",
+          "link": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+          "category": "Science",
+          "published_at": "2026-12-08T00:20:08+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-gobi-fossils-reveal-multiple-velociraptor.html",
+              "published_at": "2026-12-08T00:20:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T22:17:00.622395+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "2c4e21a877b7ed1b",
           "headline": "Florida mangroves account for over $14 billion in home asset value, new study finds",
