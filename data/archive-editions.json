@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:40:25.057594+00:00",
+  "generated_at": "2026-12-11T18:21:12.662302+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "7f1616c6a6f376dc",
+          "headline": "Crac-King praise for Aardman Animation founders",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
+          "category": "World",
+          "published_at": "2026-12-08T17:25+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Bristol",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
+              "published_at": "2026-12-08T17:25+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T08:30:08.403658+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "fd1c17f1bbe9720a",
           "headline": "Indian writers Anuj Chopra, Sonia Faleiro win $40,000 Whiting Nonfiction Grant for Works in Progress",
