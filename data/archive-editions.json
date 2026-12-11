@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:34:47.251466+00:00",
+  "generated_at": "2026-12-11T19:01:02.910049+00:00",
   "days": 30,
   "editions": [
     {
@@ -159,6 +159,26 @@
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "2211009dc13648c7",
+          "headline": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
+          "link": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+          "category": "Science",
+          "published_at": "2026-12-08T19:00:09+00:00",
+          "summary": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+              "published_at": "2026-12-08T19:00:09+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "0e4396f0a9f621d0",
           "headline": "New civil judge court opens in Kotkhai",

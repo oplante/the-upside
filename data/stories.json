@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T18:34:50.589944+00:00",
+  "generated_at": "2026-12-11T19:01:06.269309+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 33, held for review 306, rejected 934. Carried 191 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 34, held for review 310, rejected 934. Carried 196 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -280,37 +280,11 @@
       "new_today": false,
       "released_at": "2026-12-09T11:30:00.558696+00:00",
       "edition": "2026-12-09"
-    },
-    {
-      "id": "2211009dc13648c7",
-      "headline": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
-      "summary": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
-          "published_at": "2026-12-08T19:00:09+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T19:00:09+00:00",
-      "positivity_score": 58,
-      "positivity_reason": "positive cues: study finds; concrete outcome language",
-      "why_good": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
     "editions": 18,
-    "stories": 87,
+    "stories": 88,
     "newest": "2026-12-10",
     "oldest": "2026-11-19"
   }
