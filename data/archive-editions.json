@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-11T16:34:54.791833+00:00",
+  "generated_at": "2026-12-11T17:01:40.454116+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-10",
+      "stories": [
+        {
+          "id": "42531fafbdfc60c8",
+          "headline": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
+          "link": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+          "category": "Culture",
+          "published_at": "2026-12-08T16:56:29+00:00",
+          "summary": "Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after restoration.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian Culture",
+              "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
+              "published_at": "2026-12-08T16:56:29+00:00"
+            }
+          ],
+          "released_at": "2026-12-10T08:21:00.317640+00:00",
+          "edition": "2026-12-10",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-09",
       "stories": [

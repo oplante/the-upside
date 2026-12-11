@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T16:34:58.619425+00:00",
+  "generated_at": "2026-12-11T17:01:44.034460+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 38, held for review 331, rejected 926. Carried 214 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 39, held for review 323, rejected 928. Carried 208 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -306,38 +306,12 @@
       "new_today": false,
       "released_at": "2026-12-09T08:30:08.403658+00:00",
       "edition": "2026-12-09"
-    },
-    {
-      "id": "42531fafbdfc60c8",
-      "headline": "Rome opens ruins of gladiator training school to the public after \u20ac3.5m restoration",
-      "summary": "Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after restoration.",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "The Guardian Culture",
-          "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-          "published_at": "2026-12-08T16:56:29+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T16:56:29+00:00",
-      "positivity_score": 76,
-      "positivity_reason": "positive cues: restoration, opened, opens; improvement framing of a grim topic; concrete outcome language; stated figure from the source",
-      "why_good": "Built during the reign of the emperor Domitian (AD81-96), Ludus Magnus was the largest gladiatorial school in the ancient city.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-10T08:21:00.317640+00:00",
-      "edition": "2026-12-10"
     }
   ],
   "archive": {
-    "editions": 17,
-    "stories": 85,
-    "newest": "2026-12-09",
+    "editions": 18,
+    "stories": 86,
+    "newest": "2026-12-10",
     "oldest": "2026-11-19"
   }
 }
