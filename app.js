@@ -387,7 +387,8 @@ function inView(story) {
 
 function categoryCounts(data) {
   const counts = Object.fromEntries(TAXONOMY.map((c) => [c, 0]));
-  for (const story of editionStories(data)) {
+  const stories = data === state.data ? mergedFeedEditions().flatMap((e) => e.stories) : editionStories(data);
+  for (const story of stories) {
     if (story && Object.prototype.hasOwnProperty.call(counts, story.category)) {
       counts[story.category] += 1;
     }
@@ -869,8 +870,35 @@ function editionSectionHtml(edition, index, count) {
 
 // Editions for the current category view (editions with nothing in the
 // chosen category are skipped).
+// Merge at render (10 Dec 2026, PM): an archived edition whose date matches a
+// main-feed edition in the same Articles/Videos view is not shown under
+// "Earlier editions". Its stories that are not already in the feed (story URL
+// dedupe) are appended to the end of that main-feed edition, in archive
+// order, and the edition's count includes them. Usual card rules apply
+// (headline-only stays headline-only). Render only: no data changes.
+function mergedFeedEditions() {
+  const feed = buildEditions(state.data);
+  if (!state.archive) return feed;
+  const feedKeys = new Set(feed.map((e) => e.key));
+  const feedUrls = feedStoryUrls();
+  const extra = new Map();
+  for (const e of state.archive.editions || []) {
+    if (!e || !DAY_KEY.test(String(e.key || "")) || !Array.isArray(e.stories) || !feedKeys.has(e.key)) continue;
+    const list = extra.get(e.key) || [];
+    for (const st of e.stories) {
+      if (!st || !inView(st)) continue;
+      const k = storyUrlKey(st);
+      if (k && feedUrls.has(k)) continue;
+      if (k) feedUrls.add(k);
+      list.push(st);
+    }
+    extra.set(e.key, list);
+  }
+  return feed.map((e) => (extra.get(e.key)?.length ? { key: e.key, stories: [...e.stories, ...extra.get(e.key)] } : e));
+}
+
 function visibleEditions() {
-  const all = buildEditions(state.data);
+  const all = mergedFeedEditions();
   if (state.category === "All") return all;
   return all
     .map((e) => ({ key: e.key, stories: e.stories.filter((s) => s.category === state.category) }))
@@ -884,10 +912,46 @@ function hasArchive(data = state.data) {
   return Boolean(data && !data.is_sample && data.archive && Number(data.archive.editions) > 0);
 }
 
+// Story dedupe at render (10 Dec 2026, PM): under "Earlier editions", hide an
+// archived story whose URL (the card link, storyHref) is already in the main
+// feed, in the same Articles/Videos view. An archived edition left with no
+// stories is hidden; one with some stories left keeps its header and counts
+// the remaining stories. If every archived edition is empty, the "Earlier
+// editions" divider is not shown (archiveHtml). Render only: no data changes.
+function storyUrlKey(story) {
+  const href = storyHref(story);
+  if (!href) return "";
+  try {
+    const u = new URL(href);
+    u.hash = "";
+    return `${u.hostname.toLowerCase().replace(/^www\./, "")}${u.pathname.replace(/\/+$/, "")}${u.search}`;
+  } catch {
+    return href;
+  }
+}
+
+function feedStoryUrls() {
+  const urls = new Set();
+  for (const story of state.data?.stories || []) {
+    if (!story || !inView(story)) continue;
+    const k = storyUrlKey(story);
+    if (k) urls.add(k);
+  }
+  return urls;
+}
+
 function archiveEditions() {
+  const feedUrls = feedStoryUrls();
+  const feedKeys = new Set(buildEditions(state.data).map((e) => e.key));
   const all = (state.archive?.editions || [])
     .filter((e) => e && DAY_KEY.test(String(e.key || "")) && Array.isArray(e.stories))
-    .map((e) => ({ key: e.key, stories: e.stories.filter((s) => s && inView(s)).slice(0, EDITION_CAP) }))
+    .filter((e) => !feedKeys.has(e.key))
+    .map((e) => ({
+      key: e.key,
+      stories: e.stories
+        .filter((s) => s && inView(s) && !feedUrls.has(storyUrlKey(s)))
+        .slice(0, EDITION_CAP),
+    }))
     .filter((e) => e.stories.length);
   if (state.category === "All") return all;
   return all
@@ -1006,7 +1070,7 @@ async function loadNextEdition(opts = {}) {
     if (!archiveRemaining() && !state.archiveError) return false;
     if (!state.archive) {
       try {
-        state.archive = await fetchArchive();
+        state.archive = await fetchArchiveOnce();
         state.archiveError = false;
       } catch {
         state.archiveError = true;
@@ -1052,10 +1116,36 @@ function renderViewSwitch() {
 
 // The Videos view opens every archived edition, so the archive file is fetched
 // first. A failed fetch is left to the usual "try again" Load more.
+// Articles view (10 Dec 2026, PM): fetch the archive in the background after
+// the first render, so archived editions dated like a main-feed edition are
+// merged into it without waiting for Load more. A full re-render follows.
+// Load more / auto-load share the same in-flight fetch (archiveFetch).
+let archiveFetch = null;
+function fetchArchiveOnce() {
+  if (!archiveFetch) {
+    archiveFetch = fetchArchive().finally(() => { archiveFetch = null; });
+  }
+  return archiveFetch;
+}
+
+async function prefetchArchiveForMerge(reload = false) {
+  if (state.view !== "articles" || !hasArchive()) return;
+  if (state.archive && !reload) return;
+  try {
+    const data = await fetchArchiveOnce();
+    state.archive = data;
+    state.archiveError = false;
+  } catch {
+    if (!state.archive) state.archiveError = true;
+  }
+  renderFilters();
+  renderFeed();
+}
+
 async function ensureArchiveForVideos() {
   if (state.view !== "videos" || !hasArchive() || state.archive) return;
   try {
-    state.archive = await fetchArchive();
+    state.archive = await fetchArchiveOnce();
     state.archiveError = false;
   } catch {
     state.archiveError = true;
@@ -1606,6 +1696,7 @@ async function init() {
     ensureNonEmptyCategory();
     renderFilters();
     renderFeed();
+    prefetchArchiveForMerge();
   } catch (err) {
     $("status").textContent = "The feed is temporarily unavailable. Please try again soon.";
     $("empty").hidden = false;

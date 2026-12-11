@@ -11,7 +11,7 @@
      signup post go straight to the network.
    Bump VERSION when a shell file changes; old shell caches are deleted. The
    data cache is kept across versions. */
-const VERSION = "v7";
+const VERSION = "v8";
 // Cache Storage is shared by every page on oplante.github.io, so every name
 // carries this app's prefix. On activate, any other "upside-" cache is deleted
 // (older shells, and the retired /preview/ caches "upside-preview-*").
