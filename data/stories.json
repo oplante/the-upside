@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T11:01:06.455952+00:00",
+  "generated_at": "2026-12-11T11:58:14.571148+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 30, held for review 368, rejected 924. Carried 241 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 32, held for review 344, rejected 943. Carried 237 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,58 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "009a1bf86f168672",
+      "headline": "\u2018Your Salvation Is in Getting Educated\u2019: How Her Mother\u2019s Words Shaped Nobel Laureate Navi Pillay",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "The Better India",
+          "url": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
+          "published_at": "2026-12-11T10:06:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-11T10:06:40+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "solutions-focused source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-11T11:56:59.068003+00:00",
+      "edition": "2026-12-11"
+    },
+    {
+      "id": "fffa1494cd0a1ec1",
+      "headline": "Drug works against brain tumors in HER2-low patients",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+          "published_at": "2026-12-10T20:20:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-10T20:20:10+00:00",
+      "positivity_score": 49,
+      "positivity_reason": "positive cues: treatment, works; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-11T11:56:59.068003+00:00",
+      "edition": "2026-12-11"
+    },
     {
       "id": "598a18e7184b2485",
       "headline": "Guardian readers raise over \u00a3100,000 for charity appeal in less than a week",
