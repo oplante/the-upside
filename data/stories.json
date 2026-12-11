@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T12:31:02.664144+00:00",
+  "generated_at": "2026-12-11T13:02:27.209176+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 32, held for review 342, rejected 936. Carried 229 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 32, held for review 342, rejected 934. Carried 227 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -331,32 +331,6 @@
         "value": "$40,000",
         "label": "Whiting Nonfiction Grant for Works in Progress"
       },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T08:30:08.403658+00:00",
-      "edition": "2026-12-09"
-    },
-    {
-      "id": "3c9befd0c254d0a9",
-      "headline": "More than 6,000 toys donated to Christmas appeal",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC England",
-          "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
-          "published_at": "2026-12-08T12:32+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T12:32+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: donated; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
-      "impact": null,
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-09T08:30:08.403658+00:00",
