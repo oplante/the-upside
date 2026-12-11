@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:24:30.819538+00:00",
+  "generated_at": "2026-12-11T06:30:56.591553+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-08",
       "stories": [
+        {
+          "id": "0e4396f0a9f621d0",
+          "headline": "New civil judge court opens in Kotkhai",
+          "link": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
+          "category": "World",
+          "published_at": "2026-12-08T07:51+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times Cities",
+              "url": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
+              "published_at": "2026-12-08T07:51+05:30"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a049694f6d4bc642",
           "headline": "Gobi Desert fossils reveal multiple velociraptor species",
@@ -163,31 +183,6 @@
               "name": "Good News Network",
               "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
               "published_at": "2026-12-07T17:30:27+00:00"
-            }
-          ],
-          "released_at": "2026-12-08T21:00:00.331644+00:00",
-          "edition": "2026-12-08",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "0c4e56bd92105ad3",
-          "headline": "Otters make 'remarkable' return to rivers after 50 years",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
-          "category": "Environment",
-          "published_at": "2026-12-07T06:30:24+00:00",
-          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "BBC Science & Environment",
-              "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
-              "published_at": "2026-12-07T06:30:24+00:00"
-            },
-            {
-              "name": "BBC Science & Environment",
-              "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
-              "published_at": "2026-12-07T10:51:08+00:00"
             }
           ],
           "released_at": "2026-12-08T21:00:00.331644+00:00",
