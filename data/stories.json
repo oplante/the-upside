@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T00:42:07.756803+00:00",
+  "generated_at": "2026-12-11T06:24:34.186371+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 49, held for review 361, rejected 914. Carried 243 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 52, held for review 368, rejected 911. Carried 250 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 29. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -335,37 +335,11 @@
       "new_today": false,
       "released_at": "2026-12-09T08:30:08.403658+00:00",
       "edition": "2026-12-09"
-    },
-    {
-      "id": "0e4396f0a9f621d0",
-      "headline": "New civil judge court opens in Kotkhai",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Hindustan Times Cities",
-          "url": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
-          "published_at": "2026-12-08T07:51+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T07:51+05:30",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.hindustantimes.com/cities/chandigarh-news/new-civil-judge-court-opens-in-kotkhai-101796671381382.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-08T21:00:00.331644+00:00",
-      "edition": "2026-12-08"
     }
   ],
   "archive": {
     "editions": 17,
-    "stories": 80,
+    "stories": 81,
     "newest": "2026-12-09",
     "oldest": "2026-11-19"
   }

@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-11T00:42:04.173103+00:00",
+  "generated_at": "2026-12-11T06:24:30.819538+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "7a1994420e414c1a",
+          "headline": "Centenarians at Dublin nursing home celebrate milestones",
+          "link": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
+          "category": "World",
+          "published_at": "2026-12-08T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RTE News",
+              "url": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays",
+              "published_at": "2026-12-08T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T08:30:08.403658+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "9de48263f19b89fe",
           "headline": "Portable Flamingo microscope captures living tissue in 3D at a fraction of commercial systems' cost",
