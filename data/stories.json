@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T17:01:44.034460+00:00",
+  "generated_at": "2026-12-11T17:40:28.839778+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 39, held for review 323, rejected 928. Carried 208 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 33, held for review 310, rejected 946. Carried 207 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -71,6 +71,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-11T11:56:59.068003+00:00",
+      "edition": "2026-12-11"
+    },
+    {
+      "id": "764d8203ed6ab8e7",
+      "headline": "After eight years in space, two spacecraft make history at Mercury",
+      "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "ScienceDaily Technology",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+          "published_at": "2026-12-11T05:11:18+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-11T05:11:18+00:00",
+      "positivity_score": 52,
+      "positivity_reason": "positive cues: made history",
+      "why_good": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-11T17:30:22.394856+00:00",
       "edition": "2026-12-11"
     },
     {
@@ -280,32 +306,6 @@
       "new_today": false,
       "released_at": "2026-12-08T21:00:00.331644+00:00",
       "edition": "2026-12-08"
-    },
-    {
-      "id": "7f1616c6a6f376dc",
-      "headline": "Crac-King praise for Aardman Animation founders",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC Bristol",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
-          "published_at": "2026-12-08T17:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T17:25+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d2n422n2o",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T08:30:08.403658+00:00",
-      "edition": "2026-12-09"
     }
   ],
   "archive": {
