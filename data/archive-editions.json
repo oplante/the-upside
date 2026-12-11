@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:10:57.675770+00:00",
+  "generated_at": "2026-12-11T23:16:32.164894+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "1f9afaeb1f3e8762",
+          "headline": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+          "category": "Science",
+          "published_at": "2026-12-08T22:09:10+00:00",
+          "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+              "published_at": "2026-12-08T22:09:10+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T11:30:00.558696+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7f1616c6a6f376dc",
           "headline": "Crac-King praise for Aardman Animation founders",
