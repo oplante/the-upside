@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-11T13:02:23.704890+00:00",
+  "generated_at": "2026-12-11T14:11:12.005974+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "3c9befd0c254d0a9",
+          "headline": "More than 6,000 toys donated to Christmas appeal",
+          "link": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+          "category": "World",
+          "published_at": "2026-12-08T12:32+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC England",
+              "url": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
+              "published_at": "2026-12-08T12:32+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T08:30:08.403658+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ade54cc3cdfbf7a0",
           "headline": "Corcept gains EC marketing approval for relacorilant combo therapy",
