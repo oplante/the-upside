@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-11T10:30:57.703676+00:00",
+  "generated_at": "2026-12-11T11:01:02.972645+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-09",
       "stories": [
+        {
+          "id": "ade54cc3cdfbf7a0",
+          "headline": "Corcept gains EC marketing approval for relacorilant combo therapy",
+          "link": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
+          "category": "Health",
+          "published_at": "2026-12-08T10:02+00:00",
+          "summary": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics’ Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Pharmaceutical Technology",
+              "url": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
+              "published_at": "2026-12-08T10:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-09T08:30:08.403658+00:00",
+          "edition": "2026-12-09",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7a1994420e414c1a",
           "headline": "Centenarians at Dublin nursing home celebrate milestones",
@@ -183,6 +203,31 @@
               "name": "Good News Network",
               "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
               "published_at": "2026-12-07T17:30:27+00:00"
+            }
+          ],
+          "released_at": "2026-12-08T21:00:00.331644+00:00",
+          "edition": "2026-12-08",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "0c4e56bd92105ad3",
+          "headline": "Otters make 'remarkable' return to rivers after 50 years",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+          "category": "Environment",
+          "published_at": "2026-12-07T06:30:24+00:00",
+          "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+              "published_at": "2026-12-07T06:30:24+00:00"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
+              "published_at": "2026-12-07T10:51:08+00:00"
             }
           ],
           "released_at": "2026-12-08T21:00:00.331644+00:00",
