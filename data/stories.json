@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T10:01:05.406593+00:00",
+  "generated_at": "2026-12-11T10:31:01.014507+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 31, held for review 368, rejected 921. Carried 239 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 30, held for review 370, rejected 923. Carried 242 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -304,32 +304,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.bbc.co.uk/news/articles/ckx281l2zlndo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T08:30:08.403658+00:00",
-      "edition": "2026-12-09"
-    },
-    {
-      "id": "ade54cc3cdfbf7a0",
-      "headline": "Corcept gains EC marketing approval for relacorilant combo therapy",
-      "summary": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Pharmaceutical Technology",
-          "url": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
-          "published_at": "2026-12-08T10:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-08T10:02+00:00",
-      "positivity_score": 39,
-      "positivity_reason": "positive cues: therapy; fact-check pass",
-      "why_good": "The European Commission (EC) has granted marketing approval for Corcept Therapeutics\u2019 Lifyorli (relacorilant) for use alongside nab-paclitaxel in adults with platinum-resistant ovarian cancer.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.pharmaceutical-technology.com/news/corcept-ec-marketing-approval-relacorilant",
       "impact": null,
       "no_lead": false,
       "new_today": false,
