@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T12:31:00.518350+00:00",
+  "generated_at": "2026-12-12T14:13:26.228094+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 35, held for review 295, rejected 931. Carried 179 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 38, held for review 293, rejected 929. Carried 178 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -257,37 +257,11 @@
       "new_today": false,
       "released_at": "2026-12-10T08:21:00.317640+00:00",
       "edition": "2026-12-10"
-    },
-    {
-      "id": "b0f6e78ec7393798",
-      "headline": "In Brazil, restoration projects help communities lead on conservation",
-      "summary": "",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "Mongabay",
-          "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-          "published_at": "2026-12-09T14:00:39+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-09T14:00:39+00:00",
-      "positivity_score": 65,
-      "positivity_reason": "positive cues: restoration, conservation; multiple outcome cues; improvement framing of a grim topic; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-09T18:17:12.375549+00:00",
-      "edition": "2026-12-09"
     }
   ],
   "archive": {
     "editions": 18,
-    "stories": 89,
+    "stories": 90,
     "newest": "2026-12-10",
     "oldest": "2026-11-19"
   }
