@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T10:05:36.959535+00:00",
+  "generated_at": "2026-12-12T10:31:01.868071+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 34, held for review 298, rejected 929. Carried 179 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 35, held for review 297, rejected 930. Carried 180 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -72,6 +72,35 @@
       "new_today": false,
       "released_at": "2026-12-11T11:56:59.068003+00:00",
       "edition": "2026-12-11"
+    },
+    {
+      "id": "a7d525a71dd07f4a",
+      "headline": "Christmas gifts donated for 1,400 children",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC Bristol",
+          "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+          "published_at": "2026-12-11T06:15+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-11T06:15+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "positive cues: donated; stated figure from the source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+      "impact": {
+        "value": "1,400",
+        "label": "Christmas gifts donated for children"
+      },
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-12T10:30:00.901268+00:00",
+      "edition": "2026-12-12"
     },
     {
       "id": "764d8203ed6ab8e7",
