@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T23:31:04.330959+00:00",
+  "generated_at": "2026-12-12T00:47:45.559000+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 33, held for review 303, rejected 927. Carried 181 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 34, held for review 296, rejected 931. Carried 179 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-11T14:30:00.906079+00:00",
       "edition": "2026-12-11"
     },
@@ -69,7 +69,7 @@
       "link": "https://thebetterindia.com/changemakers/navi-pillay-nobel-peace-prize-journey-12898870",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-11T11:56:59.068003+00:00",
       "edition": "2026-12-11"
     },
@@ -95,7 +95,7 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-11T17:30:22.394856+00:00",
       "edition": "2026-12-11"
     },
