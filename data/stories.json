@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T18:34:44.586925+00:00",
+  "generated_at": "2026-12-12T20:32:23.303425+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 43, held for review 285, rejected 930. Carried 177 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 41, held for review 274, rejected 933. Carried 167 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -392,37 +392,11 @@
       "new_today": false,
       "released_at": "2026-12-10T08:21:00.317640+00:00",
       "edition": "2026-12-10"
-    },
-    {
-      "id": "54284a827f5f5b7b",
-      "headline": "NASA\u2019s Chandra Confirms Record-Breaking Black Hole Pair",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-          "published_at": "2026-12-09T19:46:11+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-09T19:46:11+00:00",
-      "positivity_score": 49,
-      "positivity_reason": "positive cues: record-breaking; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-10T08:21:00.317640+00:00",
-      "edition": "2026-12-10"
     }
   ],
   "archive": {
     "editions": 18,
-    "stories": 90,
+    "stories": 91,
     "newest": "2026-12-10",
     "oldest": "2026-11-19"
   }

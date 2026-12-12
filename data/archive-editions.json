@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-12T18:34:41.349063+00:00",
+  "generated_at": "2026-12-12T20:32:19.647120+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-10",
       "stories": [
+        {
+          "id": "54284a827f5f5b7b",
+          "headline": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+          "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+          "category": "Science",
+          "published_at": "2026-12-09T19:46:11+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+              "published_at": "2026-12-09T19:46:11+00:00"
+            }
+          ],
+          "released_at": "2026-12-10T08:21:00.317640+00:00",
+          "edition": "2026-12-10",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "42531fafbdfc60c8",
           "headline": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
