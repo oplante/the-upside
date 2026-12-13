@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T10:01:54.333043+00:00",
+  "generated_at": "2026-12-13T10:31:23.974444+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1055 headlines. Accepted 41, held for review 254, rejected 898. Carried 139 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 23. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 34, held for review 252, rejected 929. Carried 137 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,84 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "ee218fc9d245f80e",
+      "headline": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+      "summary": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+          "published_at": "2026-12-12T22:00:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-12T22:00:04+00:00",
+      "positivity_score": 52,
+      "positivity_reason": "stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-13T10:30:20.632544+00:00",
+      "edition": "2026-12-13"
+    },
+    {
+      "id": "bcb9bc9bd9c56efb",
+      "headline": "Donated gifts ensure aged care residents share the joy of Christmas",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "ABC AU Just In",
+          "url": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
+          "published_at": "2026-12-12T21:20+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-12T21:20+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: donated; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-13T10:30:20.632544+00:00",
+      "edition": "2026-12-13"
+    },
+    {
+      "id": "81bf46e331e4d0bb",
+      "headline": "New supported housing scheme opens for homeless",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "BBC Northamptonshire",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
+          "published_at": "2026-12-12T06:21+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-12T06:21+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-13T10:30:20.632544+00:00",
+      "edition": "2026-12-13"
+    },
     {
       "id": "4d3ac80705c37c9e",
       "headline": "Chennai Corporation creates sponge park in open space in Mathur",
@@ -171,10 +249,7 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
-      "impact": {
-        "value": "1,400",
-        "label": "Christmas gifts donated for children"
-      },
+      "impact": null,
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-12T10:30:00.901268+00:00",
@@ -245,6 +320,11 @@
         },
         {
           "name": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week",
+          "published_at": "2026-12-12T06:00+00:00"
+        },
+        {
+          "name": "Dezeen",
           "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
           "published_at": "2026-12-10T16:00+00:00"
         }
@@ -288,6 +368,32 @@
       "new_today": false,
       "released_at": "2026-12-11T11:56:59.068003+00:00",
       "edition": "2026-12-11"
+    },
+    {
+      "id": "f368698b06161d68",
+      "headline": "Watch: Lift tower lights up skyline for Christmas",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC Northamptonshire",
+          "url": "https://www.bbc.co.uk/news/videos/cwp9dldnykkdo",
+          "published_at": "2026-12-10T15:38+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-10T15:38+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/videos/cwp9dldnykkdo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-13T10:30:20.632544+00:00",
+      "edition": "2026-12-13"
     },
     {
       "id": "598a18e7184b2485",
