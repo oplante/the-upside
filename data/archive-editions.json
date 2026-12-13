@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-13T06:08:14.099665+00:00",
+  "generated_at": "2026-12-13T06:36:25.013851+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-12",
+      "stories": [
+        {
+          "id": "554a761efac21f19",
+          "headline": "First Generic Progesterone Vaginal Gel Approved for Infertility",
+          "link": "https://www.medpagetoday.com/endocrinology/infertility/124229",
+          "category": "World",
+          "published_at": "2026-12-10T00:00+00:00",
+          "summary": "The FDA on Thursday approved the first generic progesterone vaginal gel, 8%, for infertile women with progesterone deficiency undergoing assisted reproductive technology (ART) treatment.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "MedPage Today",
+              "url": "https://www.medpagetoday.com/endocrinology/infertility/124229",
+              "published_at": "2026-12-10T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-12T15:30:00.337937+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-10",
       "stories": [
