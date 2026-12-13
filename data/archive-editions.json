@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:59:55.836112+00:00",
+  "generated_at": "2026-12-13T20:38:34.857768+00:00",
   "days": 30,
   "editions": [
     {
@@ -47,6 +47,31 @@
           ],
           "released_at": "2026-12-12T15:30:00.337937+00:00",
           "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
+      "key": "2026-12-11",
+      "stories": [
+        {
+          "id": "fffa1494cd0a1ec1",
+          "headline": "Drug works against brain tumors in HER2-low patients",
+          "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+          "category": "Health",
+          "published_at": "2026-12-10T20:20:10+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
+              "published_at": "2026-12-10T20:20:10+00:00"
+            }
+          ],
+          "released_at": "2026-12-11T11:56:59.068003+00:00",
+          "edition": "2026-12-11",
           "new_today": false,
           "archived": true
         }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T19:59:58.942318+00:00",
+  "generated_at": "2026-12-13T20:38:37.884969+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 36, held for review 242, rejected 918. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 35, held for review 244, rejected 916. Carried 113 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -337,37 +337,11 @@
       "new_today": false,
       "released_at": "2026-12-12T15:30:00.337937+00:00",
       "edition": "2026-12-12"
-    },
-    {
-      "id": "fffa1494cd0a1ec1",
-      "headline": "Drug works against brain tumors in HER2-low patients",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
-          "published_at": "2026-12-10T20:20:10+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-10T20:20:10+00:00",
-      "positivity_score": 49,
-      "positivity_reason": "positive cues: treatment, works; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-drug-brain-tumors-her2-patients.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-11T11:56:59.068003+00:00",
-      "edition": "2026-12-11"
     }
   ],
   "archive": {
-    "editions": 20,
-    "stories": 96,
+    "editions": 21,
+    "stories": 97,
     "newest": "2026-12-13",
     "oldest": "2026-11-19"
   }
