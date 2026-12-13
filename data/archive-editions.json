@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-12T21:31:43.282994+00:00",
+  "generated_at": "2026-12-13T06:08:14.099665+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-10",
       "stories": [
+        {
+          "id": "72a9bcb4982c3be3",
+          "headline": "The Ph.D. that took more than 50 years: Graduate completes study of ancient Greek money",
+          "link": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+          "category": "Science",
+          "published_at": "2026-12-10T01:00:04+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-phd-years-ancient-greek-money.html",
+              "published_at": "2026-12-10T01:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-10T08:21:00.317640+00:00",
+          "edition": "2026-12-10",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "b3bf38a8f14a5762",
+          "headline": "Taking preventive statins in middle age offers health benefits for up to 30 years, follow-up study finds",
+          "link": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
+          "category": "Health",
+          "published_at": "2026-12-09T22:10:08+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-statins-middle-age-health-benefits.html",
+              "published_at": "2026-12-09T22:10:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-10T08:21:00.317640+00:00",
+          "edition": "2026-12-10",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "54284a827f5f5b7b",
           "headline": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
