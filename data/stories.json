@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T15:46:28.649607+00:00",
+  "generated_at": "2026-12-13T16:26:38.629021+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 36, held for review 252, rejected 919. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 35, held for review 250, rejected 918. Carried 121 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -322,11 +322,6 @@
           "name": "Dezeen",
           "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week",
           "published_at": "2026-12-12T06:00+00:00"
-        },
-        {
-          "name": "Dezeen",
-          "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
-          "published_at": "2026-12-10T16:00+00:00"
         }
       ],
       "source_count": 2,
@@ -371,9 +366,9 @@
     }
   ],
   "archive": {
-    "editions": 19,
-    "stories": 95,
-    "newest": "2026-12-12",
+    "editions": 20,
+    "stories": 96,
+    "newest": "2026-12-13",
     "oldest": "2026-11-19"
   }
 }

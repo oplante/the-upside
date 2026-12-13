@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-13T15:46:24.822684+00:00",
+  "generated_at": "2026-12-13T16:26:34.731508+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-13",
+      "stories": [
+        {
+          "id": "f368698b06161d68",
+          "headline": "Watch: Lift tower lights up skyline for Christmas",
+          "link": "https://www.bbc.co.uk/news/videos/cwp9dldnykkdo",
+          "category": "World",
+          "published_at": "2026-12-10T15:38+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Northamptonshire",
+              "url": "https://www.bbc.co.uk/news/videos/cwp9dldnykkdo",
+              "published_at": "2026-12-10T15:38+00:00"
+            }
+          ],
+          "released_at": "2026-12-13T10:30:20.632544+00:00",
+          "edition": "2026-12-13",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-12",
       "stories": [
