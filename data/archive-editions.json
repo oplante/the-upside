@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:55:08.464681+00:00",
+  "generated_at": "2026-12-14T17:00:59.291745+00:00",
   "days": 30,
   "editions": [
     {
@@ -55,6 +55,26 @@
     {
       "key": "2026-12-12",
       "stories": [
+        {
+          "id": "d9ec38a0279fa1e6",
+          "headline": "Saplings planted to enhance green cover in Madurai",
+          "link": "https://www.thehindu.com/news/cities/Madurai/saplings-planted-to-enhance-green-cover-in-madurai/article71805374.ece",
+          "category": "World",
+          "published_at": "2026-12-11T22:19+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu Cities",
+              "url": "https://www.thehindu.com/news/cities/Madurai/saplings-planted-to-enhance-green-cover-in-madurai/article71805374.ece",
+              "published_at": "2026-12-11T22:19+05:30"
+            }
+          ],
+          "released_at": "2026-12-12T15:30:00.337937+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a7d525a71dd07f4a",
           "headline": "Christmas gifts donated for 1,400 children",
