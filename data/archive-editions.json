@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:00:58.717331+00:00",
+  "generated_at": "2026-12-14T12:35:22.990860+00:00",
   "days": 30,
   "editions": [
     {
@@ -95,6 +95,26 @@
     {
       "key": "2026-12-11",
       "stories": [
+        {
+          "id": "562340580c60c4bf",
+          "headline": "New Brazil jaguar reserve secures key wildlife corridor with Bolivia",
+          "link": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+          "category": "Environment",
+          "published_at": "2026-12-11T11:20:01+00:00",
+          "summary": "Brazil on Thursday created a new jaguar refuge in the Pantanal wetlands that will link protected areas across Brazil and Bolivia in a zone larger than Belgium, a conservation group said in a statement.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html",
+              "published_at": "2026-12-11T11:20:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-11T14:30:00.906079+00:00",
+          "edition": "2026-12-11",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "923f27de1fe2ad74",
           "headline": "Her Family Left a Tamil Nadu Village for Africa. Now, the Bus Driver's Daughter Has Won the Nobel Peace Prize",
