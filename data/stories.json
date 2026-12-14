@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T14:13:01.679017+00:00",
+  "generated_at": "2026-12-14T14:35:47.715938+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 42, held for review 226, rejected 913. Carried 106 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 38, held for review 227, rejected 922. Carried 112 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "a5c19aa6737a4c4b",
+      "headline": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+          "published_at": "2026-12-14T12:08:28+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T12:08:28+00:00",
+      "positivity_score": 63,
+      "positivity_reason": "positive cues: improves, improved, treatment; multiple outcome cues; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
+      "edition": "2026-12-14"
+    },
     {
       "id": "0ea52586952d9878",
       "headline": "Expanded North Shore respite house re-opens after repair delays",
@@ -204,6 +230,58 @@
       "edition": "2026-12-14"
     },
     {
+      "id": "3171c3c6200a61b9",
+      "headline": "Serengeti, Kilimanjaro crowned world\u2019s best in double WTA\u2019s triumph",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Daily News Tanzania",
+          "url": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
+          "published_at": "2026-12-13T12:12+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T12:12+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
+      "edition": "2026-12-14"
+    },
+    {
+      "id": "58aa79dbcb3660af",
+      "headline": "Beavers arrive at sanctuary before re-wilding",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC England Cornwall",
+          "url": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
+          "published_at": "2026-12-13T07:21+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T07:21+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
+      "edition": "2026-12-14"
+    },
+    {
       "id": "9782eea9e4ffd9f5",
       "headline": "Community clean up restores litter-strewn woodland",
       "summary": "",
@@ -227,6 +305,37 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
+      "edition": "2026-12-14"
+    },
+    {
+      "id": "d1006d32a45539e6",
+      "headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
+      "summary": "",
+      "category": "Sports",
+      "sources": [
+        {
+          "name": "Yonhap News English",
+          "url": "https://en.yna.co.kr/view/AEN20261213002500315",
+          "published_at": "2026-12-13T00:00+00:00"
+        },
+        {
+          "name": "Yonhap News English",
+          "url": "https://en.yna.co.kr/view/AEN20261213002551315",
+          "published_at": "2026-12-13T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T00:00+00:00",
+      "positivity_score": 52,
+      "positivity_reason": "positive cues: doubles; stated figure from the source; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://en.yna.co.kr/view/AEN20261213002500315",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
     },
     {
@@ -305,6 +414,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
+      "edition": "2026-12-14"
+    },
+    {
+      "id": "1c41ff4dd64e42d7",
+      "headline": "Telangana\u2019s Lyosha Korukonda clinches double crown at U-13 badminton nationals",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
+          "published_at": "2026-12-12T10:44+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-12T10:44+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
     },
     {
@@ -410,6 +545,32 @@
       "new_today": false,
       "released_at": "2026-12-12T15:30:00.337937+00:00",
       "edition": "2026-12-12"
+    },
+    {
+      "id": "d1dc852af12e52b8",
+      "headline": "Next-generation ALMA Band 6 receiver achieves first light",
+      "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+          "published_at": "2026-12-11T22:00:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-11T22:00:04+00:00",
+      "positivity_score": 57,
+      "positivity_reason": "positive cues: milestone, successful, first time",
+      "why_good": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-generation-alma-band.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-14T14:34:41.471803+00:00",
+      "edition": "2026-12-14"
     },
     {
       "id": "920f6a0e02c364e0",
