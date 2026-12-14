@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:05:16.789712+00:00",
+  "generated_at": "2026-12-14T06:31:02.066893+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-12",
       "stories": [
+        {
+          "id": "a7d525a71dd07f4a",
+          "headline": "Christmas gifts donated for 1,400 children",
+          "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+          "category": "World",
+          "published_at": "2026-12-11T06:15+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Bristol",
+              "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+              "published_at": "2026-12-11T06:15+00:00"
+            }
+          ],
+          "released_at": "2026-12-12T10:30:00.901268+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "593328a678882975",
           "headline": "Orforglipron Picks Up Approval for Type 2 Diabetes",
