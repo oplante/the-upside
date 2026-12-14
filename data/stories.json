@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T17:45:15.281190+00:00",
+  "generated_at": "2026-12-14T18:32:17.234248+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 42, held for review 238, rejected 913. Carried 120 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 41, held for review 238, rejected 908. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -624,32 +624,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-creates-sponge-park-in-open-space-in-mathur/article71804757.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-12T15:30:00.337937+00:00",
-      "edition": "2026-12-12"
-    },
-    {
-      "id": "59ca9b623af50e4f",
-      "headline": "SMF-ANEW partnership reaches milestone of training healthcare assistants",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "The Hindu Cities",
-          "url": "https://www.thehindu.com/news/cities/chennai/smf-anew-partnership-reaches-milestone-of-training-healthcare-assistants/article71803967.ece",
-          "published_at": "2026-12-11T23:59+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T23:59+05:30",
-      "positivity_score": 42,
-      "positivity_reason": "positive cues: milestone; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/chennai/smf-anew-partnership-reaches-milestone-of-training-healthcare-assistants/article71803967.ece",
       "impact": null,
       "no_lead": false,
       "new_today": false,
