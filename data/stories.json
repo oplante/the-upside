@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T16:18:40.916028+00:00",
+  "generated_at": "2026-12-14T16:55:13.158030+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 42, held for review 234, rejected 907. Carried 108 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 43, held for review 236, rejected 907. Carried 113 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -514,32 +514,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.thehindu.com/news/cities/chennai/smf-anew-partnership-reaches-milestone-of-training-healthcare-assistants/article71803967.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-12T15:30:00.337937+00:00",
-      "edition": "2026-12-12"
-    },
-    {
-      "id": "d9ec38a0279fa1e6",
-      "headline": "Saplings planted to enhance green cover in Madurai",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu Cities",
-          "url": "https://www.thehindu.com/news/cities/Madurai/saplings-planted-to-enhance-green-cover-in-madurai/article71805374.ece",
-          "published_at": "2026-12-11T22:19+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T22:19+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/Madurai/saplings-planted-to-enhance-green-cover-in-madurai/article71805374.ece",
       "impact": null,
       "no_lead": false,
       "new_today": false,
