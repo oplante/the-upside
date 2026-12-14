@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T14:35:47.715938+00:00",
+  "generated_at": "2026-12-14T15:41:26.377942+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 38, held for review 227, rejected 922. Carried 112 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 41, held for review 234, rejected 913. Carried 113 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -570,32 +570,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-14T14:34:41.471803+00:00",
-      "edition": "2026-12-14"
-    },
-    {
-      "id": "920f6a0e02c364e0",
-      "headline": "University-developed AI planning tool wins national award",
-      "summary": "",
-      "category": "Tech",
-      "sources": [
-        {
-          "name": "University of Liverpool News",
-          "url": "https://news.liverpool.ac.uk/2026/12/11/university-developed-ai-planning-tool-wins-national-award",
-          "published_at": "2026-12-11T14:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T14:38+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://news.liverpool.ac.uk/2026/12/11/university-developed-ai-planning-tool-wins-national-award",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
     }
   ],
