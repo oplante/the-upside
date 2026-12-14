@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:32:13.546129+00:00",
+  "generated_at": "2026-12-14T19:04:45.915365+00:00",
   "days": 30,
   "editions": [
     {
@@ -55,6 +55,26 @@
     {
       "key": "2026-12-12",
       "stories": [
+        {
+          "id": "59ca9b623af50e4f",
+          "headline": "SMF-ANEW partnership reaches milestone of training healthcare assistants",
+          "link": "https://www.thehindu.com/news/cities/chennai/smf-anew-partnership-reaches-milestone-of-training-healthcare-assistants/article71803967.ece",
+          "category": "Health",
+          "published_at": "2026-12-11T23:59+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu Cities",
+              "url": "https://www.thehindu.com/news/cities/chennai/smf-anew-partnership-reaches-milestone-of-training-healthcare-assistants/article71803967.ece",
+              "published_at": "2026-12-11T23:59+05:30"
+            }
+          ],
+          "released_at": "2026-12-12T15:30:00.337937+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d9ec38a0279fa1e6",
           "headline": "Saplings planted to enhance green cover in Madurai",

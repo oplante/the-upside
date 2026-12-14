@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T18:32:17.234248+00:00",
+  "generated_at": "2026-12-14T19:04:50.025582+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 41, held for review 238, rejected 908. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1077 headlines. Accepted 41, held for review 235, rejected 912. Carried 113 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -605,32 +605,6 @@
       "edition": "2026-12-13"
     },
     {
-      "id": "4d3ac80705c37c9e",
-      "headline": "Chennai Corporation creates sponge park in open space in Mathur",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu Cities",
-          "url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-creates-sponge-park-in-open-space-in-mathur/article71804757.ece",
-          "published_at": "2026-12-12T00:15+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T00:15+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-creates-sponge-park-in-open-space-in-mathur/article71804757.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-12T15:30:00.337937+00:00",
-      "edition": "2026-12-12"
-    },
-    {
       "id": "d1dc852af12e52b8",
       "headline": "Next-generation ALMA Band 6 receiver achieves first light",
       "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
@@ -659,7 +633,7 @@
   ],
   "archive": {
     "editions": 22,
-    "stories": 104,
+    "stories": 105,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }
