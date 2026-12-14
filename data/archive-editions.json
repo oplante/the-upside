@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-14T21:00:57.394616+00:00",
+  "generated_at": "2026-12-14T22:44:35.376176+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "d1dc852af12e52b8",
+          "headline": "Next-generation ALMA Band 6 receiver achieves first light",
+          "link": "https://phys.org/news/2026-12-generation-alma-band.html",
+          "category": "Science",
+          "published_at": "2026-12-11T22:00:04+00:00",
+          "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+              "published_at": "2026-12-11T22:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "920f6a0e02c364e0",
           "headline": "University-developed AI planning tool wins national award",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T21:01:01.257062+00:00",
+  "generated_at": "2026-12-14T22:44:38.978043+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 43, held for review 235, rejected 915. Carried 117 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 44, held for review 238, rejected 911. Carried 117 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -603,37 +603,11 @@
       "new_today": false,
       "released_at": "2026-12-13T10:30:20.632544+00:00",
       "edition": "2026-12-13"
-    },
-    {
-      "id": "d1dc852af12e52b8",
-      "headline": "Next-generation ALMA Band 6 receiver achieves first light",
-      "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-generation-alma-band.html",
-          "published_at": "2026-12-11T22:00:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T22:00:04+00:00",
-      "positivity_score": 57,
-      "positivity_reason": "positive cues: milestone, successful, first time",
-      "why_good": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-generation-alma-band.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T14:34:41.471803+00:00",
-      "edition": "2026-12-14"
     }
   ],
   "archive": {
     "editions": 22,
-    "stories": 106,
+    "stories": 107,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }
