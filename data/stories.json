@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T23:03:33.025365+00:00",
+  "generated_at": "2026-12-14T00:45:22.642820+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 34, held for review 234, rejected 917. Carried 106 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 32, held for review 227, rejected 919. Carried 99 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -280,63 +280,6 @@
       "new_today": false,
       "released_at": "2026-12-11T17:30:22.394856+00:00",
       "edition": "2026-12-11"
-    },
-    {
-      "id": "593328a678882975",
-      "headline": "Orforglipron Picks Up Approval for Type 2 Diabetes",
-      "summary": "The FDA approved once-daily oral orforglipron (Foundayo) to improve glycemic control alongside diet and exercise in adults with type 2 diabetes, the agency announced Friday.",
-      "category": "World",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
-          "published_at": "2026-12-11T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass",
-      "why_good": "The FDA approved once-daily oral orforglipron (Foundayo) to improve glycemic control alongside diet and exercise in adults with type 2 diabetes, the agency announced Friday.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-12T15:30:00.337937+00:00",
-      "edition": "2026-12-12"
-    },
-    {
-      "id": "35a144c2de9c6ff8",
-      "headline": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "OPB",
-          "url": "https://www.opb.org/article/2026/12/11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art",
-          "published_at": "2026-12-11T00:00+00:00"
-        },
-        {
-          "name": "Dezeen",
-          "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week",
-          "published_at": "2026-12-12T06:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "published_at": "2026-12-11T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.opb.org/article/2026/12/11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-12T15:30:00.337937+00:00",
-      "edition": "2026-12-12"
     }
   ],
   "archive": {
