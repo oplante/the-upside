@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:45:19.254884+00:00",
+  "generated_at": "2026-12-14T06:05:16.789712+00:00",
   "days": 30,
   "editions": [
     {
@@ -31,6 +31,26 @@
       "key": "2026-12-12",
       "stories": [
         {
+          "id": "593328a678882975",
+          "headline": "Orforglipron Picks Up Approval for Type 2 Diabetes",
+          "link": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+          "category": "World",
+          "published_at": "2026-12-11T00:00+00:00",
+          "summary": "The FDA approved once-daily oral orforglipron (Foundayo) to improve glycemic control alongside diet and exercise in adults with type 2 diabetes, the agency announced Friday.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "MedPage Today",
+              "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
+              "published_at": "2026-12-11T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-12T15:30:00.337937+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        },
+        {
           "id": "554a761efac21f19",
           "headline": "First Generic Progesterone Vaginal Gel Approved for Infertility",
           "link": "https://www.medpagetoday.com/endocrinology/infertility/124229",
@@ -55,6 +75,26 @@
     {
       "key": "2026-12-11",
       "stories": [
+        {
+          "id": "764d8203ed6ab8e7",
+          "headline": "After eight years in space, two spacecraft make history at Mercury",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+          "category": "Science",
+          "published_at": "2026-12-11T05:11:18+00:00",
+          "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ScienceDaily Technology",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+              "published_at": "2026-12-11T05:11:18+00:00"
+            }
+          ],
+          "released_at": "2026-12-11T17:30:22.394856+00:00",
+          "edition": "2026-12-11",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "fffa1494cd0a1ec1",
           "headline": "Drug works against brain tumors in HER2-low patients",

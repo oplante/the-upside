@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T00:45:22.642820+00:00",
+  "generated_at": "2026-12-14T06:05:20.861195+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 32, held for review 227, rejected 919. Carried 99 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 32, held for review 224, rejected 918. Carried 95 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -254,37 +254,11 @@
       "new_today": false,
       "released_at": "2026-12-12T10:30:00.901268+00:00",
       "edition": "2026-12-12"
-    },
-    {
-      "id": "764d8203ed6ab8e7",
-      "headline": "After eight years in space, two spacecraft make history at Mercury",
-      "summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "ScienceDaily Technology",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-          "published_at": "2026-12-11T05:11:18+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-11T05:11:18+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "positive cues: made history",
-      "why_good": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-11T17:30:22.394856+00:00",
-      "edition": "2026-12-11"
     }
   ],
   "archive": {
     "editions": 21,
-    "stories": 97,
+    "stories": 99,
     "newest": "2026-12-13",
     "oldest": "2026-11-19"
   }
