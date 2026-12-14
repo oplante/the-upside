@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-14T15:41:22.107052+00:00",
+  "generated_at": "2026-12-14T16:18:36.803727+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-14",
+      "stories": [
+        {
+          "id": "920f6a0e02c364e0",
+          "headline": "University-developed AI planning tool wins national award",
+          "link": "https://news.liverpool.ac.uk/2026/12/11/university-developed-ai-planning-tool-wins-national-award",
+          "category": "Tech",
+          "published_at": "2026-12-11T14:38+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "University of Liverpool News",
+              "url": "https://news.liverpool.ac.uk/2026/12/11/university-developed-ai-planning-tool-wins-national-award",
+              "published_at": "2026-12-11T14:38+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T08:31:23.009238+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-13",
       "stories": [
