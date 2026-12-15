@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T23:02:41.348623+00:00",
+  "generated_at": "2026-12-15T00:45:22.871075+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 46, held for review 241, rejected 911. Carried 122 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 48, held for review 243, rejected 903. Carried 118 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -46,7 +46,7 @@
         "label": "Iberdomide containing regimen progression free survival in patients"
       },
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
     },
@@ -72,7 +72,7 @@
       "link": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
     },
@@ -98,7 +98,7 @@
       "link": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
     },
@@ -150,7 +150,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
     },
@@ -176,7 +176,7 @@
       "link": "https://www.news-medical.net/news/20261213/Dual-target-CAR-T-therapy-achieves-high-remission-rates-in-resistant-B-ALL.aspx",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
     },
@@ -202,7 +202,7 @@
       "link": "https://www.news-medical.net/news/20261213/Three-drug-combination-shows-encouraging-survival-results-in-FLT3-mutated-AML-patients.aspx",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
     },
