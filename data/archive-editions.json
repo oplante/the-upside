@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-15T06:11:11.236443+00:00",
+  "generated_at": "2026-12-15T06:34:20.557338+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "1c41ff4dd64e42d7",
+          "headline": "Telangana’s Lyosha Korukonda clinches double crown at U-13 badminton nationals",
+          "link": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
+          "category": "World",
+          "published_at": "2026-12-12T10:44+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
+              "published_at": "2026-12-12T10:44+05:30"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d1dc852af12e52b8",
           "headline": "Next-generation ALMA Band 6 receiver achieves first light",

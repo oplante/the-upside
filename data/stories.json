@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T06:11:14.458711+00:00",
+  "generated_at": "2026-12-15T06:34:23.983740+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 50, held for review 240, rejected 903. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 50, held for review 244, rejected 906. Carried 121 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -551,37 +551,11 @@
       "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
-    },
-    {
-      "id": "81bf46e331e4d0bb",
-      "headline": "New supported housing scheme opens for homeless",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "BBC Northamptonshire",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
-          "published_at": "2026-12-12T06:21+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T06:21+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-13T10:30:20.632544+00:00",
-      "edition": "2026-12-13"
     }
   ],
   "archive": {
     "editions": 22,
-    "stories": 108,
+    "stories": 109,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }
