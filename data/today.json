@@ -2,9 +2,9 @@
   "edition": "2026-12-15",
   "edition_label": "Tuesday 15 December",
   "is_today": true,
-  "total": 6,
-  "shown": 6,
-  "opening": "Today's edition has six good things.",
+  "total": 9,
+  "shown": 9,
+  "opening": "Today's edition has nine good things.",
   "themes": [
     {
       "id": "science-health",
@@ -49,6 +49,13 @@
           "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
           "source": "Good News Network",
           "category": "Community"
+        },
+        {
+          "id": "f8951943e766ffca",
+          "headline": "Construction students create winter wonderland attraction",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o",
+          "source": "BBC News",
+          "category": "Community"
         }
       ]
     },
@@ -64,6 +71,20 @@
           "category": "World"
         },
         {
+          "id": "cc921529a008e865",
+          "headline": "Hyderabad Comic Con draws over 55,000 visitors during first seven-day edition",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece",
+          "source": "The Hindu",
+          "category": "World"
+        },
+        {
+          "id": "4468f15ecbb4e1b8",
+          "headline": "Crematorium recycles implants and metals to raise £14k",
+          "url": "https://www.bbc.co.uk/news/articles/c893rv6g3eypo",
+          "source": "BBC News",
+          "category": "World"
+        },
+        {
           "id": "4f50a3d01f76efc7",
           "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
           "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
@@ -73,7 +94,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-15T11:35:45.463002+00:00",
+  "latest_release": "2026-12-15T14:31:22.720318+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "Tuesday brought good news from a foodbank donation to island kids planting coral. Here are the bits we liked most.",
