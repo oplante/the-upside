@@ -1,0 +1,127 @@
+{
+  "edition": "2026-12-14",
+  "edition_label": "Monday 14 December",
+  "is_today": false,
+  "total": 13,
+  "shown": 13,
+  "opening": "13 good things from Monday 14 December.",
+  "themes": [
+    {
+      "id": "nature-climate",
+      "title": "Nature and climate",
+      "items": [
+        {
+          "id": "58aa79dbcb3660af",
+          "headline": "Beavers arrive at sanctuary before re-wilding",
+          "url": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
+          "source": "BBC England Cornwall",
+          "category": "World"
+        }
+      ]
+    },
+    {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "30ff9058ec7af984",
+          "headline": "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
+          "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+          "source": "The Better India",
+          "category": "Community"
+        },
+        {
+          "id": "9782eea9e4ffd9f5",
+          "headline": "Community clean up restores litter-strewn woodland",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4pjqe21go",
+          "source": "BBC Sheffield South Yorkshire",
+          "category": "Community"
+        }
+      ]
+    },
+    {
+      "id": "sport-culture",
+      "title": "Sport and culture",
+      "items": [
+        {
+          "id": "bb6a8c919db93649",
+          "headline": "Over 15,000 runners participate in 11th Vizag Navy Marathon",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/over-15000-runners-participate-in-11th-vizag-navy-marathon/article71811305.ece",
+          "source": "The Hindu Cities",
+          "category": "World"
+        },
+        {
+          "id": "fdfa11a570c065ee",
+          "headline": "Scottish swimmer Goodburn wins Helen Rollason award",
+          "url": "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo",
+          "source": "BBC Scotland",
+          "category": "World"
+        },
+        {
+          "id": "ab05cbcbe4b3fe9d",
+          "headline": "Brilliant Trophy chess event sees winners across boys’ and girls’ categories",
+          "url": "https://telanganatoday.com/brilliant-trophy-chess-event-sees-winners-across-boys-and-girls-categories",
+          "source": "Telangana Today",
+          "category": "World"
+        },
+        {
+          "id": "02a4344f685d0177",
+          "headline": "Kohli’s double celebration in Vizag follows half-century and record 61st List A ton",
+          "url": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
+          "source": "Telangana Today",
+          "category": "World"
+        },
+        {
+          "id": "d1006d32a45539e6",
+          "headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
+          "url": "https://en.yna.co.kr/view/AEN20261213002500315",
+          "source": "Yonhap News English",
+          "category": "Sports"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Around the world",
+      "items": [
+        {
+          "id": "0ea52586952d9878",
+          "headline": "Expanded North Shore respite house re-opens after repair delays",
+          "url": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
+          "source": "RNZ News",
+          "category": "World"
+        },
+        {
+          "id": "13ae4ffb723b410d",
+          "headline": "Toddler's first Christmas off palliative care",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo",
+          "source": "BBC Shropshire",
+          "category": "World"
+        },
+        {
+          "id": "3171c3c6200a61b9",
+          "headline": "Serengeti, Kilimanjaro crowned world’s best in double WTA’s triumph",
+          "url": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
+          "source": "Daily News Tanzania",
+          "category": "World"
+        },
+        {
+          "id": "2330941a9e9402b3",
+          "headline": "Young Donegal heroes celebrated at 2026 Garda Youth Awards",
+          "url": "https://www.donegaldaily.com/lead-stories/young-donegal-heroes-celebrated-at-2026-garda-youth-awards-662392",
+          "source": "Donegal Daily",
+          "category": "World"
+        },
+        {
+          "id": "6f08f2c5c75fffca",
+          "headline": "New £200,000 fund to help more people get active",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28jdq151ro",
+          "source": "BBC",
+          "category": "World"
+        }
+      ]
+    }
+  ],
+  "latest_release": "2026-12-14T17:31:07.722904+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
+}

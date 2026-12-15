@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:32:40.315797+00:00",
+  "generated_at": "2026-12-15T08:00:59.473325+00:00",
   "days": 30,
   "editions": [
     {
@@ -21,6 +21,26 @@
             }
           ],
           "released_at": "2026-12-14T14:34:41.471803+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "8940aabc5316e28b",
+          "headline": "Choir shares Christmas cheer on double-decker bus",
+          "link": "https://www.bbc.co.uk/news/articles/ck053y7vyylzo",
+          "category": "World",
+          "published_at": "2026-12-12T07:24+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Dorset",
+              "url": "https://www.bbc.co.uk/news/articles/ck053y7vyylzo",
+              "published_at": "2026-12-12T07:24+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T17:31:07.722904+00:00",
           "edition": "2026-12-14",
           "new_today": false,
           "archived": true
