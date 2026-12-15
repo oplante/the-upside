@@ -2,9 +2,9 @@
   "edition": "2026-12-15",
   "edition_label": "Tuesday 15 December",
   "is_today": true,
-  "total": 4,
-  "shown": 4,
-  "opening": "Today's edition has four good things.",
+  "total": 6,
+  "shown": 6,
+  "opening": "Today's edition has six good things.",
   "themes": [
     {
       "id": "science-health",
@@ -51,8 +51,28 @@
           "category": "Community"
         }
       ]
+    },
+    {
+      "id": "world",
+      "title": "Around the world",
+      "items": [
+        {
+          "id": "0ed150de69f4e391",
+          "headline": "Popular Illawarra walking track re-opens after long closure for major works",
+          "url": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
+          "source": "Illawarra Mercury",
+          "category": "World"
+        },
+        {
+          "id": "4f50a3d01f76efc7",
+          "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+          "source": "BBC Surrey",
+          "category": "World"
+        }
+      ]
     }
   ],
-  "latest_release": "2026-12-15T08:32:54.430245+00:00",
+  "latest_release": "2026-12-15T11:35:45.463002+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T11:01:37.780376+00:00",
+  "generated_at": "2026-12-15T11:36:52.279436+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 39, held for review 255, rejected 913. Carried 128 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 38, held for review 253, rejected 913. Carried 124 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -45,6 +45,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-15T08:32:54.430245+00:00",
+      "edition": "2026-12-15"
+    },
+    {
+      "id": "0ed150de69f4e391",
+      "headline": "Popular Illawarra walking track re-opens after long closure for major works",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Illawarra Mercury",
+          "url": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
+          "published_at": "2026-12-15T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T00:00+00:00",
+      "positivity_score": 42,
+      "positivity_reason": "positive cues: opens, works; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-15T11:35:45.463002+00:00",
       "edition": "2026-12-15"
     },
     {
@@ -257,6 +283,32 @@
       "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
+    },
+    {
+      "id": "4f50a3d01f76efc7",
+      "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC Surrey",
+          "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+          "published_at": "2026-12-13T22:33+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T22:33+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T11:35:45.463002+00:00",
+      "edition": "2026-12-15"
     },
     {
       "id": "865dffa3a23af526",
