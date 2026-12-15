@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-15T17:10:41.359090+00:00",
+  "generated_at": "2026-12-15T18:27:48.921005+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "6f08f2c5c75fffca",
+          "headline": "New £200,000 fund to help more people get active",
+          "link": "https://www.bbc.co.uk/news/articles/c6x28jdq151ro",
+          "category": "World",
+          "published_at": "2026-12-12T16:37+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6x28jdq151ro",
+              "published_at": "2026-12-12T16:37+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T17:31:07.722904+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "1c41ff4dd64e42d7",
           "headline": "Telangana’s Lyosha Korukonda clinches double crown at U-13 badminton nationals",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T17:10:45.609078+00:00",
+  "generated_at": "2026-12-15T18:27:53.184869+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 47, held for review 269, rejected 912. Carried 146 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 46, held for review 272, rejected 913. Carried 149 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "784c276f05ab115a",
+      "headline": "More than 1 in 5 myeloma patients avoid hospitalization for 30 days after outpatient CAR T therapy",
+      "summary": "City of Hope found that outpatient CAR T-cell therapy for patients with relapsed or refractory multiple myeloma was feasible, with some patients avoiding prolonged hospitalization and an analysis showing lower associated health care costs.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html",
+          "published_at": "2026-12-15T14:00:07+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T14:00:07+00:00",
+      "positivity_score": 62,
+      "positivity_reason": "positive cues: therapy, hope; concrete outcome language; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "edition": "2026-12-15"
+    },
     {
       "id": "4e505c6bd508d0d3",
       "headline": "Christmas Appeal: Community advocate Heidi Tidmarsh donates $5000 to Tauranga Community Foodbank",
@@ -236,6 +262,58 @@
       "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
+    },
+    {
+      "id": "8ff4819778168801",
+      "headline": "Canada launches public AI literacy training",
+      "summary": "",
+      "category": "Tech",
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+          "published_at": "2026-12-14T14:40-05:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T14:40-05:00",
+      "positivity_score": 45,
+      "positivity_reason": "positive cues: literacy, launches; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "edition": "2026-12-15"
+    },
+    {
+      "id": "a8eae0b23f326c58",
+      "headline": "ORCI launches new cancer treatment guidelines for quality healthcare services",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Daily News (Tanzania)",
+          "url": "https://dailynews.co.tz/orci-launches-new-cancer-treatment-guidelines-for-quality-healthcare-services",
+          "published_at": "2026-12-14T13:46+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T13:46+00:00",
+      "positivity_score": 42,
+      "positivity_reason": "positive cues: treatment, launches; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://dailynews.co.tz/orci-launches-new-cancer-treatment-guidelines-for-quality-healthcare-services",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "edition": "2026-12-15"
     },
     {
       "id": "f8951943e766ffca",
@@ -503,6 +581,32 @@
       "edition": "2026-12-14"
     },
     {
+      "id": "4dc1aa805ca20f0f",
+      "headline": "ISB\u2019s PGP YL students receive over 200 summer internship offers",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/indian-school-of-business",
+          "published_at": "2026-12-13T13:07+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T13:07+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/indian-school-of-business",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "edition": "2026-12-15"
+    },
+    {
       "id": "ab05cbcbe4b3fe9d",
       "headline": "Brilliant Trophy chess event sees winners across boys\u2019 and girls\u2019 categories",
       "summary": "",
@@ -579,6 +683,32 @@
       "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
+    },
+    {
+      "id": "3f512f9883eb4f0d",
+      "headline": "Ambala admin launches \u2018project vishwas\u2019 for government school students",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+          "published_at": "2026-12-13T07:40+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-13T07:40+05:30",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: launches; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "edition": "2026-12-15"
     },
     {
       "id": "58aa79dbcb3660af",
@@ -714,37 +844,11 @@
       "new_today": false,
       "released_at": "2026-12-13T10:30:20.632544+00:00",
       "edition": "2026-12-13"
-    },
-    {
-      "id": "2330941a9e9402b3",
-      "headline": "Young Donegal heroes celebrated at 2026 Garda Youth Awards",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Donegal Daily",
-          "url": "https://www.donegaldaily.com/lead-stories/young-donegal-heroes-celebrated-at-2026-garda-youth-awards-662392",
-          "published_at": "2026-12-12T17:45+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T17:45+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.donegaldaily.com/lead-stories/young-donegal-heroes-celebrated-at-2026-garda-youth-awards-662392",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T08:31:23.009238+00:00",
-      "edition": "2026-12-14"
     }
   ],
   "archive": {
     "editions": 22,
-    "stories": 111,
+    "stories": 112,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }

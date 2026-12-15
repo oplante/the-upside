@@ -2,9 +2,9 @@
   "edition": "2026-12-15",
   "edition_label": "Tuesday 15 December",
   "is_today": true,
-  "total": 9,
-  "shown": 9,
-  "opening": "Today's edition has nine good things.",
+  "total": 12,
+  "shown": 12,
+  "opening": "Today's edition has twelve good things.",
   "themes": [
     {
       "id": "science-health",
@@ -16,6 +16,13 @@
           "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
           "source": "Good Good Good",
           "category": "Health"
+        },
+        {
+          "id": "8ff4819778168801",
+          "headline": "Canada launches public AI literacy training",
+          "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+          "source": "Tech Xplore",
+          "category": "Tech"
         }
       ]
     },
@@ -56,6 +63,20 @@
           "url": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o",
           "source": "BBC News",
           "category": "Community"
+        },
+        {
+          "id": "4dc1aa805ca20f0f",
+          "headline": "ISB’s PGP YL students receive over 200 summer internship offers",
+          "url": "https://telanganatoday.com/indian-school-of-business",
+          "source": "Telangana Today",
+          "category": "Community"
+        },
+        {
+          "id": "3f512f9883eb4f0d",
+          "headline": "Ambala admin launches ‘project vishwas’ for government school students",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+          "source": "Hindustan Times",
+          "category": "Community"
         }
       ]
     },
@@ -94,7 +115,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-15T14:31:22.720318+00:00",
+  "latest_release": "2026-12-15T17:36:21.426363+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "Tuesday brought good news from a foodbank donation to island kids planting coral. Here are the bits we liked most.",

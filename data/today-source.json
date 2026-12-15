@@ -75,6 +75,18 @@
       "in_list": true
     },
     {
+      "id": "8ff4819778168801",
+      "headline": "Canada launches public AI literacy training",
+      "summary": "",
+      "why_good": "",
+      "source": "Tech Xplore",
+      "category": "Tech",
+      "theme": "science-health",
+      "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "in_list": true
+    },
+    {
       "id": "f8951943e766ffca",
       "headline": "Construction students create winter wonderland attraction",
       "summary": "",
@@ -108,6 +120,30 @@
       "theme": "world",
       "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
       "released_at": "2026-12-15T11:35:45.463002+00:00",
+      "in_list": true
+    },
+    {
+      "id": "4dc1aa805ca20f0f",
+      "headline": "ISB’s PGP YL students receive over 200 summer internship offers",
+      "summary": "",
+      "why_good": "",
+      "source": "Telangana Today",
+      "category": "Community",
+      "theme": "people-community",
+      "url": "https://telanganatoday.com/indian-school-of-business",
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
+      "in_list": true
+    },
+    {
+      "id": "3f512f9883eb4f0d",
+      "headline": "Ambala admin launches ‘project vishwas’ for government school students",
+      "summary": "",
+      "why_good": "",
+      "source": "Hindustan Times",
+      "category": "Community",
+      "theme": "people-community",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+      "released_at": "2026-12-15T17:36:21.426363+00:00",
       "in_list": true
     }
   ]
