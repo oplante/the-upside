@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:34:20.557338+00:00",
+  "generated_at": "2026-12-15T07:14:51.199748+00:00",
   "days": 30,
   "editions": [
     {
@@ -70,6 +70,26 @@
     {
       "key": "2026-12-13",
       "stories": [
+        {
+          "id": "81bf46e331e4d0bb",
+          "headline": "New supported housing scheme opens for homeless",
+          "link": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
+          "category": "Community",
+          "published_at": "2026-12-12T06:21+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Northamptonshire",
+              "url": "https://www.bbc.co.uk/news/articles/cq8e026k9ey5o",
+              "published_at": "2026-12-12T06:21+00:00"
+            }
+          ],
+          "released_at": "2026-12-13T10:30:20.632544+00:00",
+          "edition": "2026-12-13",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f368698b06161d68",
           "headline": "Watch: Lift tower lights up skyline for Christmas",
