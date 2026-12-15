@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T13:01:06.234357+00:00",
+  "generated_at": "2026-12-15T14:19:37.477098+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 41, held for review 256, rejected 909. Carried 127 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 47, held for review 265, rejected 908. Carried 140 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -135,11 +135,16 @@
           "name": "Medical Xpress",
           "url": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
           "published_at": "2026-12-14T16:40:06+00:00"
+        },
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html",
+          "published_at": "2026-12-15T13:30:01+00:00"
         }
       ],
       "source_count": 1,
       "published_at": "2026-12-14T16:40:06+00:00",
-      "positivity_score": 63,
+      "positivity_score": 66,
       "positivity_reason": "positive cues: doubles, treatment; stated figure from the source",
       "why_good": null,
       "review_status": "auto-accepted",
