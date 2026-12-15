@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:45:19.230656+00:00",
+  "generated_at": "2026-12-15T06:11:11.236443+00:00",
   "days": 30,
   "editions": [
     {
@@ -168,6 +168,31 @@
               "name": "MedPage Today",
               "url": "https://www.medpagetoday.com/endocrinology/diabetes/124253",
               "published_at": "2026-12-11T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-12T15:30:00.337937+00:00",
+          "edition": "2026-12-12",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "35a144c2de9c6ff8",
+          "headline": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+          "link": "https://www.opb.org/article/2026/12/11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art",
+          "category": "World",
+          "published_at": "2026-12-11T00:00+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "OPB",
+              "url": "https://www.opb.org/article/2026/12/11/guggenheim-abu-dhabi-opens-casting-a-light-on-global-pop-art",
+              "published_at": "2026-12-11T00:00+00:00"
+            },
+            {
+              "name": "Dezeen",
+              "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week",
+              "published_at": "2026-12-12T06:00+00:00"
             }
           ],
           "released_at": "2026-12-12T15:30:00.337937+00:00",

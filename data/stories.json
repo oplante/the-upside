@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T00:45:22.871075+00:00",
+  "generated_at": "2026-12-15T06:11:14.458711+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 48, held for review 243, rejected 903. Carried 118 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 50, held for review 240, rejected 903. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -527,32 +527,6 @@
       "edition": "2026-12-14"
     },
     {
-      "id": "1c41ff4dd64e42d7",
-      "headline": "Telangana\u2019s Lyosha Korukonda clinches double crown at U-13 badminton nationals",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
-          "published_at": "2026-12-12T10:44+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T10:44+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/telanganas-lyosha-korukonda-clinches-double-crown-at-u-13-badminton-nationals",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T14:34:41.471803+00:00",
-      "edition": "2026-12-14"
-    },
-    {
       "id": "8940aabc5316e28b",
       "headline": "Choir shares Christmas cheer on double-decker bus",
       "summary": "",
@@ -607,7 +581,7 @@
   ],
   "archive": {
     "editions": 22,
-    "stories": 107,
+    "stories": 108,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }
