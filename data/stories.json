@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T08:01:03.137318+00:00",
+  "generated_at": "2026-12-15T08:33:56.339990+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 50, held for review 246, rejected 906. Carried 123 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 38, held for review 246, rejected 921. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,84 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "4e505c6bd508d0d3",
+      "headline": "Christmas Appeal: Community advocate Heidi Tidmarsh donates $5000 to Tauranga Community Foodbank",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
+          "published_at": "2026-12-15T02:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T02:00+00:00",
+      "positivity_score": 38,
+      "positivity_reason": "positive cues: community; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-15T08:32:54.430245+00:00",
+      "edition": "2026-12-15"
+    },
+    {
+      "id": "d9a74a0b8600e3eb",
+      "headline": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator\u2019s Kindness Test (WATCH)",
+      "summary": "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+          "published_at": "2026-12-14T22:58:44+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T22:58:44+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "solutions-focused source; stated figure from the source",
+      "why_good": "When he found one Tennessee mom, it meant $1,000 in cash, a year of rent, a new car and an outpouring of support.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T08:32:54.430245+00:00",
+      "edition": "2026-12-15"
+    },
+    {
+      "id": "b420859f205aa947",
+      "headline": "Strippers are the No. 1 donor of toys for this children\u2019s hospital in Portland, with over $250,000 raised",
+      "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
+          "published_at": "2026-12-14T20:12:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T20:12:00+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "solutions-focused source; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T08:32:54.430245+00:00",
+      "edition": "2026-12-15"
+    },
     {
       "id": "bc65e869744cfc13",
       "headline": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
@@ -101,6 +179,32 @@
       "new_today": false,
       "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
+    },
+    {
+      "id": "92ff8017a766060c",
+      "headline": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Happy Eco News",
+          "url": "https://happyeconews.com/coral-gardening-in-french-polynesia",
+          "published_at": "2026-12-14T09:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-14T09:00+00:00",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: coral; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://happyeconews.com/coral-gardening-in-french-polynesia",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-15T08:32:54.430245+00:00",
+      "edition": "2026-12-15"
     },
     {
       "id": "0ea52586952d9878",
