@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-15T18:27:48.921005+00:00",
+  "generated_at": "2026-12-15T18:31:00.270741+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "2330941a9e9402b3",
+          "headline": "Young Donegal heroes celebrated at 2026 Garda Youth Awards",
+          "link": "https://www.donegaldaily.com/lead-stories/young-donegal-heroes-celebrated-at-2026-garda-youth-awards-662392",
+          "category": "World",
+          "published_at": "2026-12-12T17:45+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Donegal Daily",
+              "url": "https://www.donegaldaily.com/lead-stories/young-donegal-heroes-celebrated-at-2026-garda-youth-awards-662392",
+              "published_at": "2026-12-12T17:45+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T08:31:23.009238+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6f08f2c5c75fffca",
           "headline": "New £200,000 fund to help more people get active",
