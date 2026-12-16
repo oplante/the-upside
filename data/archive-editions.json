@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:01:52.428413+00:00",
+  "generated_at": "2026-12-16T14:22:41.258396+00:00",
   "days": 30,
   "editions": [
     {
@@ -66,6 +66,26 @@
             }
           ],
           "released_at": "2026-12-14T12:34:19.821405+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "3171c3c6200a61b9",
+          "headline": "Serengeti, Kilimanjaro crowned world’s best in double WTA’s triumph",
+          "link": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
+          "category": "World",
+          "published_at": "2026-12-13T12:12+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Daily News Tanzania",
+              "url": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
+              "published_at": "2026-12-13T12:12+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
           "edition": "2026-12-14",
           "new_today": false,
           "archived": true
