@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:34:14.170345+00:00",
+  "generated_at": "2026-12-16T08:23:00.480854+00:00",
   "days": 30,
   "editions": [
     {
@@ -31,6 +31,26 @@
       "key": "2026-12-14",
       "stories": [
         {
+          "id": "ab05cbcbe4b3fe9d",
+          "headline": "Brilliant Trophy chess event sees winners across boys’ and girls’ categories",
+          "link": "https://telanganatoday.com/brilliant-trophy-chess-event-sees-winners-across-boys-and-girls-categories",
+          "category": "World",
+          "published_at": "2026-12-13T12:46+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/brilliant-trophy-chess-event-sees-winners-across-boys-and-girls-categories",
+              "published_at": "2026-12-13T12:46+05:30"
+            }
+          ],
+          "released_at": "2026-12-14T12:34:19.821405+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
+        {
           "id": "02a4344f685d0177",
           "headline": "Kohli’s double celebration in Vizag follows half-century and record 61st List A ton",
           "link": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
@@ -46,6 +66,26 @@
             }
           ],
           "released_at": "2026-12-14T17:31:07.722904+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "58aa79dbcb3660af",
+          "headline": "Beavers arrive at sanctuary before re-wilding",
+          "link": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
+          "category": "World",
+          "published_at": "2026-12-13T07:21+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC England Cornwall",
+              "url": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
+              "published_at": "2026-12-13T07:21+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
           "edition": "2026-12-14",
           "new_today": false,
           "archived": true

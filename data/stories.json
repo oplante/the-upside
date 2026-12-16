@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T07:34:18.447989+00:00",
+  "generated_at": "2026-12-16T08:23:04.416509+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 50 feeds, 1019 headlines. Accepted 51, held for review 315, rejected 849. Carried 197 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 50 feeds, 1024 headlines. Accepted 50, held for review 320, rejected 849. Carried 196 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -529,32 +529,6 @@
       "edition": "2026-12-14"
     },
     {
-      "id": "4dc1aa805ca20f0f",
-      "headline": "ISB\u2019s PGP YL students receive over 200 summer internship offers",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/indian-school-of-business",
-          "published_at": "2026-12-13T13:07+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T13:07+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/indian-school-of-business",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T17:36:21.426363+00:00",
-      "edition": "2026-12-15"
-    },
-    {
       "id": "3171c3c6200a61b9",
       "headline": "Serengeti, Kilimanjaro crowned world\u2019s best in double WTA\u2019s triumph",
       "summary": "",
@@ -583,7 +557,7 @@
   ],
   "archive": {
     "editions": 23,
-    "stories": 119,
+    "stories": 121,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }
