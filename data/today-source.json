@@ -3,6 +3,42 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "55189e9563dc7f2e",
+      "headline": "India launches home-grown antibiotic against drug-resistant superbugs",
+      "summary": "",
+      "why_good": "",
+      "source": "Times of India",
+      "category": "Health",
+      "theme": "science-health",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms",
+      "released_at": "2026-12-16T11:30:00.940894+00:00",
+      "in_list": true
+    },
+    {
+      "id": "1a7f73a2e6c0c598",
+      "headline": "Ready, set, race: Central Hamilton’s first playground opens at Hinemoa Park",
+      "summary": "",
+      "why_good": "",
+      "source": "Waikato Times",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park",
+      "released_at": "2026-12-16T11:30:00.940894+00:00",
+      "in_list": true
+    },
+    {
+      "id": "5bb1d3742ad0b16e",
+      "headline": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
+      "summary": "",
+      "why_good": "",
+      "source": "Korea Times",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas",
+      "released_at": "2026-12-16T11:30:00.940894+00:00",
+      "in_list": true
+    },
+    {
       "id": "f59987852a9e47a4",
       "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
       "summary": "",

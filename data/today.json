@@ -2,14 +2,21 @@
   "edition": "2026-12-16",
   "edition_label": "Wednesday 16 December",
   "is_today": true,
-  "total": 7,
-  "shown": 7,
-  "opening": "Today's edition has seven good things.",
+  "total": 10,
+  "shown": 10,
+  "opening": "Today's edition has ten good things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
+        {
+          "id": "55189e9563dc7f2e",
+          "headline": "India launches home-grown antibiotic against drug-resistant superbugs",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms",
+          "source": "Times of India",
+          "category": "Health"
+        },
         {
           "id": "0d208ef68122d2f5",
           "headline": "Weill Cornell Medicine opens new multidisciplinary medical center in midtown Manhattan",
@@ -36,6 +43,20 @@
       "id": "world",
       "title": "Around the world",
       "items": [
+        {
+          "id": "1a7f73a2e6c0c598",
+          "headline": "Ready, set, race: Central Hamilton’s first playground opens at Hinemoa Park",
+          "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park",
+          "source": "Waikato Times",
+          "category": "World"
+        },
+        {
+          "id": "5bb1d3742ad0b16e",
+          "headline": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas",
+          "source": "Korea Times",
+          "category": "World"
+        },
         {
           "id": "f59987852a9e47a4",
           "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
@@ -74,6 +95,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-16T08:35:40.790457+00:00",
+  "latest_release": "2026-12-16T11:30:00.940894+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
