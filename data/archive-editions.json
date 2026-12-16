@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-15T20:30:49.277130+00:00",
+  "generated_at": "2026-12-16T06:29:58.099944+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "d1006d32a45539e6",
+          "headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
+          "link": "https://en.yna.co.kr/view/AEN20261213002500315",
+          "category": "Sports",
+          "published_at": "2026-12-13T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Yonhap News English",
+              "url": "https://en.yna.co.kr/view/AEN20261213002500315",
+              "published_at": "2026-12-13T00:00+00:00"
+            },
+            {
+              "name": "Yonhap News English",
+              "url": "https://en.yna.co.kr/view/AEN20261213002551315",
+              "published_at": "2026-12-13T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "2330941a9e9402b3",
           "headline": "Young Donegal heroes celebrated at 2026 Garda Youth Awards",
@@ -130,6 +155,26 @@
     {
       "key": "2026-12-13",
       "stories": [
+        {
+          "id": "ee218fc9d245f80e",
+          "headline": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+          "link": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+          "category": "Health",
+          "published_at": "2026-12-12T22:00:04+00:00",
+          "summary": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+              "published_at": "2026-12-12T22:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-13T10:30:20.632544+00:00",
+          "edition": "2026-12-13",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "81bf46e331e4d0bb",
           "headline": "New supported housing scheme opens for homeless",

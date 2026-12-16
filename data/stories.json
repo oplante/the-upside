@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T20:30:53.039658+00:00",
+  "generated_at": "2026-12-16T06:30:02.090801+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 52, held for review 287, rejected 899. Carried 166 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 50 feeds, 1014 headlines. Accepted 51, held for review 294, rejected 849. Carried 181 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-15T17:36:21.426363+00:00",
       "edition": "2026-12-15"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-15T08:32:54.430245+00:00",
       "edition": "2026-12-15"
     },
@@ -95,7 +95,7 @@
       "link": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-15T11:35:45.463002+00:00",
       "edition": "2026-12-15"
     },
@@ -659,58 +659,6 @@
       "edition": "2026-12-14"
     },
     {
-      "id": "02a4344f685d0177",
-      "headline": "Kohli\u2019s double celebration in Vizag follows half-century and record 61st List A ton",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
-          "published_at": "2026-12-13T11:21+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T11:21+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T17:31:07.722904+00:00",
-      "edition": "2026-12-14"
-    },
-    {
-      "id": "3f512f9883eb4f0d",
-      "headline": "Ambala admin launches \u2018project vishwas\u2019 for government school students",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
-          "published_at": "2026-12-13T07:40+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T07:40+05:30",
-      "positivity_score": 39,
-      "positivity_reason": "positive cues: launches; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T17:36:21.426363+00:00",
-      "edition": "2026-12-15"
-    },
-    {
       "id": "58aa79dbcb3660af",
       "headline": "Beavers arrive at sanctuary before re-wilding",
       "summary": "",
@@ -761,94 +709,11 @@
       "new_today": false,
       "released_at": "2026-12-14T08:31:23.009238+00:00",
       "edition": "2026-12-14"
-    },
-    {
-      "id": "d1006d32a45539e6",
-      "headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
-      "summary": "",
-      "category": "Sports",
-      "sources": [
-        {
-          "name": "Yonhap News English",
-          "url": "https://en.yna.co.kr/view/AEN20261213002500315",
-          "published_at": "2026-12-13T00:00+00:00"
-        },
-        {
-          "name": "Yonhap News English",
-          "url": "https://en.yna.co.kr/view/AEN20261213002551315",
-          "published_at": "2026-12-13T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T00:00+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "positive cues: doubles; stated figure from the source; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://en.yna.co.kr/view/AEN20261213002500315",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T14:34:41.471803+00:00",
-      "edition": "2026-12-14"
-    },
-    {
-      "id": "ee218fc9d245f80e",
-      "headline": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
-      "summary": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
-          "published_at": "2026-12-12T22:00:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T22:00:04+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-13T10:30:20.632544+00:00",
-      "edition": "2026-12-13"
-    },
-    {
-      "id": "bcb9bc9bd9c56efb",
-      "headline": "Donated gifts ensure aged care residents share the joy of Christmas",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "ABC AU Just In",
-          "url": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
-          "published_at": "2026-12-12T21:20+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-12T21:20+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: donated; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-13T10:30:20.632544+00:00",
-      "edition": "2026-12-13"
     }
   ],
   "archive": {
     "editions": 22,
-    "stories": 113,
+    "stories": 115,
     "newest": "2026-12-14",
     "oldest": "2026-11-19"
   }

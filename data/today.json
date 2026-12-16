@@ -1,10 +1,10 @@
 {
   "edition": "2026-12-15",
   "edition_label": "Tuesday 15 December",
-  "is_today": true,
-  "total": 12,
-  "shown": 12,
-  "opening": "Today's edition has twelve good things.",
+  "is_today": false,
+  "total": 11,
+  "shown": 11,
+  "opening": "Eleven good things from Tuesday 15 December.",
   "themes": [
     {
       "id": "science-health",
@@ -69,13 +69,6 @@
           "headline": "ISB’s PGP YL students receive over 200 summer internship offers",
           "url": "https://telanganatoday.com/indian-school-of-business",
           "source": "Telangana Today",
-          "category": "Community"
-        },
-        {
-          "id": "3f512f9883eb4f0d",
-          "headline": "Ambala admin launches ‘project vishwas’ for government school students",
-          "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
-          "source": "Hindustan Times",
           "category": "Community"
         }
       ]
