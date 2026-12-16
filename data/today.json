@@ -2,21 +2,14 @@
   "edition": "2026-12-15",
   "edition_label": "Tuesday 15 December",
   "is_today": false,
-  "total": 11,
-  "shown": 11,
-  "opening": "Eleven good things from Tuesday 15 December.",
+  "total": 9,
+  "shown": 9,
+  "opening": "Nine good things from Tuesday 15 December.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
-        {
-          "id": "b420859f205aa947",
-          "headline": "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
-          "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
-          "source": "Good Good Good",
-          "category": "Health"
-        },
         {
           "id": "8ff4819778168801",
           "headline": "Canada launches public AI literacy training",
@@ -92,13 +85,6 @@
           "category": "World"
         },
         {
-          "id": "4468f15ecbb4e1b8",
-          "headline": "Crematorium recycles implants and metals to raise £14k",
-          "url": "https://www.bbc.co.uk/news/articles/c893rv6g3eypo",
-          "source": "BBC News",
-          "category": "World"
-        },
-        {
           "id": "4f50a3d01f76efc7",
           "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
           "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
@@ -109,115 +95,5 @@
     }
   ],
   "latest_release": "2026-12-15T17:36:21.426363+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "Plenty of people gave their time, money and skills to others today.",
-    "highlights": [
-      {
-        "heading": "Kindness that changed a year",
-        "segments": [
-          {
-            "text": "A viral content creator went looking for a simple act of kindness, and "
-          },
-          {
-            "text": "a Tennessee mom",
-            "id": "d9a74a0b8600e3eb",
-            "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/"
-          },
-          {
-            "text": " was the one he found. She received $1,000 in cash, a year of rent and a new car. In Tauranga, "
-          },
-          {
-            "text": "Heidi Tidmarsh gave $5000",
-            "id": "4e505c6bd508d0d3",
-            "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ"
-          },
-          {
-            "text": " to the community foodbank as part of a Christmas appeal."
-          }
-        ]
-      },
-      {
-        "heading": "Giving for children and families",
-        "segments": [
-          {
-            "text": "An annual holiday event in Portland has become "
-          },
-          {
-            "text": "the top donor of toys",
-            "id": "b420859f205aa947",
-            "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026"
-          },
-          {
-            "text": " for a children's hospital, raising over $250,000. It mixes dancing, singing, comedy and live auctions. A crematorium has also "
-          },
-          {
-            "text": "recycled implants and metals",
-            "id": "4468f15ecbb4e1b8",
-            "url": "https://www.bbc.co.uk/news/articles/c893rv6g3eypo"
-          },
-          {
-            "text": " to raise £14k."
-          }
-        ]
-      },
-      {
-        "heading": "Young people making things grow",
-        "segments": [
-          {
-            "text": "Island children in French Polynesia "
-          },
-          {
-            "text": "planted more than 240,000 corals",
-            "id": "92ff8017a766060c",
-            "url": "https://happyeconews.com/coral-gardening-in-french-polynesia"
-          },
-          {
-            "text": " through coral gardening. Meanwhile, "
-          },
-          {
-            "text": "construction students built a winter wonderland",
-            "id": "f8951943e766ffca",
-            "url": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o"
-          },
-          {
-            "text": " attraction for others to enjoy."
-          }
-        ]
-      },
-      {
-        "heading": "Places and learning opening up",
-        "segments": [
-          {
-            "text": "A popular Illawarra walking track has "
-          },
-          {
-            "text": "re-opened after a long closure",
-            "id": "0ed150de69f4e391",
-            "url": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss"
-          },
-          {
-            "text": " for major works. Canada has "
-          },
-          {
-            "text": "launched public AI literacy training",
-            "id": "8ff4819778168801",
-            "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html"
-          },
-          {
-            "text": ", and "
-          },
-          {
-            "text": "Hyderabad Comic Con drew over 55,000 visitors",
-            "id": "cc921529a008e865",
-            "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece"
-          },
-          {
-            "text": " in its first seven-day edition."
-          }
-        ]
-      }
-    ],
-    "words": 180
-  }
+  "front_page": "https://oplante.github.io/the-upside/"
 }

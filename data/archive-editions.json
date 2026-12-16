@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:15:25.574351+00:00",
+  "generated_at": "2026-12-16T07:34:14.170345+00:00",
   "days": 30,
   "editions": [
     {
@@ -46,6 +46,26 @@
             }
           ],
           "released_at": "2026-12-14T17:31:07.722904+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "9782eea9e4ffd9f5",
+          "headline": "Community clean up restores litter-strewn woodland",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4pjqe21go",
+          "category": "Community",
+          "published_at": "2026-12-13T07:12+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Sheffield South Yorkshire",
+              "url": "https://www.bbc.co.uk/news/articles/c3pw4pjqe21go",
+              "published_at": "2026-12-13T07:12+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T08:31:23.009238+00:00",
           "edition": "2026-12-14",
           "new_today": false,
           "archived": true

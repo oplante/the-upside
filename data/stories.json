@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T07:15:30.216863+00:00",
+  "generated_at": "2026-12-16T07:34:18.447989+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 55, held for review 319, rejected 901. Carried 197 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 50 feeds, 1019 headlines. Accepted 51, held for review 315, rejected 849. Carried 197 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -152,32 +152,6 @@
       "edition": "2026-12-15"
     },
     {
-      "id": "b420859f205aa947",
-      "headline": "Strippers are the No. 1 donor of toys for this children\u2019s hospital in Portland, with over $250,000 raised",
-      "summary": "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Good Good Good",
-          "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
-          "published_at": "2026-12-14T20:12:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T20:12:00+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T08:32:54.430245+00:00",
-      "edition": "2026-12-15"
-    },
-    {
       "id": "bc65e869744cfc13",
       "headline": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
       "summary": "The study was published in The Lancet at the time of the presentation.",
@@ -210,32 +184,6 @@
       "new_today": false,
       "released_at": "2026-12-14T17:31:07.722904+00:00",
       "edition": "2026-12-14"
-    },
-    {
-      "id": "4468f15ecbb4e1b8",
-      "headline": "Crematorium recycles implants and metals to raise \u00a314k",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c893rv6g3eypo",
-          "published_at": "2026-12-14T16:14+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T16:14+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "positive cues: raise \u00a3; stated figure from the source; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/c893rv6g3eypo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T14:31:22.720318+00:00",
-      "edition": "2026-12-15"
     },
     {
       "id": "30ff9058ec7af984",
@@ -607,32 +555,6 @@
       "edition": "2026-12-15"
     },
     {
-      "id": "ab05cbcbe4b3fe9d",
-      "headline": "Brilliant Trophy chess event sees winners across boys\u2019 and girls\u2019 categories",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/brilliant-trophy-chess-event-sees-winners-across-boys-and-girls-categories",
-          "published_at": "2026-12-13T12:46+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T12:46+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/brilliant-trophy-chess-event-sees-winners-across-boys-and-girls-categories",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T12:34:19.821405+00:00",
-      "edition": "2026-12-14"
-    },
-    {
       "id": "3171c3c6200a61b9",
       "headline": "Serengeti, Kilimanjaro crowned world\u2019s best in double WTA\u2019s triumph",
       "summary": "",
@@ -657,37 +579,11 @@
       "new_today": false,
       "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
-    },
-    {
-      "id": "58aa79dbcb3660af",
-      "headline": "Beavers arrive at sanctuary before re-wilding",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC England Cornwall",
-          "url": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
-          "published_at": "2026-12-13T07:21+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T07:21+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/c62e8yle3p9zo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T14:34:41.471803+00:00",
-      "edition": "2026-12-14"
     }
   ],
   "archive": {
     "editions": 23,
-    "stories": 118,
+    "stories": 119,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }
