@@ -1,21 +1,21 @@
 {
-  "edition": "2026-12-15",
-  "edition_label": "Tuesday 15 December",
-  "is_today": false,
-  "total": 8,
-  "shown": 8,
-  "opening": "Eight good things from Tuesday 15 December.",
+  "edition": "2026-12-16",
+  "edition_label": "Wednesday 16 December",
+  "is_today": true,
+  "total": 7,
+  "shown": 7,
+  "opening": "Today's edition has seven good things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "8ff4819778168801",
-          "headline": "Canada launches public AI literacy training",
-          "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
-          "source": "Tech Xplore",
-          "category": "Tech"
+          "id": "0d208ef68122d2f5",
+          "headline": "Weill Cornell Medicine opens new multidisciplinary medical center in midtown Manhattan",
+          "url": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx",
+          "source": "News-Medical",
+          "category": "Health"
         }
       ]
     },
@@ -24,38 +24,11 @@
       "title": "Nature and climate",
       "items": [
         {
-          "id": "92ff8017a766060c",
-          "headline": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
-          "url": "https://happyeconews.com/coral-gardening-in-french-polynesia",
-          "source": "Happy Eco News",
-          "category": "Environment"
-        }
-      ]
-    },
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "4e505c6bd508d0d3",
-          "headline": "Christmas Appeal: Community advocate Heidi Tidmarsh donates $5000 to Tauranga Community Foodbank",
-          "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
-          "source": "NZ Herald",
-          "category": "Community"
-        },
-        {
-          "id": "d9a74a0b8600e3eb",
-          "headline": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
-          "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
-          "source": "Good News Network",
-          "category": "Community"
-        },
-        {
-          "id": "f8951943e766ffca",
-          "headline": "Construction students create winter wonderland attraction",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o",
-          "source": "BBC News",
-          "category": "Community"
+          "id": "a06e18fd73d081ea",
+          "headline": "New “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
+          "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+          "source": "GOV.UK",
+          "category": "World"
         }
       ]
     },
@@ -64,29 +37,43 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "0ed150de69f4e391",
-          "headline": "Popular Illawarra walking track re-opens after long closure for major works",
-          "url": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
-          "source": "Illawarra Mercury",
+          "id": "f59987852a9e47a4",
+          "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
+          "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+          "source": "GOV.UK",
           "category": "World"
         },
         {
-          "id": "cc921529a008e865",
-          "headline": "Hyderabad Comic Con draws over 55,000 visitors during first seven-day edition",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece",
+          "id": "73981725c95bcfb7",
+          "headline": "'Very ecstatic when I opened it': sleepless nights turn to joy as HSC results roll in",
+          "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
+          "source": "Northern Daily Leader",
+          "category": "World"
+        },
+        {
+          "id": "da2375ceff1e17f2",
+          "headline": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+          "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
+          "source": "PBS NewsHour",
+          "category": "World"
+        },
+        {
+          "id": "4f8205886cda62d1",
+          "headline": "Milence opens truck charging park near German-Polish border",
+          "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border",
+          "source": "Electrive",
+          "category": "World"
+        },
+        {
+          "id": "2c76c2671303263a",
+          "headline": "Foot overbridge opened at Chandrampalem in Vizag",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece",
           "source": "The Hindu",
-          "category": "World"
-        },
-        {
-          "id": "4f50a3d01f76efc7",
-          "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
-          "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
-          "source": "BBC Surrey",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-15T17:36:21.426363+00:00",
+  "latest_release": "2026-12-16T08:35:40.790457+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

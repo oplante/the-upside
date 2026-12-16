@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-16T08:23:00.480854+00:00",
+  "generated_at": "2026-12-16T09:30:53.491272+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "4dc1aa805ca20f0f",
+          "headline": "ISB’s PGP YL students receive over 200 summer internship offers",
+          "link": "https://telanganatoday.com/indian-school-of-business",
+          "category": "Community",
+          "published_at": "2026-12-13T13:07+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/indian-school-of-business",
+              "published_at": "2026-12-13T13:07+05:30"
+            }
+          ],
+          "released_at": "2026-12-15T17:36:21.426363+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "3f512f9883eb4f0d",
           "headline": "Ambala admin launches ‘project vishwas’ for government school students",
