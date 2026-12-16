@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T18:34:50.916605+00:00",
+  "generated_at": "2026-12-16T20:31:54.835981+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 48 feeds, 975 headlines. Accepted 53, held for review 329, rejected 828. Carried 240 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 49 feeds, 1002 headlines. Accepted 54, held for review 333, rejected 831. Carried 221 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -778,32 +778,6 @@
       "edition": "2026-12-15"
     },
     {
-      "id": "0ea52586952d9878",
-      "headline": "Expanded North Shore respite house re-opens after repair delays",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "RNZ News",
-          "url": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
-          "published_at": "2026-12-14T08:08+13:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T08:08+13:00",
-      "positivity_score": 37,
-      "positivity_reason": "positive cues: opens; caution: delays; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T08:31:23.009238+00:00",
-      "edition": "2026-12-14"
-    },
-    {
       "id": "13ae4ffb723b410d",
       "headline": "Toddler's first Christmas off palliative care",
       "summary": "",
@@ -915,7 +889,7 @@
   ],
   "archive": {
     "editions": 23,
-    "stories": 124,
+    "stories": 125,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }
