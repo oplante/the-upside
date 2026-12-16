@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:22:45.209918+00:00",
+  "generated_at": "2026-12-16T15:50:07.716146+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 50 feeds, 1013 headlines. Accepted 64, held for review 317, rejected 847. Carried 219 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 48 feeds, 959 headlines. Accepted 48, held for review 311, rejected 826. Carried 230 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -201,6 +201,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-16T08:35:40.790457+00:00",
+      "edition": "2026-12-16"
+    },
+    {
+      "id": "99c8d552f87699a3",
+      "headline": "Short course of targeted therapy clears visible cancer in 74% of patients with marginal zone lymphoma",
+      "summary": "An early-phase study has found that most patients with previously treated lymphoma responded to a four-month course of targeted therapy, with responses largely sustained at two years.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-short-therapy-visible-cancer-patients.html",
+          "published_at": "2026-12-15T19:20:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T19:20:03+00:00",
+      "positivity_score": 53,
+      "positivity_reason": "positive cues: therapy; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-short-therapy-visible-cancer-patients.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-16T14:32:40.359435+00:00",
       "edition": "2026-12-16"
     },
     {
@@ -797,32 +823,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.news-medical.net/news/20261213/Three-drug-combination-shows-encouraging-survival-results-in-FLT3-mutated-AML-patients.aspx",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T08:31:23.009238+00:00",
-      "edition": "2026-12-14"
-    },
-    {
-      "id": "bb6a8c919db93649",
-      "headline": "Over 15,000 runners participate in 11th Vizag Navy Marathon",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu Cities",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/over-15000-runners-participate-in-11th-vizag-navy-marathon/article71811305.ece",
-          "published_at": "2026-12-13T21:20+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-13T21:20+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-15000-runners-participate-in-11th-vizag-navy-marathon/article71811305.ece",
       "impact": null,
       "no_lead": false,
       "new_today": false,
