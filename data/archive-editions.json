@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:50:02.319456+00:00",
+  "generated_at": "2026-12-16T16:04:12.954846+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "bb6a8c919db93649",
+          "headline": "Over 15,000 runners participate in 11th Vizag Navy Marathon",
+          "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-15000-runners-participate-in-11th-vizag-navy-marathon/article71811305.ece",
+          "category": "World",
+          "published_at": "2026-12-13T21:20+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu Cities",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/over-15000-runners-participate-in-11th-vizag-navy-marathon/article71811305.ece",
+              "published_at": "2026-12-13T21:20+05:30"
+            }
+          ],
+          "released_at": "2026-12-14T08:31:23.009238+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ab05cbcbe4b3fe9d",
           "headline": "Brilliant Trophy chess event sees winners across boys’ and girls’ categories",
