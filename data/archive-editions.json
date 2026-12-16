@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-16T06:29:58.099944+00:00",
+  "generated_at": "2026-12-16T07:15:25.574351+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-15",
+      "stories": [
+        {
+          "id": "3f512f9883eb4f0d",
+          "headline": "Ambala admin launches ‘project vishwas’ for government school students",
+          "link": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+          "category": "Community",
+          "published_at": "2026-12-13T07:40+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/chandigarh-news/ambala-admin-launches-project-vishwas-for-government-school-students-101797101619561.html",
+              "published_at": "2026-12-13T07:40+05:30"
+            }
+          ],
+          "released_at": "2026-12-15T17:36:21.426363+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "02a4344f685d0177",
+          "headline": "Kohli’s double celebration in Vizag follows half-century and record 61st List A ton",
+          "link": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
+          "category": "World",
+          "published_at": "2026-12-13T11:21+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/kohlis-double-celebration-in-vizag-follows-half-century-and-record-61st-list-a-ton",
+              "published_at": "2026-12-13T11:21+05:30"
+            }
+          ],
+          "released_at": "2026-12-14T17:31:07.722904+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d1006d32a45539e6",
           "headline": "Seo Seung-jae, Kim Won-ho defend men's doubles title at season-ending badminton tournament",
@@ -168,6 +213,26 @@
               "name": "Medical Xpress",
               "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
               "published_at": "2026-12-12T22:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-13T10:30:20.632544+00:00",
+          "edition": "2026-12-13",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "bcb9bc9bd9c56efb",
+          "headline": "Donated gifts ensure aged care residents share the joy of Christmas",
+          "link": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
+          "category": "Community",
+          "published_at": "2026-12-12T21:20+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ABC AU Just In",
+              "url": "https://www.abc.net.au/news/2026-12-13/angel-trees-gifts-donated-for-aged-care-residents/107485308",
+              "published_at": "2026-12-12T21:20+00:00"
             }
           ],
           "released_at": "2026-12-13T10:30:20.632544+00:00",
