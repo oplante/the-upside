@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T16:36:30.645727+00:00",
+  "generated_at": "2026-12-16T17:12:45.530127+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 51, held for review 335, rejected 902. Carried 212 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 50 feeds, 1010 headlines. Accepted 52, held for review 334, rejected 832. Carried 213 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -246,12 +246,17 @@
           "published_at": "2026-12-16T06:20+05:30"
         },
         {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test",
+          "published_at": "2026-12-15T22:56+00:00"
+        },
+        {
           "name": "STAT",
           "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test",
           "published_at": "2026-12-15T16:45+00:00"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "published_at": "2026-12-15T14:41-05:00",
       "positivity_score": 36,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
