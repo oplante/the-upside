@@ -2,9 +2,9 @@
   "edition": "2026-12-16",
   "edition_label": "Wednesday 16 December",
   "is_today": true,
-  "total": 10,
-  "shown": 10,
-  "opening": "Today's edition has ten good things.",
+  "total": 12,
+  "shown": 12,
+  "opening": "Today's edition has twelve good things.",
   "themes": [
     {
       "id": "science-health",
@@ -36,6 +36,26 @@
           "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
           "source": "GOV.UK",
           "category": "World"
+        }
+      ]
+    },
+    {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "9b91f15f00870bf9",
+          "headline": "Santa's open-top bus comes to town",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7ldqzkkyo",
+          "source": "BBC News",
+          "category": "Community"
+        },
+        {
+          "id": "30c1fe146c331889",
+          "headline": "Neighbours turn street into 'Candy Cane Lane'",
+          "url": "https://www.bbc.co.uk/news/articles/c3174yk5z077o",
+          "source": "BBC News",
+          "category": "Community"
         }
       ]
     },
@@ -95,6 +115,123 @@
       ]
     }
   ],
-  "latest_release": "2026-12-16T11:30:00.940894+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "latest_release": "2026-12-16T18:25:46.694870+00:00",
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "From a generous gift for people who need food to new places to walk and play, today brought plenty to feel good about.",
+    "highlights": [
+      {
+        "heading": "A billion dollars for food help",
+        "segments": [
+          {
+            "text": "Philanthropist "
+          },
+          {
+            "text": "MacKenzie Scott donates $1 billion to Feeding America",
+            "id": "da2375ceff1e17f2",
+            "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift"
+          },
+          {
+            "text": ", her largest publicly disclosed gift. It is a remarkable show of generosity, and one that will matter to many people who rely on food help."
+          }
+        ]
+      },
+      {
+        "heading": "Joy for students and families",
+        "segments": [
+          {
+            "text": "Sleepless nights turn to joy as HSC results roll in",
+            "id": "73981725c95bcfb7",
+            "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss"
+          },
+          {
+            "text": ", with one student saying they felt very ecstatic when they opened their results. In Central Hamilton, "
+          },
+          {
+            "text": "the first playground opens at Hinemoa Park",
+            "id": "1a7f73a2e6c0c598",
+            "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park"
+          },
+          {
+            "text": ", giving local children a new place to race and play."
+          }
+        ]
+      },
+      {
+        "heading": "New room for nature and walkers",
+        "segments": [
+          {
+            "text": "A "
+          },
+          {
+            "text": "new “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
+            "id": "a06e18fd73d081ea",
+            "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard"
+          },
+          {
+            "text": ", a welcome step for wildlife and visitors alike. Meanwhile, the "
+          },
+          {
+            "text": "Norfolk path is completed as the final 37-mile stretch opens for walkers",
+            "id": "f59987852a9e47a4",
+            "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers"
+          },
+          {
+            "text": ", so the whole route is now ready to enjoy on foot."
+          }
+        ]
+      },
+      {
+        "heading": "Good news for health",
+        "segments": [
+          {
+            "text": "India launches a home-grown antibiotic against drug-resistant superbugs",
+            "id": "55189e9563dc7f2e",
+            "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms"
+          },
+          {
+            "text": ", a hopeful step in medicine. Elsewhere, "
+          },
+          {
+            "text": "Weill Cornell Medicine opens a new multidisciplinary medical centre in midtown Manhattan",
+            "id": "0d208ef68122d2f5",
+            "url": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx"
+          },
+          {
+            "text": ", adding a new place for care."
+          }
+        ]
+      },
+      {
+        "heading": "Cleaner energy and safer crossings",
+        "segments": [
+          {
+            "text": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
+            "id": "5bb1d3742ad0b16e",
+            "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas"
+          },
+          {
+            "text": ", turning farm leftovers into energy. "
+          },
+          {
+            "text": "Milence opens a truck charging park near the German-Polish border",
+            "id": "4f8205886cda62d1",
+            "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border"
+          },
+          {
+            "text": ", and in Vizag a "
+          },
+          {
+            "text": "foot overbridge opened at Chandrampalem",
+            "id": "2c76c2671303263a",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece"
+          },
+          {
+            "text": " to help people cross safely."
+          }
+        ]
+      }
+    ],
+    "words": 240
+  }
 }
