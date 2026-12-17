@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:29:41.037768+00:00",
+  "generated_at": "2026-12-17T20:33:16.381678+00:00",
   "days": 30,
   "editions": [
     {
@@ -21,6 +21,26 @@
             }
           ],
           "released_at": "2026-12-15T14:31:22.720318+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "8ff4819778168801",
+          "headline": "Canada launches public AI literacy training",
+          "link": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+          "category": "Tech",
+          "published_at": "2026-12-14T14:40-05:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Tech Xplore",
+              "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
+              "published_at": "2026-12-14T14:40-05:00"
+            }
+          ],
+          "released_at": "2026-12-15T17:36:21.426363+00:00",
           "edition": "2026-12-15",
           "new_today": false,
           "archived": true

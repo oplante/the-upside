@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T20:29:44.944945+00:00",
+  "generated_at": "2026-12-17T20:33:20.299297+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 43 feeds, 882 headlines. Accepted 55, held for review 363, rejected 735. Carried 278 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 51 feeds, 1037 headlines. Accepted 58, held for review 392, rejected 834. Carried 254 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -54,7 +54,7 @@
       "category": "Business",
       "sources": [
         {
-          "name": "BBC News",
+          "name": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
           "published_at": "2026-12-17T14:04:59+00:00"
         },
@@ -922,7 +922,7 @@
   ],
   "archive": {
     "editions": 23,
-    "stories": 136,
+    "stories": 137,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }
