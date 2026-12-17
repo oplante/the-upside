@@ -1,10 +1,10 @@
 {
   "edition": "2026-12-16",
   "edition_label": "Wednesday 16 December",
-  "is_today": true,
+  "is_today": false,
   "total": 12,
   "shown": 12,
-  "opening": "Today's edition has twelve good things.",
+  "opening": "Twelve good things from Wednesday 16 December.",
   "themes": [
     {
       "id": "science-health",

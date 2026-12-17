@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:31:51.050110+00:00",
+  "generated_at": "2026-12-17T00:41:15.217674+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "0ea52586952d9878",
+          "headline": "Expanded North Shore respite house re-opens after repair delays",
+          "link": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
+          "category": "World",
+          "published_at": "2026-12-14T08:08+13:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RNZ News",
+              "url": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
+              "published_at": "2026-12-14T08:08+13:00"
+            }
+          ],
+          "released_at": "2026-12-14T08:31:23.009238+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "bb6a8c919db93649",
           "headline": "Over 15,000 runners participate in 11th Vizag Navy Marathon",
