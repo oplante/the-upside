@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T17:19:25.928625+00:00",
+  "generated_at": "2026-12-17T20:29:44.944945+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 46 feeds, 903 headlines. Accepted 48, held for review 378, rejected 724. Carried 254 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 8. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 43 feeds, 882 headlines. Accepted 55, held for review 363, rejected 735. Carried 278 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -22,13 +22,39 @@
   },
   "stories": [
     {
+      "id": "cb19d3a4d16300d9",
+      "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "published_at": "2026-12-17T15:22:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T15:22:24+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "solutions-focused source; positive cues: community; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
+      "edition": "2026-12-17"
+    },
+    {
       "id": "c30e2a7b1a7f1e24",
       "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "category": "Business",
       "sources": [
         {
-          "name": "BBC Business",
+          "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
           "published_at": "2026-12-17T14:04:59+00:00"
         },
@@ -50,6 +76,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "efbbc24ec7d800f6",
+      "headline": "\u2018I wouldn\u2019t change the hardships\u2019: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+      "summary": "",
+      "category": "Sports",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "published_at": "2026-12-17T14:00:39+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T14:00:39+00:00",
+      "positivity_score": 64,
+      "positivity_reason": "positive cues: world record, gold medal; multiple outcome cues; stated figure from the source; headline-only card",
+      "why_good": "When Lani Pallister was 12 years old, her mother and coach Janelle (nee Elford) phoned one of swimming\u2019s best talent spotters.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
       "edition": "2026-12-17"
     },
     {
@@ -128,6 +180,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "1d703d666fc865a6",
+      "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+          "published_at": "2026-12-16T18:20:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T18:20:01+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "concrete outcome language; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
       "edition": "2026-12-17"
     },
     {
@@ -655,6 +733,32 @@
       "edition": "2026-12-16"
     },
     {
+      "id": "da8a9ae81ad480ed",
+      "headline": "Europeans to allocate first funds for own space program",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+          "published_at": "2026-12-15T11:00:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T11:00:01+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "positive cues: milestone; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
+      "edition": "2026-12-17"
+    },
+    {
       "id": "30c1fe146c331889",
       "headline": "Neighbours turn street into 'Candy Cane Lane'",
       "summary": "",
@@ -813,32 +917,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-15T08:32:54.430245+00:00",
-      "edition": "2026-12-15"
-    },
-    {
-      "id": "8ff4819778168801",
-      "headline": "Canada launches public AI literacy training",
-      "summary": "",
-      "category": "Tech",
-      "sources": [
-        {
-          "name": "Tech Xplore",
-          "url": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
-          "published_at": "2026-12-14T14:40-05:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T14:40-05:00",
-      "positivity_score": 45,
-      "positivity_reason": "positive cues: literacy, launches; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://techxplore.com/news/2026-12-canada-ai-literacy.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T17:36:21.426363+00:00",
       "edition": "2026-12-15"
     }
   ],

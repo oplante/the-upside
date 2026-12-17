@@ -3,6 +3,18 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "cb19d3a4d16300d9",
+      "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+      "summary": "",
+      "why_good": "",
+      "source": "Good News Network",
+      "category": "Community",
+      "theme": "people-community",
+      "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
+      "in_list": true
+    },
+    {
       "id": "b254e48bf2778dab",
       "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
       "summary": "",
@@ -12,6 +24,18 @@
       "theme": "world",
       "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
       "released_at": "2026-12-17T15:42:22.915272+00:00",
+      "in_list": true
+    },
+    {
+      "id": "1d703d666fc865a6",
+      "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
+      "summary": "",
+      "why_good": "",
+      "source": "Phys.org",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
       "in_list": true
     },
     {
@@ -60,6 +84,18 @@
       "theme": "people-community",
       "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
       "released_at": "2026-12-17T15:42:22.915272+00:00",
+      "in_list": true
+    },
+    {
+      "id": "da8a9ae81ad480ed",
+      "headline": "Europeans to allocate first funds for own space program",
+      "summary": "",
+      "why_good": "",
+      "source": "Phys.org",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+      "released_at": "2026-12-17T17:38:24.931034+00:00",
       "in_list": true
     }
   ]

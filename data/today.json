@@ -2,14 +2,21 @@
   "edition": "2026-12-17",
   "edition_label": "Thursday 17 December",
   "is_today": true,
-  "total": 5,
-  "shown": 5,
-  "opening": "Today's edition has five good things.",
+  "total": 8,
+  "shown": 8,
+  "opening": "Today's edition has eight good things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
+        {
+          "id": "1d703d666fc865a6",
+          "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
+          "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+          "source": "Phys.org",
+          "category": "Science"
+        },
         {
           "id": "616fbd14c5b60b14",
           "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
@@ -23,6 +30,13 @@
           "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
           "source": "Phys.org",
           "category": "Science"
+        },
+        {
+          "id": "da8a9ae81ad480ed",
+          "headline": "Europeans to allocate first funds for own space program",
+          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+          "source": "Phys.org",
+          "category": "Science"
         }
       ]
     },
@@ -30,6 +44,13 @@
       "id": "people-community",
       "title": "People and community",
       "items": [
+        {
+          "id": "cb19d3a4d16300d9",
+          "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "source": "Good News Network",
+          "category": "Community"
+        },
         {
           "id": "5c5912b7bf476158",
           "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
@@ -60,7 +81,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-17T15:42:22.915272+00:00",
+  "latest_release": "2026-12-17T17:38:24.931034+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "Today brings a warm welcome for two high school seniors, a library where young learners can see their ideas take shape, and a few discoveries worth a smile.",
