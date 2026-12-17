@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T14:36:10.400534+00:00",
+  "generated_at": "2026-12-17T16:36:49.943096+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 41 feeds, 809 headlines. Accepted 58, held for review 372, rejected 656. Carried 283 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 45 feeds, 903 headlines. Accepted 47, held for review 374, rejected 741. Carried 266 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -31,9 +31,14 @@
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
           "published_at": "2026-12-17T14:04:59+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+          "published_at": "2026-12-17T12:47:10+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "published_at": "2026-12-17T14:04:59+00:00",
       "positivity_score": 59,
       "positivity_reason": "positive cues: rescued; improvement framing of a grim topic; stated figure from the source",
@@ -45,6 +50,58 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "f6dc42fef2c6d304",
+      "headline": "\u2018Sistine Chapel of the Andes\u2019 and its Sumptuous Murals Reopen Following Years of Restoration",
+      "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+          "published_at": "2026-12-17T12:30:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T12:30:08+00:00",
+      "positivity_score": 76,
+      "positivity_reason": "solutions-focused source; positive cues: restoration, reopened; multiple outcome cues; improvement framing of a grim topic",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-17T15:42:22.915272+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "b254e48bf2778dab",
+      "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
+          "published_at": "2026-12-17T10:36+11:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T10:36+11:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T15:42:22.915272+00:00",
       "edition": "2026-12-17"
     },
     {
@@ -149,6 +206,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "f04864c6027fa623",
+      "headline": "the MAAK builds library in cape town where young learners can see their ideas take shape",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "designboom",
+          "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
+          "published_at": "2026-12-16T09:35+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T09:35+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T15:42:22.915272+00:00",
       "edition": "2026-12-17"
     },
     {
@@ -733,32 +816,6 @@
       "edition": "2026-12-15"
     },
     {
-      "id": "cc921529a008e865",
-      "headline": "Hyderabad Comic Con draws over 55,000 visitors during first seven-day edition",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece",
-          "published_at": "2026-12-14T20:57+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T20:57+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T14:31:22.720318+00:00",
-      "edition": "2026-12-15"
-    },
-    {
       "id": "bc65e869744cfc13",
       "headline": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
       "summary": "The study was published in The Lancet at the time of the presentation.",
@@ -793,32 +850,6 @@
       "edition": "2026-12-14"
     },
     {
-      "id": "30ff9058ec7af984",
-      "headline": "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
-      "summary": "At 20, Kuldeep Rot can build a life-size elephant out of discarded tyres, turn old pieces of iron into sculptures, and make sofas, tables and playground equipment from materials most people would throw away.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
-          "published_at": "2026-12-14T14:50:37+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T14:50:37+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": "Founded by Gautam Bharti in June 2022, Hunar Tribe trains tribal youth, particularly those who have dropped out of school or struggled to find employment.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T17:31:07.722904+00:00",
-      "edition": "2026-12-14"
-    },
-    {
       "id": "8ff4819778168801",
       "headline": "Canada launches public AI literacy training",
       "summary": "",
@@ -847,7 +878,7 @@
   ],
   "archive": {
     "editions": 23,
-    "stories": 131,
+    "stories": 134,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }

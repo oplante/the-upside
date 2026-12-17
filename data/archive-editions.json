@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-17T14:36:07.130417+00:00",
+  "generated_at": "2026-12-17T16:36:46.069952+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "a8eae0b23f326c58",
+          "headline": "ORCI launches new cancer treatment guidelines for quality healthcare services",
+          "link": "https://dailynews.co.tz/orci-launches-new-cancer-treatment-guidelines-for-quality-healthcare-services",
+          "category": "Health",
+          "published_at": "2026-12-14T13:46+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Daily News (Tanzania)",
+              "url": "https://dailynews.co.tz/orci-launches-new-cancer-treatment-guidelines-for-quality-healthcare-services",
+              "published_at": "2026-12-14T13:46+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T17:36:21.426363+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "f8951943e766ffca",
+          "headline": "Construction students create winter wonderland attraction",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o",
+          "category": "Community",
+          "published_at": "2026-12-14T13:40+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7rzn4eg5o",
+              "published_at": "2026-12-14T13:40+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T14:31:22.720318+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "92ff8017a766060c",
           "headline": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
@@ -90,6 +130,26 @@
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "30ff9058ec7af984",
+          "headline": "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
+          "link": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+          "category": "Community",
+          "published_at": "2026-12-14T14:50:37+00:00",
+          "summary": "At 20, Kuldeep Rot can build a life-size elephant out of discarded tyres, turn old pieces of iron into sculptures, and make sofas, tables and playground equipment from materials most people would throw away.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/sustainability/hunar-tribe-rajasthan-waste-upcycling-tribal-livelihoods-12908945",
+              "published_at": "2026-12-14T14:50:37+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T17:31:07.722904+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a5c19aa6737a4c4b",
           "headline": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",

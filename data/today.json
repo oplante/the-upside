@@ -2,9 +2,9 @@
   "edition": "2026-12-17",
   "edition_label": "Thursday 17 December",
   "is_today": true,
-  "total": 3,
-  "shown": 3,
-  "opening": "Today's edition has three good things.",
+  "total": 5,
+  "shown": 5,
+  "opening": "Today's edition has five good things.",
   "themes": [
     {
       "id": "science-health",
@@ -36,11 +36,31 @@
           "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
           "source": "Syracuse University News",
           "category": "Community"
+        },
+        {
+          "id": "f04864c6027fa623",
+          "headline": "the MAAK builds library in cape town where young learners can see their ideas take shape",
+          "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
+          "source": "designboom",
+          "category": "Community"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Around the world",
+      "items": [
+        {
+          "id": "b254e48bf2778dab",
+          "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
+          "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
+          "source": "Canberra Times",
+          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-17T11:30:01.341662+00:00",
+  "latest_release": "2026-12-17T15:42:22.915272+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "Thursday's good news has a welcome for new students and two discoveries that add to what we know. Here are the bits we liked most.",
