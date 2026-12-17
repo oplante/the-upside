@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-17T09:30:17.773814+00:00",
+  "generated_at": "2026-12-17T10:14:30.632346+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "92ff8017a766060c",
+          "headline": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
+          "link": "https://happyeconews.com/coral-gardening-in-french-polynesia",
+          "category": "Environment",
+          "published_at": "2026-12-14T09:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Happy Eco News",
+              "url": "https://happyeconews.com/coral-gardening-in-french-polynesia",
+              "published_at": "2026-12-14T09:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T08:32:54.430245+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "4f50a3d01f76efc7",
           "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
