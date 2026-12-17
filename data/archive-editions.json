@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:46:27.050966+00:00",
+  "generated_at": "2026-12-17T12:32:47.546390+00:00",
   "days": 30,
   "editions": [
     {
@@ -90,6 +90,26 @@
     {
       "key": "2026-12-14",
       "stories": [
+        {
+          "id": "a5c19aa6737a4c4b",
+          "headline": "Adding ivosidenib to acute myeloid leukemia treatment markedly improves outcomes",
+          "link": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+          "category": "Health",
+          "published_at": "2026-12-14T12:08:28+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-adding-ivosidenib-acute-myeloid-leukemia.html",
+              "published_at": "2026-12-14T12:08:28+00:00"
+            }
+          ],
+          "released_at": "2026-12-14T14:34:41.471803+00:00",
+          "edition": "2026-12-14",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "0ea52586952d9878",
           "headline": "Expanded North Shore respite house re-opens after repair delays",
