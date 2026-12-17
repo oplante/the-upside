@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-17T00:41:15.217674+00:00",
+  "generated_at": "2026-12-17T07:40:35.286370+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "4f50a3d01f76efc7",
+          "headline": "Fitzpatrick & Woad win Grant Thornton Invitational",
+          "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+          "category": "World",
+          "published_at": "2026-12-13T22:33+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Surrey",
+              "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+              "published_at": "2026-12-13T22:33+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T11:35:45.463002+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "4dc1aa805ca20f0f",
           "headline": "ISB’s PGP YL students receive over 200 summer internship offers",
