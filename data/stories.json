@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T16:36:49.943096+00:00",
+  "generated_at": "2026-12-17T17:19:25.928625+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 45 feeds, 903 headlines. Accepted 47, held for review 374, rejected 741. Carried 266 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 46 feeds, 903 headlines. Accepted 48, held for review 378, rejected 724. Carried 254 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 8. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -28,7 +28,7 @@
       "category": "Business",
       "sources": [
         {
-          "name": "BBC News",
+          "name": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
           "published_at": "2026-12-17T14:04:59+00:00"
         },
@@ -816,40 +816,6 @@
       "edition": "2026-12-15"
     },
     {
-      "id": "bc65e869744cfc13",
-      "headline": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
-      "summary": "The study was published in The Lancet at the time of the presentation.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
-          "published_at": "2026-12-14T16:40:06+00:00"
-        },
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html",
-          "published_at": "2026-12-15T13:30:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T16:40:06+00:00",
-      "positivity_score": 66,
-      "positivity_reason": "positive cues: doubles, treatment; stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
-      "impact": {
-        "value": "2\u00d7",
-        "label": "Iberdomide containing regimen progression free survival in patients"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-14T17:31:07.722904+00:00",
-      "edition": "2026-12-14"
-    },
-    {
       "id": "8ff4819778168801",
       "headline": "Canada launches public AI literacy training",
       "summary": "",
@@ -878,7 +844,7 @@
   ],
   "archive": {
     "editions": 23,
-    "stories": 134,
+    "stories": 136,
     "newest": "2026-12-15",
     "oldest": "2026-11-19"
   }
