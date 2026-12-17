@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T08:17:38.562921+00:00",
+  "generated_at": "2026-12-17T09:30:21.609349+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1054 headlines. Accepted 57, held for review 374, rejected 872. Carried 253 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 23. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 46 feeds, 929 headlines. Accepted 58, held for review 368, rejected 761. Carried 264 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 23. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "5c5912b7bf476158",
+      "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Syracuse University News",
+          "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
+          "published_at": "2026-12-16T17:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T17:30+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T08:35:12.258646+00:00",
+      "edition": "2026-12-17"
+    },
     {
       "id": "55189e9563dc7f2e",
       "headline": "India launches home-grown antibiotic against drug-resistant superbugs",
@@ -213,11 +239,21 @@
           "name": "PBS NewsHour",
           "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
           "published_at": "2026-12-15T21:49:30+00:00"
+        },
+        {
+          "name": "Texas Tribune",
+          "url": "https://feeds.texastribune.org/link/16799/17571376/texas-food-banks-mackenzie-scott-donation",
+          "published_at": "2026-12-16T22:23+00:00"
+        },
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+          "published_at": "2026-12-16T16:05:41+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "published_at": "2026-12-15T21:49:30+00:00",
-      "positivity_score": 48,
+      "positivity_score": 60,
       "positivity_reason": "positive cues: donation; stated figure from the source; fact-check pass; headline-only card",
       "why_good": null,
       "review_status": "auto-accepted",
@@ -267,6 +303,11 @@
           "published_at": "2026-12-15T14:41-05:00"
         },
         {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/article71822857.ece",
+          "published_at": "2026-12-16T18:33+05:30"
+        },
+        {
           "name": "Telangana Today",
           "url": "https://telanganatoday.com/us-clears-multi-cancer-blood-test",
           "published_at": "2026-12-16T06:20+05:30"
@@ -282,9 +323,9 @@
           "published_at": "2026-12-15T16:45+00:00"
         }
       ],
-      "source_count": 4,
+      "source_count": 5,
       "published_at": "2026-12-15T14:41-05:00",
-      "positivity_score": 36,
+      "positivity_score": 39,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
       "why_good": null,
       "review_status": "auto-accepted",
@@ -750,32 +791,6 @@
       "new_today": false,
       "released_at": "2026-12-14T14:34:41.471803+00:00",
       "edition": "2026-12-14"
-    },
-    {
-      "id": "92ff8017a766060c",
-      "headline": "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
-      "summary": "",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "Happy Eco News",
-          "url": "https://happyeconews.com/coral-gardening-in-french-polynesia",
-          "published_at": "2026-12-14T09:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-14T09:00+00:00",
-      "positivity_score": 39,
-      "positivity_reason": "positive cues: coral; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://happyeconews.com/coral-gardening-in-french-polynesia",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-15T08:32:54.430245+00:00",
-      "edition": "2026-12-15"
     }
   ],
   "archive": {

@@ -1,237 +1,25 @@
 {
-  "edition": "2026-12-16",
-  "edition_label": "Wednesday 16 December",
-  "is_today": false,
-  "total": 12,
-  "shown": 12,
-  "opening": "Twelve good things from Wednesday 16 December.",
+  "edition": "2026-12-17",
+  "edition_label": "Thursday 17 December",
+  "is_today": true,
+  "total": 1,
+  "shown": 1,
+  "opening": "Today's edition has one good thing.",
   "themes": [
-    {
-      "id": "science-health",
-      "title": "Science and health",
-      "items": [
-        {
-          "id": "55189e9563dc7f2e",
-          "headline": "India launches home-grown antibiotic against drug-resistant superbugs",
-          "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms",
-          "source": "Times of India",
-          "category": "Health"
-        },
-        {
-          "id": "0d208ef68122d2f5",
-          "headline": "Weill Cornell Medicine opens new multidisciplinary medical center in midtown Manhattan",
-          "url": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx",
-          "source": "News-Medical",
-          "category": "Health"
-        }
-      ]
-    },
-    {
-      "id": "nature-climate",
-      "title": "Nature and climate",
-      "items": [
-        {
-          "id": "a06e18fd73d081ea",
-          "headline": "New “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
-          "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
-          "source": "GOV.UK",
-          "category": "World"
-        }
-      ]
-    },
     {
       "id": "people-community",
       "title": "People and community",
       "items": [
         {
-          "id": "9b91f15f00870bf9",
-          "headline": "Santa's open-top bus comes to town",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7ldqzkkyo",
-          "source": "BBC News",
+          "id": "5c5912b7bf476158",
+          "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
+          "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
+          "source": "Syracuse University News",
           "category": "Community"
-        },
-        {
-          "id": "30c1fe146c331889",
-          "headline": "Neighbours turn street into 'Candy Cane Lane'",
-          "url": "https://www.bbc.co.uk/news/articles/c3174yk5z077o",
-          "source": "BBC News",
-          "category": "Community"
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "title": "Around the world",
-      "items": [
-        {
-          "id": "1a7f73a2e6c0c598",
-          "headline": "Ready, set, race: Central Hamilton’s first playground opens at Hinemoa Park",
-          "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park",
-          "source": "Waikato Times",
-          "category": "World"
-        },
-        {
-          "id": "5bb1d3742ad0b16e",
-          "headline": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
-          "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas",
-          "source": "Korea Times",
-          "category": "World"
-        },
-        {
-          "id": "f59987852a9e47a4",
-          "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
-          "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
-          "source": "GOV.UK",
-          "category": "World"
-        },
-        {
-          "id": "73981725c95bcfb7",
-          "headline": "'Very ecstatic when I opened it': sleepless nights turn to joy as HSC results roll in",
-          "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
-          "source": "Northern Daily Leader",
-          "category": "World"
-        },
-        {
-          "id": "da2375ceff1e17f2",
-          "headline": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
-          "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-          "source": "PBS NewsHour",
-          "category": "World"
-        },
-        {
-          "id": "4f8205886cda62d1",
-          "headline": "Milence opens truck charging park near German-Polish border",
-          "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border",
-          "source": "Electrive",
-          "category": "World"
-        },
-        {
-          "id": "2c76c2671303263a",
-          "headline": "Foot overbridge opened at Chandrampalem in Vizag",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece",
-          "source": "The Hindu",
-          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-16T18:25:46.694870+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "From a generous gift for people who need food to new places to walk and play, today brought plenty to feel good about.",
-    "highlights": [
-      {
-        "heading": "A billion dollars for food help",
-        "segments": [
-          {
-            "text": "Philanthropist "
-          },
-          {
-            "text": "MacKenzie Scott donates $1 billion to Feeding America",
-            "id": "da2375ceff1e17f2",
-            "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift"
-          },
-          {
-            "text": ", her largest publicly disclosed gift. It is a remarkable show of generosity, and one that will matter to many people who rely on food help."
-          }
-        ]
-      },
-      {
-        "heading": "Joy for students and families",
-        "segments": [
-          {
-            "text": "Sleepless nights turn to joy as HSC results roll in",
-            "id": "73981725c95bcfb7",
-            "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss"
-          },
-          {
-            "text": ", with one student saying they felt very ecstatic when they opened their results. In Central Hamilton, "
-          },
-          {
-            "text": "the first playground opens at Hinemoa Park",
-            "id": "1a7f73a2e6c0c598",
-            "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park"
-          },
-          {
-            "text": ", giving local children a new place to race and play."
-          }
-        ]
-      },
-      {
-        "heading": "New room for nature and walkers",
-        "segments": [
-          {
-            "text": "A "
-          },
-          {
-            "text": "new “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
-            "id": "a06e18fd73d081ea",
-            "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard"
-          },
-          {
-            "text": ", a welcome step for wildlife and visitors alike. Meanwhile, the "
-          },
-          {
-            "text": "Norfolk path is completed as the final 37-mile stretch opens for walkers",
-            "id": "f59987852a9e47a4",
-            "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers"
-          },
-          {
-            "text": ", so the whole route is now ready to enjoy on foot."
-          }
-        ]
-      },
-      {
-        "heading": "Good news for health",
-        "segments": [
-          {
-            "text": "India launches a home-grown antibiotic against drug-resistant superbugs",
-            "id": "55189e9563dc7f2e",
-            "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms"
-          },
-          {
-            "text": ", a hopeful step in medicine. Elsewhere, "
-          },
-          {
-            "text": "Weill Cornell Medicine opens a new multidisciplinary medical centre in midtown Manhattan",
-            "id": "0d208ef68122d2f5",
-            "url": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx"
-          },
-          {
-            "text": ", adding a new place for care."
-          }
-        ]
-      },
-      {
-        "heading": "Cleaner energy and safer crossings",
-        "segments": [
-          {
-            "text": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
-            "id": "5bb1d3742ad0b16e",
-            "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas"
-          },
-          {
-            "text": ", turning farm leftovers into energy. "
-          },
-          {
-            "text": "Milence opens a truck charging park near the German-Polish border",
-            "id": "4f8205886cda62d1",
-            "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border"
-          },
-          {
-            "text": ", and in Vizag a "
-          },
-          {
-            "text": "foot overbridge opened at Chandrampalem",
-            "id": "2c76c2671303263a",
-            "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece"
-          },
-          {
-            "text": " to help people cross safely."
-          }
-        ]
-      }
-    ],
-    "words": 240
-  }
+  "latest_release": "2026-12-17T08:35:12.258646+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }
