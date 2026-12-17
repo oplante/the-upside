@@ -2,10 +2,30 @@
   "edition": "2026-12-17",
   "edition_label": "Thursday 17 December",
   "is_today": true,
-  "total": 1,
-  "shown": 1,
-  "opening": "Today's edition has one good thing.",
+  "total": 3,
+  "shown": 3,
+  "opening": "Today's edition has three good things.",
   "themes": [
+    {
+      "id": "science-health",
+      "title": "Science and health",
+      "items": [
+        {
+          "id": "616fbd14c5b60b14",
+          "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
+          "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+          "source": "Phys.org",
+          "category": "Science"
+        },
+        {
+          "id": "6ee6f7685e6ea522",
+          "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
+          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+          "source": "Phys.org",
+          "category": "Science"
+        }
+      ]
+    },
     {
       "id": "people-community",
       "title": "People and community",
@@ -20,6 +40,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-17T08:35:12.258646+00:00",
+  "latest_release": "2026-12-17T11:30:01.341662+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

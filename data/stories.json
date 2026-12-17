@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T11:09:44.664177+00:00",
+  "generated_at": "2026-12-17T11:46:30.529598+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 44 feeds, 888 headlines. Accepted 61, held for review 371, rejected 734. Carried 284 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 43 feeds, 882 headlines. Accepted 54, held for review 365, rejected 739. Carried 283 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,89 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "c30e2a7b1a7f1e24",
+      "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+          "published_at": "2026-12-17T11:28:58+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+          "published_at": "2026-12-17T10:51:49+00:00"
+        }
+      ],
+      "source_count": 2,
+      "published_at": "2026-12-17T11:28:58+00:00",
+      "positivity_score": 59,
+      "positivity_reason": "positive cues: rescued; improvement framing of a grim topic; stated figure from the source",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "3819ecf8e627e1bc",
+      "headline": "\u2018Dogs Should Live Fuller Lives\u2019: An Injured Puppy Inspired This Engineer To Build Affordable Dog Wheelchairs",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "The Better India",
+          "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+          "published_at": "2026-12-17T03:25:48+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T03:25:48+00:00",
+      "positivity_score": 55,
+      "positivity_reason": "solutions-focused source; positive cues: affordable, survived; improvement framing of a grim topic; headline-only card",
+      "why_good": "In 2021, Chinmaya Kumar was just a passer-by when he stopped to help a dog named Peepee cross the road.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "616fbd14c5b60b14",
+      "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
+      "summary": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+          "published_at": "2026-12-16T18:00:06+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T18:00:06+00:00",
+      "positivity_score": 61,
+      "positivity_reason": "positive cues: first time; concrete outcome language; stated figure from the source",
+      "why_good": "In addition, more than 250 fungi were found that do not yet have scientific names.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
+    },
     {
       "id": "5c5912b7bf476158",
       "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
@@ -45,6 +128,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-17T08:35:12.258646+00:00",
+      "edition": "2026-12-17"
+    },
+    {
+      "id": "6ee6f7685e6ea522",
+      "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+          "published_at": "2026-12-16T16:40:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T16:40:01+00:00",
+      "positivity_score": 49,
+      "positivity_reason": "positive cues: discovered, works; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
       "edition": "2026-12-17"
     },
     {
@@ -414,6 +523,32 @@
       "new_today": false,
       "released_at": "2026-12-15T17:36:21.426363+00:00",
       "edition": "2026-12-15"
+    },
+    {
+      "id": "e7512caaee7a94c0",
+      "headline": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+          "published_at": "2026-12-15T13:30:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-15T13:30:03+00:00",
+      "positivity_score": 50,
+      "positivity_reason": "positive cues: improves; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "edition": "2026-12-17"
     },
     {
       "id": "4f8205886cda62d1",

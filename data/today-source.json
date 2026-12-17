@@ -3,6 +3,18 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "616fbd14c5b60b14",
+      "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
+      "summary": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu.",
+      "why_good": "In addition, more than 250 fungi were found that do not yet have scientific names.",
+      "source": "Phys.org",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
+      "in_list": true
+    },
+    {
       "id": "5c5912b7bf476158",
       "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
       "summary": "",
@@ -12,6 +24,18 @@
       "theme": "people-community",
       "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
       "released_at": "2026-12-17T08:35:12.258646+00:00",
+      "in_list": true
+    },
+    {
+      "id": "6ee6f7685e6ea522",
+      "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
+      "summary": "",
+      "why_good": "",
+      "source": "Phys.org",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+      "released_at": "2026-12-17T11:30:01.341662+00:00",
       "in_list": true
     }
   ]
