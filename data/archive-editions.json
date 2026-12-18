@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-18T20:33:39.280141+00:00",
+  "generated_at": "2026-12-18T21:11:58.758730+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-18",
+      "stories": [
+        {
+          "id": "dd275167aff93649",
+          "headline": "MBA Student-Athlete Builds Business to Make Sports More Affordable",
+          "link": "https://news.syr.edu/2026/12/15/mba-student-athlete-builds-business-to-make-sports-more-affordable",
+          "category": "Business",
+          "published_at": "2026-12-15T19:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Syracuse University Today",
+              "url": "https://news.syr.edu/2026/12/15/mba-student-athlete-builds-business-to-make-sports-more-affordable",
+              "published_at": "2026-12-15T19:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-17",
       "stories": [
@@ -66,6 +91,26 @@
             }
           ],
           "released_at": "2026-12-16T14:32:40.359435+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "0d208ef68122d2f5",
+          "headline": "Weill Cornell Medicine opens new multidisciplinary medical center in midtown Manhattan",
+          "link": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx",
+          "category": "Health",
+          "published_at": "2026-12-15T14:30-05:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "News-Medical",
+              "url": "https://www.news-medical.net/news/20261215/Weill-Cornell-Medicine-opens-new-multidisciplinary-medical-center-in-midtown-Manhattan.aspx",
+              "published_at": "2026-12-15T14:30-05:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
           "edition": "2026-12-16",
           "new_today": false,
           "archived": true
