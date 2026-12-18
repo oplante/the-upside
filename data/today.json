@@ -1,10 +1,10 @@
 {
   "edition": "2026-12-17",
   "edition_label": "Thursday 17 December",
-  "is_today": true,
+  "is_today": false,
   "total": 8,
   "shown": 8,
-  "opening": "Today's edition has eight good things.",
+  "opening": "Eight good things from Thursday 17 December.",
   "themes": [
     {
       "id": "science-health",

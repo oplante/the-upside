@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-17T22:10:37.996942+00:00",
+  "generated_at": "2026-12-18T07:01:15.854958+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "d9a74a0b8600e3eb",
+          "headline": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
+          "link": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+          "category": "Community",
+          "published_at": "2026-12-14T22:58:44+00:00",
+          "summary": "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+              "published_at": "2026-12-14T22:58:44+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T08:32:54.430245+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "cc921529a008e865",
           "headline": "Hyderabad Comic Con draws over 55,000 visitors during first seven-day edition",
