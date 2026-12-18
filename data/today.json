@@ -6,6 +6,25 @@
     {
       "n": 1,
       "story_ids": [
+        "6a1fb3c0201bdce2"
+      ],
+      "segments": [
+        {
+          "text": "The first story comes from The Guardian: "
+        },
+        {
+          "text": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 2,
+      "story_ids": [
         "f554f5326bcab855"
       ],
       "segments": [
@@ -24,7 +43,7 @@
       "written": true
     },
     {
-      "n": 2,
+      "n": 3,
       "story_ids": [
         "a4268686f9d3a6d3"
       ],
@@ -44,7 +63,26 @@
       "written": true
     },
     {
-      "n": 3,
+      "n": 4,
+      "story_ids": [
+        "71f66e3d2600d4de"
+      ],
+      "segments": [
+        {
+          "text": "After that comes The Times of India: "
+        },
+        {
+          "text": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
+          "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 5,
       "story_ids": [
         "f37dbb0631afd582"
       ],
@@ -64,7 +102,7 @@
       "written": true
     },
     {
-      "n": 4,
+      "n": 6,
       "story_ids": [
         "5c7d07b17507c490"
       ],
@@ -84,7 +122,102 @@
       "written": true
     },
     {
-      "n": 5,
+      "n": 7,
+      "story_ids": [
+        "c8223fd443d0930b"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Hindustan Times: "
+        },
+        {
+          "text": "PMC clears ₹8.94-crore glass bridge to Sarasbaug temple",
+          "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 8,
+      "story_ids": [
+        "8bc7d311459023e1"
+      ],
+      "segments": [
+        {
+          "text": "The eighth story is The Press: "
+        },
+        {
+          "text": "Bohemian Bakery opens fifth store, two more on the horizon",
+          "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 9,
+      "story_ids": [
+        "775d2bbf0945bfaf"
+      ],
+      "segments": [
+        {
+          "text": "The ninth story comes from Stuff: "
+        },
+        {
+          "text": "The Christmas house display with lasers so powerful they needed CAA approval",
+          "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 10,
+      "story_ids": [
+        "012bbb8e4f7cd6ac"
+      ],
+      "segments": [
+        {
+          "text": "Next comes 3News: "
+        },
+        {
+          "text": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
+          "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 11,
+      "story_ids": [
+        "ace59cf1d65e6834"
+      ],
+      "segments": [
+        {
+          "text": "Then there is Pharmaceutical Technology: "
+        },
+        {
+          "text": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+          "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 12,
       "story_ids": [
         "a886c5f0e8d31bdf"
       ],
@@ -104,7 +237,7 @@
       "written": true
     },
     {
-      "n": 6,
+      "n": 13,
       "story_ids": [
         "6274dae645e67b6a"
       ],
@@ -124,35 +257,60 @@
       "written": true
     },
     {
-      "n": 7,
+      "n": 14,
       "story_ids": [
-        "e85a4935874ecaa0"
+        "1556aba1731168d8"
       ],
       "segments": [
         {
-          "text": "Then comes Nation.Cymru, where a "
+          "text": "Next up is Nation.Cymru: "
         },
         {
-          "text": "new active travel route has opened",
-          "id": "e85a4935874ecaa0",
-          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities"
+          "text": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
+          "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open"
         },
         {
-          "text": " as part of a wider linking up of Severnside communities. Joining communities up with new routes is a good step."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 15,
+      "story_ids": [
+        "e2251980b40f5ce7"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Nile Post: "
+        },
+        {
+          "text": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
+          "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
   "is_today": true,
-  "total": 7,
-  "shown": 7,
-  "opening": "Today's edition has seven things.",
+  "total": 16,
+  "shown": 15,
+  "opening": "Today's edition has 15 things.",
   "themes": [
     {
       "id": "nature-climate",
       "title": "Nature and climate",
       "items": [
+        {
+          "id": "6a1fb3c0201bdce2",
+          "headline": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+          "source": "The Guardian",
+          "category": "Environment"
+        },
         {
           "id": "f554f5326bcab855",
           "headline": "Green bank doubles down on solar, wind and battery investment to “get projects built”",
@@ -165,6 +323,13 @@
           "headline": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
           "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
           "source": "The Guardian",
+          "category": "Environment"
+        },
+        {
+          "id": "71f66e3d2600d4de",
+          "headline": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
+          "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
+          "source": "The Times of India",
           "category": "Environment"
         }
       ]
@@ -194,6 +359,41 @@
           "category": "World"
         },
         {
+          "id": "c8223fd443d0930b",
+          "headline": "PMC clears ₹8.94-crore glass bridge to Sarasbaug temple",
+          "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html",
+          "source": "Hindustan Times",
+          "category": "World"
+        },
+        {
+          "id": "8bc7d311459023e1",
+          "headline": "Bohemian Bakery opens fifth store, two more on the horizon",
+          "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon",
+          "source": "The Press",
+          "category": "World"
+        },
+        {
+          "id": "775d2bbf0945bfaf",
+          "headline": "The Christmas house display with lasers so powerful they needed CAA approval",
+          "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval",
+          "source": "Stuff",
+          "category": "World"
+        },
+        {
+          "id": "012bbb8e4f7cd6ac",
+          "headline": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
+          "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west",
+          "source": "3News",
+          "category": "World"
+        },
+        {
+          "id": "ace59cf1d65e6834",
+          "headline": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+          "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d",
+          "source": "Pharmaceutical Technology",
+          "category": "World"
+        },
+        {
           "id": "a886c5f0e8d31bdf",
           "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
           "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
@@ -208,16 +408,23 @@
           "category": "World"
         },
         {
-          "id": "e85a4935874ecaa0",
-          "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
-          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+          "id": "1556aba1731168d8",
+          "headline": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
+          "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
           "source": "Nation.Cymru",
+          "category": "World"
+        },
+        {
+          "id": "e2251980b40f5ce7",
+          "headline": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
+          "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
+          "source": "Nile Post",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-18T08:31:17.888989+00:00",
+  "latest_release": "2026-12-18T11:30:00.614486+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",
