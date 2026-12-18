@@ -10,17 +10,18 @@
       ],
       "segments": [
         {
-          "text": "The first story comes from The Guardian: "
+          "text": "The first story comes from Scotland, where a rewilding charity hopes to create one of the UK's largest wildlife reserves in the Highlands after being given "
         },
         {
-          "text": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+          "text": "land valued at £40m",
+          "id": "6a1fb3c0201bdce2",
           "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
         },
         {
-          "text": "."
+          "text": " by a billionaire financier."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
@@ -29,15 +30,15 @@
       ],
       "segments": [
         {
-          "text": "The first story comes from RenewEconomy: a "
+          "text": "On clean energy, a green bank is doubling down on "
         },
         {
-          "text": "green bank is doubling down on solar, wind and battery investment",
+          "text": "solar, wind and battery investment",
           "id": "f554f5326bcab855",
           "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
         },
         {
-          "text": " to “get projects built”. More money going into solar, wind and batteries is good news for getting those projects built."
+          "text": " to get projects built."
         }
       ],
       "written": true
@@ -49,15 +50,15 @@
       ],
       "segments": [
         {
-          "text": "Next comes The Guardian, with a "
+          "text": "Third, the US Forest Service has bought a vast Lake Tahoe plot in what is described as a "
         },
         {
-          "text": "landmark conservation deal at Lake Tahoe",
+          "text": "landmark conservation deal",
           "id": "a4268686f9d3a6d3",
           "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
         },
         {
-          "text": ". The US Forest Service has bought a vast plot there, and a purchase described as landmark is a fine result for conservation."
+          "text": "."
         }
       ],
       "written": true
@@ -69,17 +70,18 @@
       ],
       "segments": [
         {
-          "text": "After that comes The Times of India: "
+          "text": "Next, conservationists have used low cost methods, including imitation beaver dams, to "
         },
         {
-          "text": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
+          "text": "restore parts of the Rio Grande basin",
+          "id": "71f66e3d2600d4de",
           "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms"
         },
         {
-          "text": "."
+          "text": ". The headline puts the water replenished at 5 billion gallons."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 5,
@@ -88,15 +90,15 @@
       ],
       "segments": [
         {
-          "text": "Then there is a win for young inventors, as "
+          "text": "There is good news for young innovators too, as "
         },
         {
-          "text": "Narayanpet school students take first prize",
+          "text": "Narayanpet school students win first prize",
           "id": "f37dbb0631afd582",
           "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
         },
         {
-          "text": " at the Telangana Future Innovation Challenge. Telangana Today reports the first prize, a proud day for the school."
+          "text": " at the Telangana Future Innovation Challenge."
         }
       ],
       "written": true
@@ -108,7 +110,7 @@
       ],
       "segments": [
         {
-          "text": "After that comes RNZ News, where the "
+          "text": "Elsewhere, the "
         },
         {
           "text": "first stage of the Waitara walkway has opened",
@@ -116,7 +118,7 @@
           "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
         },
         {
-          "text": ". A first stage opening is a welcome start for the walkway."
+          "text": "."
         }
       ],
       "written": true
@@ -128,17 +130,18 @@
       ],
       "segments": [
         {
-          "text": "Then comes Hindustan Times: "
+          "text": "PMC has cleared a "
         },
         {
-          "text": "PMC clears ₹8.94-crore glass bridge to Sarasbaug temple",
+          "text": "glass bridge to the Sarasbaug temple",
+          "id": "c8223fd443d0930b",
           "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html"
         },
         {
-          "text": "."
+          "text": ", at a cost of ₹8.94 crore."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 8,
@@ -147,17 +150,18 @@
       ],
       "segments": [
         {
-          "text": "The eighth story is The Press: "
+          "text": "Bohemian Bakery has "
         },
         {
-          "text": "Bohemian Bakery opens fifth store, two more on the horizon",
+          "text": "opened its fifth store",
+          "id": "8bc7d311459023e1",
           "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon"
         },
         {
-          "text": "."
+          "text": ", with two more on the horizon."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 9,
@@ -166,17 +170,18 @@
       ],
       "segments": [
         {
-          "text": "The ninth story comes from Stuff: "
+          "text": "For a festive touch, one "
         },
         {
-          "text": "The Christmas house display with lasers so powerful they needed CAA approval",
+          "text": "Christmas house display uses lasers so powerful",
+          "id": "775d2bbf0945bfaf",
           "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
         },
         {
-          "text": "."
+          "text": " that they needed CAA approval."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 10,
@@ -185,17 +190,18 @@
       ],
       "segments": [
         {
-          "text": "Next comes 3News: "
+          "text": "TCDA has "
         },
         {
-          "text": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
+          "text": "opened a Wa office",
+          "id": "012bbb8e4f7cd6ac",
           "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west"
         },
         {
-          "text": "."
+          "text": " and recruited 13 Upper West indigenes to drive tree crop development."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 11,
@@ -204,17 +210,18 @@
       ],
       "segments": [
         {
-          "text": "Then there is Pharmaceutical Technology: "
+          "text": "Finally, Lilly's Foundayo has "
         },
         {
-          "text": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+          "text": "secured EC approval",
+          "id": "ace59cf1d65e6834",
           "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d"
         },
         {
-          "text": "."
+          "text": " in weight management and T2D."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 12,
@@ -223,15 +230,15 @@
       ],
       "segments": [
         {
-          "text": "The fifth story is a rare find. A "
+          "text": "Then there is a lovely surprise for a charity shop: a "
         },
         {
-          "text": "rare 300-year-old book donated to Oxfam in a mouldy box",
+          "text": "rare 300-year-old book donated to Oxfam",
           "id": "a886c5f0e8d31bdf",
           "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
         },
         {
-          "text": " has sold for £8,000, according to BBC News."
+          "text": " in a mouldy box has sold for £8,000."
         }
       ],
       "written": true
@@ -243,15 +250,15 @@
       ],
       "segments": [
         {
-          "text": "Next up is Water Magazine: "
+          "text": "Brazil is "
         },
         {
-          "text": "Brazil is expanding its weather monitoring",
+          "text": "expanding weather monitoring",
           "id": "6274dae645e67b6a",
           "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
         },
         {
-          "text": " to support water and energy management. Better monitoring should help with both."
+          "text": " to support water and energy management."
         }
       ],
       "written": true
@@ -263,17 +270,18 @@
       ],
       "segments": [
         {
-          "text": "Next up is Nation.Cymru: "
+          "text": "A leading civil engineering firm has "
         },
         {
-          "text": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
+          "text": "welcomed 11 new degree apprentices",
+          "id": "1556aba1731168d8",
           "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open"
         },
         {
-          "text": "."
+          "text": ", and applications for its 2027 programme are now open."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 15,
@@ -282,17 +290,18 @@
       ],
       "segments": [
         {
-          "text": "Then comes Nile Post: "
+          "text": "In Greater Masaka, "
         },
         {
-          "text": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
+          "text": "Justice Nakintu has won the inaugural Judicial Excellence Award",
+          "id": "e2251980b40f5ce7",
           "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka"
         },
         {
           "text": "."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -432,33 +441,51 @@
       {
         "segments": [
           {
-            "text": "The first story comes from RenewEconomy: a "
+            "text": "The first story comes from Scotland, where a rewilding charity hopes to create one of the UK's largest wildlife reserves in the Highlands after being given "
           },
           {
-            "text": "green bank is doubling down on solar, wind and battery investment",
-            "id": "f554f5326bcab855",
-            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
+            "text": "land valued at £40m",
+            "id": "6a1fb3c0201bdce2",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
           },
           {
-            "text": " to “get projects built”. More money going into solar, wind and batteries is good news for getting those projects built."
+            "text": " by a billionaire financier."
           }
         ],
         "ids": [
-          "f554f5326bcab855"
+          "6a1fb3c0201bdce2"
         ]
       },
       {
         "segments": [
           {
-            "text": "Next comes The Guardian, with a "
+            "text": "Next, conservationists have used low cost methods, including imitation beaver dams, to "
           },
           {
-            "text": "landmark conservation deal at Lake Tahoe",
+            "text": "restore parts of the Rio Grande basin",
+            "id": "71f66e3d2600d4de",
+            "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms"
+          },
+          {
+            "text": ". The headline puts the water replenished at 5 billion gallons."
+          }
+        ],
+        "ids": [
+          "71f66e3d2600d4de"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Third, the US Forest Service has bought a vast Lake Tahoe plot in what is described as a "
+          },
+          {
+            "text": "landmark conservation deal",
             "id": "a4268686f9d3a6d3",
             "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
           },
           {
-            "text": ". The US Forest Service has bought a vast plot there, and a purchase described as landmark is a fine result for conservation."
+            "text": "."
           }
         ],
         "ids": [
@@ -468,15 +495,15 @@
       {
         "segments": [
           {
-            "text": "Then there is a win for young inventors, as "
+            "text": "There is good news for young innovators too, as "
           },
           {
-            "text": "Narayanpet school students take first prize",
+            "text": "Narayanpet school students win first prize",
             "id": "f37dbb0631afd582",
             "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
           },
           {
-            "text": " at the Telangana Future Innovation Challenge. Telangana Today reports the first prize, a proud day for the school."
+            "text": " at the Telangana Future Innovation Challenge."
           }
         ],
         "ids": [
@@ -486,33 +513,15 @@
       {
         "segments": [
           {
-            "text": "After that comes RNZ News, where the "
+            "text": "Then there is a lovely surprise for a charity shop: a "
           },
           {
-            "text": "first stage of the Waitara walkway has opened",
-            "id": "5c7d07b17507c490",
-            "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
-          },
-          {
-            "text": ". A first stage opening is a welcome start for the walkway."
-          }
-        ],
-        "ids": [
-          "5c7d07b17507c490"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "The fifth story is a rare find. A "
-          },
-          {
-            "text": "rare 300-year-old book donated to Oxfam in a mouldy box",
+            "text": "rare 300-year-old book donated to Oxfam",
             "id": "a886c5f0e8d31bdf",
             "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
           },
           {
-            "text": " has sold for £8,000, according to BBC News."
+            "text": " in a mouldy box has sold for £8,000."
           }
         ],
         "ids": [
@@ -522,15 +531,123 @@
       {
         "segments": [
           {
-            "text": "Next up is Water Magazine: "
+            "text": "For a festive touch, one "
           },
           {
-            "text": "Brazil is expanding its weather monitoring",
+            "text": "Christmas house display uses lasers so powerful",
+            "id": "775d2bbf0945bfaf",
+            "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
+          },
+          {
+            "text": " that they needed CAA approval."
+          }
+        ],
+        "ids": [
+          "775d2bbf0945bfaf"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Elsewhere, the "
+          },
+          {
+            "text": "first stage of the Waitara walkway has opened",
+            "id": "5c7d07b17507c490",
+            "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "ids": [
+          "5c7d07b17507c490"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "On clean energy, a green bank is doubling down on "
+          },
+          {
+            "text": "solar, wind and battery investment",
+            "id": "f554f5326bcab855",
+            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
+          },
+          {
+            "text": " to get projects built."
+          }
+        ],
+        "ids": [
+          "f554f5326bcab855"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "PMC has cleared a "
+          },
+          {
+            "text": "glass bridge to the Sarasbaug temple",
+            "id": "c8223fd443d0930b",
+            "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html"
+          },
+          {
+            "text": ", at a cost of ₹8.94 crore."
+          }
+        ],
+        "ids": [
+          "c8223fd443d0930b"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Bohemian Bakery has "
+          },
+          {
+            "text": "opened its fifth store",
+            "id": "8bc7d311459023e1",
+            "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon"
+          },
+          {
+            "text": ", with two more on the horizon."
+          }
+        ],
+        "ids": [
+          "8bc7d311459023e1"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "TCDA has "
+          },
+          {
+            "text": "opened a Wa office",
+            "id": "012bbb8e4f7cd6ac",
+            "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west"
+          },
+          {
+            "text": " and recruited 13 Upper West indigenes to drive tree crop development."
+          }
+        ],
+        "ids": [
+          "012bbb8e4f7cd6ac"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Brazil is "
+          },
+          {
+            "text": "expanding weather monitoring",
             "id": "6274dae645e67b6a",
             "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
           },
           {
-            "text": " to support water and energy management. Better monitoring should help with both."
+            "text": " to support water and energy management."
           }
         ],
         "ids": [
@@ -540,22 +657,58 @@
       {
         "segments": [
           {
-            "text": "Then comes Nation.Cymru, where a "
+            "text": "A leading civil engineering firm has "
           },
           {
-            "text": "new active travel route has opened",
-            "id": "e85a4935874ecaa0",
-            "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities"
+            "text": "welcomed 11 new degree apprentices",
+            "id": "1556aba1731168d8",
+            "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open"
           },
           {
-            "text": " as part of a wider linking up of Severnside communities. Joining communities up with new routes is a good step."
+            "text": ", and applications for its 2027 programme are now open."
           }
         ],
         "ids": [
-          "e85a4935874ecaa0"
+          "1556aba1731168d8"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "In Greater Masaka, "
+          },
+          {
+            "text": "Justice Nakintu has won the inaugural Judicial Excellence Award",
+            "id": "e2251980b40f5ce7",
+            "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "ids": [
+          "e2251980b40f5ce7"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, Lilly's Foundayo has "
+          },
+          {
+            "text": "secured EC approval",
+            "id": "ace59cf1d65e6834",
+            "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d"
+          },
+          {
+            "text": " in weight management and T2D."
+          }
+        ],
+        "ids": [
+          "ace59cf1d65e6834"
         ]
       }
     ],
-    "words": 211
+    "words": 277
   }
 }
