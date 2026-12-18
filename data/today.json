@@ -1,10 +1,153 @@
 {
   "edition": "2026-12-18",
   "edition_label": "Friday 18 December",
+  "format": "narrative",
+  "narrative": [
+    {
+      "n": 1,
+      "story_ids": [
+        "f554f5326bcab855"
+      ],
+      "segments": [
+        {
+          "text": "The first story comes from RenewEconomy: a "
+        },
+        {
+          "text": "green bank is doubling down on solar, wind and battery investment",
+          "id": "f554f5326bcab855",
+          "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
+        },
+        {
+          "text": " to “get projects built”. More money going into solar, wind and batteries is good news for getting those projects built."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "a4268686f9d3a6d3"
+      ],
+      "segments": [
+        {
+          "text": "Next comes The Guardian, with a "
+        },
+        {
+          "text": "landmark conservation deal at Lake Tahoe",
+          "id": "a4268686f9d3a6d3",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
+        },
+        {
+          "text": ". The US Forest Service has bought a vast plot there, and a purchase described as landmark is a fine result for conservation."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "f37dbb0631afd582"
+      ],
+      "segments": [
+        {
+          "text": "Then there is a win for young inventors, as "
+        },
+        {
+          "text": "Narayanpet school students take first prize",
+          "id": "f37dbb0631afd582",
+          "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
+        },
+        {
+          "text": " at the Telangana Future Innovation Challenge. Telangana Today reports the first prize, a proud day for the school."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 4,
+      "story_ids": [
+        "5c7d07b17507c490"
+      ],
+      "segments": [
+        {
+          "text": "After that comes RNZ News, where the "
+        },
+        {
+          "text": "first stage of the Waitara walkway has opened",
+          "id": "5c7d07b17507c490",
+          "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
+        },
+        {
+          "text": ". A first stage opening is a welcome start for the walkway."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "a886c5f0e8d31bdf"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story is a rare find. A "
+        },
+        {
+          "text": "rare 300-year-old book donated to Oxfam in a mouldy box",
+          "id": "a886c5f0e8d31bdf",
+          "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
+        },
+        {
+          "text": " has sold for £8,000, according to BBC News."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "6274dae645e67b6a"
+      ],
+      "segments": [
+        {
+          "text": "Next up is Water Magazine: "
+        },
+        {
+          "text": "Brazil is expanding its weather monitoring",
+          "id": "6274dae645e67b6a",
+          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
+        },
+        {
+          "text": " to support water and energy management. Better monitoring should help with both."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 7,
+      "story_ids": [
+        "e85a4935874ecaa0"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Nation.Cymru, where a "
+        },
+        {
+          "text": "new active travel route has opened",
+          "id": "e85a4935874ecaa0",
+          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities"
+        },
+        {
+          "text": " as part of a wider linking up of Severnside communities. Joining communities up with new routes is a good step."
+        }
+      ],
+      "written": true
+    }
+  ],
   "is_today": true,
   "total": 7,
   "shown": 7,
-  "opening": "Today's edition has seven good things.",
+  "opening": "Today's edition has seven things.",
   "themes": [
     {
       "id": "nature-climate",
@@ -75,5 +218,137 @@
     }
   ],
   "latest_release": "2026-12-18T08:31:17.888989+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "The first story comes from RenewEconomy: a "
+          },
+          {
+            "text": "green bank is doubling down on solar, wind and battery investment",
+            "id": "f554f5326bcab855",
+            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
+          },
+          {
+            "text": " to “get projects built”. More money going into solar, wind and batteries is good news for getting those projects built."
+          }
+        ],
+        "ids": [
+          "f554f5326bcab855"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Next comes The Guardian, with a "
+          },
+          {
+            "text": "landmark conservation deal at Lake Tahoe",
+            "id": "a4268686f9d3a6d3",
+            "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
+          },
+          {
+            "text": ". The US Forest Service has bought a vast plot there, and a purchase described as landmark is a fine result for conservation."
+          }
+        ],
+        "ids": [
+          "a4268686f9d3a6d3"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Then there is a win for young inventors, as "
+          },
+          {
+            "text": "Narayanpet school students take first prize",
+            "id": "f37dbb0631afd582",
+            "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
+          },
+          {
+            "text": " at the Telangana Future Innovation Challenge. Telangana Today reports the first prize, a proud day for the school."
+          }
+        ],
+        "ids": [
+          "f37dbb0631afd582"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "After that comes RNZ News, where the "
+          },
+          {
+            "text": "first stage of the Waitara walkway has opened",
+            "id": "5c7d07b17507c490",
+            "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
+          },
+          {
+            "text": ". A first stage opening is a welcome start for the walkway."
+          }
+        ],
+        "ids": [
+          "5c7d07b17507c490"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "The fifth story is a rare find. A "
+          },
+          {
+            "text": "rare 300-year-old book donated to Oxfam in a mouldy box",
+            "id": "a886c5f0e8d31bdf",
+            "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
+          },
+          {
+            "text": " has sold for £8,000, according to BBC News."
+          }
+        ],
+        "ids": [
+          "a886c5f0e8d31bdf"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Next up is Water Magazine: "
+          },
+          {
+            "text": "Brazil is expanding its weather monitoring",
+            "id": "6274dae645e67b6a",
+            "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
+          },
+          {
+            "text": " to support water and energy management. Better monitoring should help with both."
+          }
+        ],
+        "ids": [
+          "6274dae645e67b6a"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Then comes Nation.Cymru, where a "
+          },
+          {
+            "text": "new active travel route has opened",
+            "id": "e85a4935874ecaa0",
+            "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities"
+          },
+          {
+            "text": " as part of a wider linking up of Severnside communities. Joining communities up with new routes is a good step."
+          }
+        ],
+        "ids": [
+          "e85a4935874ecaa0"
+        ]
+      }
+    ],
+    "words": 211
+  }
 }
