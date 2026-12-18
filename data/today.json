@@ -1,42 +1,28 @@
 {
-  "edition": "2026-12-17",
-  "edition_label": "Thursday 17 December",
-  "is_today": false,
-  "total": 8,
-  "shown": 8,
-  "opening": "Eight good things from Thursday 17 December.",
+  "edition": "2026-12-18",
+  "edition_label": "Friday 18 December",
+  "is_today": true,
+  "total": 7,
+  "shown": 7,
+  "opening": "Today's edition has seven good things.",
   "themes": [
     {
-      "id": "science-health",
-      "title": "Science and health",
+      "id": "nature-climate",
+      "title": "Nature and climate",
       "items": [
         {
-          "id": "1d703d666fc865a6",
-          "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
-          "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
-          "source": "Phys.org",
-          "category": "Science"
+          "id": "f554f5326bcab855",
+          "headline": "Green bank doubles down on solar, wind and battery investment to “get projects built”",
+          "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
+          "source": "RenewEconomy",
+          "category": "Business"
         },
         {
-          "id": "616fbd14c5b60b14",
-          "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
-          "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "6ee6f7685e6ea522",
-          "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "da8a9ae81ad480ed",
-          "headline": "Europeans to allocate first funds for own space program",
-          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-          "source": "Phys.org",
-          "category": "Science"
+          "id": "a4268686f9d3a6d3",
+          "headline": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+          "source": "The Guardian",
+          "category": "Environment"
         }
       ]
     },
@@ -45,24 +31,10 @@
       "title": "People and community",
       "items": [
         {
-          "id": "cb19d3a4d16300d9",
-          "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
-          "source": "Good News Network",
-          "category": "Community"
-        },
-        {
-          "id": "5c5912b7bf476158",
-          "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
-          "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
-          "source": "Syracuse University News",
-          "category": "Community"
-        },
-        {
-          "id": "f04864c6027fa623",
-          "headline": "the MAAK builds library in cape town where young learners can see their ideas take shape",
-          "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
-          "source": "designboom",
+          "id": "f37dbb0631afd582",
+          "headline": "Narayanpet school students win first prize at Telangana Future Innovation Challenge",
+          "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
+          "source": "Telangana Today",
           "category": "Community"
         }
       ]
@@ -72,98 +44,36 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "b254e48bf2778dab",
-          "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
-          "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
-          "source": "Canberra Times",
+          "id": "5c7d07b17507c490",
+          "headline": "First stage of Waitara walkway opens",
+          "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
+          "source": "RNZ News",
+          "category": "World"
+        },
+        {
+          "id": "a886c5f0e8d31bdf",
+          "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
+          "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
+          "source": "BBC News",
+          "category": "World"
+        },
+        {
+          "id": "6274dae645e67b6a",
+          "headline": "Brazil expands weather monitoring to support water and energy management",
+          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
+          "source": "Water Magazine",
+          "category": "World"
+        },
+        {
+          "id": "e85a4935874ecaa0",
+          "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
+          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+          "source": "Nation.Cymru",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-17T17:38:24.931034+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "Today brings a warm welcome for two high school seniors, a library where young learners can see their ideas take shape, and a few discoveries worth a smile.",
-    "highlights": [
-      {
-        "heading": "A Hollywood welcome",
-        "segments": [
-          {
-            "text": "Two high school seniors "
-          },
-          {
-            "text": "received a Hollywood welcome to the Orange family",
-            "id": "5c5912b7bf476158",
-            "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family"
-          },
-          {
-            "text": ". A welcome like that is a lovely way to begin something new, and it is the kind of moment that stays with you."
-          }
-        ]
-      },
-      {
-        "heading": "A library for young learners",
-        "segments": [
-          {
-            "text": "In Cape Town, the MAAK "
-          },
-          {
-            "text": "builds a library where young learners can see their ideas take shape",
-            "id": "f04864c6027fa623",
-            "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school"
-          },
-          {
-            "text": ". A place made for young learners to see their own ideas take shape is a good thing to have close by."
-          }
-        ]
-      },
-      {
-        "heading": "A Canberra award",
-        "segments": [
-          {
-            "text": "A Canberra sensation "
-          },
-          {
-            "text": "wins a prestigious award after a record-shattering year",
-            "id": "b254e48bf2778dab",
-            "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss"
-          },
-          {
-            "text": ". The headline puts it simply, with the words feels unbelievable, and a year like that is well worth a cheer."
-          }
-        ]
-      },
-      {
-        "heading": "Fungi new to Finland",
-        "segments": [
-          {
-            "text": "More than 80 fungal species new to Finland",
-            "id": "616fbd14c5b60b14",
-            "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html"
-          },
-          {
-            "text": " were found, along with hundreds of unnamed fungi, in a nationwide DNA survey coordinated by the University of Oulu. More than 250 fungi were found that do not yet have scientific names, so there is plenty still to name and learn."
-          }
-        ]
-      },
-      {
-        "heading": "Old lines, newly found",
-        "segments": [
-          {
-            "text": "The Babylonian Erra Epic has "
-          },
-          {
-            "text": "120 previously unknown lines",
-            "id": "6ee6f7685e6ea522",
-            "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html"
-          },
-          {
-            "text": " discovered. A text this old still has new pieces to give up, and that is a quiet pleasure for anyone who likes a discovery."
-          }
-        ]
-      }
-    ],
-    "words": 233
-  }
+  "latest_release": "2026-12-18T08:31:17.888989+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }

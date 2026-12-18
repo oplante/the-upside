@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T08:18:49.922262+00:00",
+  "generated_at": "2026-12-18T09:36:45.084062+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1044 headlines. Accepted 59, held for review 384, rejected 862. Carried 267 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 42 feeds, 852 headlines. Accepted 65, held for review 370, rejected 694. Carried 283 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,136 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "5c7d07b17507c490",
+      "headline": "First stage of Waitara walkway opens",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "RNZ News",
+          "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
+          "published_at": "2026-12-18T15:29+13:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-18T15:29+13:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
+      "id": "ff242bf1c2d7af17",
+      "headline": "Heath's restoration to 'cut fire and flood risk'",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+          "published_at": "2026-12-18T06:15:31+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-18T06:15:31+00:00",
+      "positivity_score": 56,
+      "positivity_reason": "positive cues: restoration, works; improvement framing of a grim topic; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
+      "id": "f554f5326bcab855",
+      "headline": "Green bank doubles down on solar, wind and battery investment to \u201cget projects built\u201d",
+      "summary": "",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "RenewEconomy",
+          "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
+          "published_at": "2026-12-18T01:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-18T01:02+00:00",
+      "positivity_score": 55,
+      "positivity_reason": "positive cues: doubles, solar; stated figure from the source; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
+      "id": "83ee8e54a9c62620",
+      "headline": "Research demonstrates scalable model for earlier detection of bladder cancer",
+      "summary": "Researchers from Kaiser Permanente in Southern California have shown success in shortening the timeline for bladder cancer diagnoses.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html",
+          "published_at": "2026-12-17T22:20:05+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T22:20:05+00:00",
+      "positivity_score": 53,
+      "positivity_reason": "positive cues: success; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
+      "id": "f37dbb0631afd582",
+      "headline": "Narayanpet school students win first prize at Telangana Future Innovation Challenge",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
+          "published_at": "2026-12-17T16:25+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T16:25+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
     {
       "id": "cb19d3a4d16300d9",
       "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
@@ -105,6 +235,32 @@
       "edition": "2026-12-17"
     },
     {
+      "id": "a4268686f9d3a6d3",
+      "headline": "US Forest Service buys vast Lake Tahoe plot in \u2018landmark\u2019 conservation deal",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+          "published_at": "2026-12-17T14:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T14:00+00:00",
+      "positivity_score": 43,
+      "positivity_reason": "positive cues: conservation; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
       "id": "f6dc42fef2c6d304",
       "headline": "\u2018Sistine Chapel of the Andes\u2019 and its Sumptuous Murals Reopen Following Years of Restoration",
       "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
@@ -155,6 +311,58 @@
       "new_today": false,
       "released_at": "2026-12-17T15:42:22.915272+00:00",
       "edition": "2026-12-17"
+    },
+    {
+      "id": "a886c5f0e8d31bdf",
+      "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for \u00a38,000",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
+          "published_at": "2026-12-17T10:33+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T10:33+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "positive cues: donated; stated figure from the source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
+      "id": "6274dae645e67b6a",
+      "headline": "Brazil expands weather monitoring to support water and energy management",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Water Magazine",
+          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
+          "published_at": "2026-12-17T10:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T10:10+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
     },
     {
       "id": "3819ecf8e627e1bc",
@@ -469,6 +677,32 @@
       "edition": "2026-12-16"
     },
     {
+      "id": "e85a4935874ecaa0",
+      "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+          "published_at": "2026-12-16T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-16T00:00+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "edition": "2026-12-18"
+    },
+    {
       "id": "97b3e141e21ca174",
       "headline": "Phase 3 trial demonstrates elranatamab's benefits in relapsed multiple myeloma",
       "summary": "",
@@ -573,6 +807,11 @@
           "published_at": "2026-12-16T18:33+05:30"
         },
         {
+          "name": "WBUR",
+          "url": "https://www.wbur.org/hereandnow/2026/12/16/multiple-cancers-blood-test",
+          "published_at": "2026-12-16T12:07-05:00"
+        },
+        {
           "name": "Telangana Today",
           "url": "https://telanganatoday.com/us-clears-multi-cancer-blood-test",
           "published_at": "2026-12-16T06:20+05:30"
@@ -588,7 +827,7 @@
           "published_at": "2026-12-15T16:45+00:00"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "published_at": "2026-12-15T14:41-05:00",
       "positivity_score": 39,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
