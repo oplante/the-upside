@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:30:50.683382+00:00",
+  "generated_at": "2026-12-18T17:18:48.843679+00:00",
   "days": 30,
   "editions": [
     {
@@ -405,35 +405,6 @@
     {
       "key": "2026-12-14",
       "stories": [
-        {
-          "id": "bc65e869744cfc13",
-          "headline": "Iberdomide-containing regimen doubles progression-free survival in patients with hard-to-treat multiple myeloma",
-          "link": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
-          "category": "Health",
-          "published_at": "2026-12-14T16:40:06+00:00",
-          "summary": "The study was published in The Lancet at the time of the presentation.",
-          "impact": {
-            "value": "2×",
-            "label": "Iberdomide containing regimen progression free survival in patients"
-          },
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-iberdomide-regimen-free-survival-patients.html",
-              "published_at": "2026-12-14T16:40:06+00:00"
-            },
-            {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-12-immunotherapy-significantly-free-survival-multiple.html",
-              "published_at": "2026-12-15T13:30:01+00:00"
-            }
-          ],
-          "released_at": "2026-12-14T17:31:07.722904+00:00",
-          "edition": "2026-12-14",
-          "new_today": false,
-          "archived": true
-        },
         {
           "id": "30ff9058ec7af984",
           "headline": "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
