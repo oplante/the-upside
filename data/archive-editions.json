@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:34:06.248339+00:00",
+  "generated_at": "2026-12-18T15:00:49.013486+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,46 @@
     {
       "key": "2026-12-16",
       "stories": [
+        {
+          "id": "9b91f15f00870bf9",
+          "headline": "Santa's open-top bus comes to town",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly7ldqzkkyo",
+          "category": "Community",
+          "published_at": "2026-12-15T14:20+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7ldqzkkyo",
+              "published_at": "2026-12-15T14:20+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T18:25:46.694870+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "4f8205886cda62d1",
+          "headline": "Milence opens truck charging park near German-Polish border",
+          "link": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border",
+          "category": "World",
+          "published_at": "2026-12-15T13:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Electrive",
+              "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border",
+              "published_at": "2026-12-15T13:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "30c1fe146c331889",
           "headline": "Neighbours turn street into 'Candy Cane Lane'",
