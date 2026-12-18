@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-18T10:39:26.767204+00:00",
+  "generated_at": "2026-12-18T11:01:02.213389+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-17",
+      "stories": [
+        {
+          "id": "da8a9ae81ad480ed",
+          "headline": "Europeans to allocate first funds for own space program",
+          "link": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+          "category": "Science",
+          "published_at": "2026-12-15T11:00:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+              "published_at": "2026-12-15T11:00:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T17:38:24.931034+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-16",
       "stories": [

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T10:39:30.013474+00:00",
+  "generated_at": "2026-12-18T11:01:06.095560+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 45 feeds, 888 headlines. Accepted 64, held for review 369, rejected 725. Carried 276 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 17. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1072 headlines. Accepted 64, held for review 378, rejected 886. Carried 262 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -970,38 +970,12 @@
       "new_today": false,
       "released_at": "2026-12-16T08:35:40.790457+00:00",
       "edition": "2026-12-16"
-    },
-    {
-      "id": "da8a9ae81ad480ed",
-      "headline": "Europeans to allocate first funds for own space program",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-          "published_at": "2026-12-15T11:00:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-15T11:00:01+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "positive cues: milestone; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T17:38:24.931034+00:00",
-      "edition": "2026-12-17"
     }
   ],
   "archive": {
-    "editions": 24,
-    "stories": 143,
-    "newest": "2026-12-16",
+    "editions": 25,
+    "stories": 144,
+    "newest": "2026-12-17",
     "oldest": "2026-11-19"
   }
 }
