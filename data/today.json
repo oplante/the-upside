@@ -30,7 +30,7 @@
       ],
       "segments": [
         {
-          "text": "On clean energy, a green bank is doubling down on "
+          "text": "Next, a green bank is doubling down on "
         },
         {
           "text": "solar, wind and battery investment",
@@ -90,17 +90,18 @@
       ],
       "segments": [
         {
-          "text": "The fifth story comes from BBC News: "
+          "text": "On stage, a "
         },
         {
           "text": "This Country star takes on his first theatre role",
+          "id": "2066930d59c67ebf",
           "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo"
         },
         {
           "text": "."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 6,
@@ -169,17 +170,18 @@
       ],
       "segments": [
         {
-          "text": "The ninth story comes from Waikato Times: "
+          "text": "Downer is "
         },
         {
-          "text": "Downer to build Cambridge to Piarere Expressway extension",
+          "text": "to build the Cambridge to Piarere Expressway extension",
+          "id": "714005524145ee7b",
           "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension"
         },
         {
           "text": "."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 10,
@@ -208,17 +210,18 @@
       ],
       "segments": [
         {
-          "text": "Then there is Dominica News Online: "
+          "text": "Caribbean authors have new openings too, as "
         },
         {
-          "text": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
+          "text": "World Caribbean books opens global publishing opportunities",
+          "id": "9bb1b30958726403",
           "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors"
         },
         {
-          "text": "."
+          "text": " for them."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 12,
@@ -247,7 +250,7 @@
       ],
       "segments": [
         {
-          "text": "Finally, Lilly's Foundayo has "
+          "text": "Lilly's Foundayo has "
         },
         {
           "text": "secured EC approval",
@@ -267,17 +270,18 @@
       ],
       "segments": [
         {
-          "text": "Next up is YourStory: "
+          "text": "Delhivery has "
         },
         {
-          "text": "Delhivery opens 4,580 centres across India for walk-in bookings",
+          "text": "opened 4,580 centres across India for walk-in bookings",
+          "id": "80b247e8e61eaa98",
           "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-"
         },
         {
           "text": "."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 15,
@@ -286,7 +290,7 @@
       ],
       "segments": [
         {
-          "text": "Then there is a lovely surprise for a charity shop: a "
+          "text": "Finally, there is a lovely surprise for a charity shop: a "
         },
         {
           "text": "rare 300-year-old book donated to Oxfam",
@@ -301,7 +305,7 @@
     }
   ],
   "is_today": true,
-  "total": 26,
+  "total": 25,
   "shown": 15,
   "opening": "Today's edition has 15 things.",
   "themes": [
@@ -461,19 +465,19 @@
       {
         "segments": [
           {
-            "text": "Next, conservationists have used low cost methods, including imitation beaver dams, to "
+            "text": "Next, a green bank is doubling down on "
           },
           {
-            "text": "restore parts of the Rio Grande basin",
-            "id": "71f66e3d2600d4de",
-            "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms"
+            "text": "solar, wind and battery investment",
+            "id": "f554f5326bcab855",
+            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
           },
           {
-            "text": ". The headline puts the water replenished at 5 billion gallons."
+            "text": " to get projects built."
           }
         ],
         "ids": [
-          "71f66e3d2600d4de"
+          "f554f5326bcab855"
         ]
       },
       {
@@ -515,37 +519,19 @@
       {
         "segments": [
           {
-            "text": "Then there is a lovely surprise for a charity shop: a "
+            "text": "On stage, a "
           },
           {
-            "text": "rare 300-year-old book donated to Oxfam",
-            "id": "a886c5f0e8d31bdf",
-            "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
+            "text": "This Country star takes on his first theatre role",
+            "id": "2066930d59c67ebf",
+            "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo"
           },
           {
-            "text": " in a mouldy box has sold for £8,000."
+            "text": "."
           }
         ],
         "ids": [
-          "a886c5f0e8d31bdf"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "For a festive touch, one "
-          },
-          {
-            "text": "Christmas house display uses lasers so powerful",
-            "id": "775d2bbf0945bfaf",
-            "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
-          },
-          {
-            "text": " that they needed CAA approval."
-          }
-        ],
-        "ids": [
-          "775d2bbf0945bfaf"
+          "2066930d59c67ebf"
         ]
       },
       {
@@ -564,24 +550,6 @@
         ],
         "ids": [
           "5c7d07b17507c490"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "On clean energy, a green bank is doubling down on "
-          },
-          {
-            "text": "solar, wind and battery investment",
-            "id": "f554f5326bcab855",
-            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
-          },
-          {
-            "text": " to get projects built."
-          }
-        ],
-        "ids": [
-          "f554f5326bcab855"
         ]
       },
       {
@@ -623,6 +591,60 @@
       {
         "segments": [
           {
+            "text": "Downer is "
+          },
+          {
+            "text": "to build the Cambridge to Piarere Expressway extension",
+            "id": "714005524145ee7b",
+            "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "ids": [
+          "714005524145ee7b"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "For a festive touch, one "
+          },
+          {
+            "text": "Christmas house display uses lasers so powerful",
+            "id": "775d2bbf0945bfaf",
+            "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
+          },
+          {
+            "text": " that they needed CAA approval."
+          }
+        ],
+        "ids": [
+          "775d2bbf0945bfaf"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Caribbean authors have new openings too, as "
+          },
+          {
+            "text": "World Caribbean books opens global publishing opportunities",
+            "id": "9bb1b30958726403",
+            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors"
+          },
+          {
+            "text": " for them."
+          }
+        ],
+        "ids": [
+          "9bb1b30958726403"
+        ]
+      },
+      {
+        "segments": [
+          {
             "text": "TCDA has "
           },
           {
@@ -641,61 +663,7 @@
       {
         "segments": [
           {
-            "text": "Brazil is "
-          },
-          {
-            "text": "expanding weather monitoring",
-            "id": "6274dae645e67b6a",
-            "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
-          },
-          {
-            "text": " to support water and energy management."
-          }
-        ],
-        "ids": [
-          "6274dae645e67b6a"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "A leading civil engineering firm has "
-          },
-          {
-            "text": "welcomed 11 new degree apprentices",
-            "id": "1556aba1731168d8",
-            "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open"
-          },
-          {
-            "text": ", and applications for its 2027 programme are now open."
-          }
-        ],
-        "ids": [
-          "1556aba1731168d8"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "In Greater Masaka, "
-          },
-          {
-            "text": "Justice Nakintu has won the inaugural Judicial Excellence Award",
-            "id": "e2251980b40f5ce7",
-            "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "e2251980b40f5ce7"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Finally, Lilly's Foundayo has "
+            "text": "Lilly's Foundayo has "
           },
           {
             "text": "secured EC approval",
@@ -709,8 +677,44 @@
         "ids": [
           "ace59cf1d65e6834"
         ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Delhivery has "
+          },
+          {
+            "text": "opened 4,580 centres across India for walk-in bookings",
+            "id": "80b247e8e61eaa98",
+            "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-"
+          },
+          {
+            "text": "."
+          }
+        ],
+        "ids": [
+          "80b247e8e61eaa98"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, there is a lovely surprise for a charity shop: a "
+          },
+          {
+            "text": "rare 300-year-old book donated to Oxfam",
+            "id": "a886c5f0e8d31bdf",
+            "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
+          },
+          {
+            "text": " in a mouldy box has sold for £8,000."
+          }
+        ],
+        "ids": [
+          "a886c5f0e8d31bdf"
+        ]
       }
     ],
-    "words": 277
+    "words": 250
   }
 }

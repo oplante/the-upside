@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:33:44.858281+00:00",
+  "generated_at": "2026-12-18T20:33:39.280141+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-16",
       "stories": [
+        {
+          "id": "99c8d552f87699a3",
+          "headline": "Short course of targeted therapy clears visible cancer in 74% of patients with marginal zone lymphoma",
+          "link": "https://medicalxpress.com/news/2026-12-short-therapy-visible-cancer-patients.html",
+          "category": "Health",
+          "published_at": "2026-12-15T19:20:03+00:00",
+          "summary": "An early-phase study has found that most patients with previously treated lymphoma responded to a four-month course of targeted therapy, with responses largely sustained at two years.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-short-therapy-visible-cancer-patients.html",
+              "published_at": "2026-12-15T19:20:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T14:32:40.359435+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "9b91f15f00870bf9",
           "headline": "Santa's open-top bus comes to town",
