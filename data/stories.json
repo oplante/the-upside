@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T07:01:19.311678+00:00",
+  "generated_at": "2026-12-18T07:36:03.264424+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 37 feeds, 743 headlines. Accepted 54, held for review 360, rejected 606. Carried 282 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 48 feeds, 964 headlines. Accepted 54, held for review 379, rejected 798. Carried 273 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -57,9 +57,14 @@
           "name": "BBC Business",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
           "published_at": "2026-12-17T14:04:59+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+          "published_at": "2026-12-17T12:47:10+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "published_at": "2026-12-17T14:04:59+00:00",
       "positivity_score": 59,
       "positivity_reason": "positive cues: rescued; improvement framing of a grim topic; stated figure from the source",
@@ -755,9 +760,9 @@
     }
   ],
   "archive": {
-    "editions": 23,
-    "stories": 138,
-    "newest": "2026-12-15",
+    "editions": 24,
+    "stories": 143,
+    "newest": "2026-12-16",
     "oldest": "2026-11-19"
   }
 }

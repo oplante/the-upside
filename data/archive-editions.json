@@ -1,10 +1,120 @@
 {
-  "generated_at": "2026-12-18T07:01:15.854958+00:00",
+  "generated_at": "2026-12-18T07:35:59.884197+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-16",
+      "stories": [
+        {
+          "id": "30c1fe146c331889",
+          "headline": "Neighbours turn street into 'Candy Cane Lane'",
+          "link": "https://www.bbc.co.uk/news/articles/c3174yk5z077o",
+          "category": "Community",
+          "published_at": "2026-12-15T06:11+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c3174yk5z077o",
+              "published_at": "2026-12-15T06:11+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T18:25:46.694870+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "da73c45de411f35c",
+          "headline": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+          "link": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+          "category": "Health",
+          "published_at": "2026-12-15T00:00+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+              "published_at": "2026-12-15T00:00+00:00"
+            },
+            {
+              "name": "MedPage Today",
+              "url": "https://www.medpagetoday.com/rheumatology/generalrheumatology/124295",
+              "published_at": "2026-12-15T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "2c76c2671303263a",
+          "headline": "Foot overbridge opened at Chandrampalem in Vizag",
+          "link": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece",
+          "category": "World",
+          "published_at": "2026-12-15T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/andhra-pradesh/foot-overbridge-opened-at-chandrampalem-in-vizag/article71818978.ece",
+              "published_at": "2026-12-15T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "4e505c6bd508d0d3",
+          "headline": "Christmas Appeal: Community advocate Heidi Tidmarsh donates $5000 to Tauranga Community Foodbank",
+          "link": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
+          "category": "Community",
+          "published_at": "2026-12-15T02:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "NZ Herald",
+              "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/christmas-appeal-community-advocate-heidi-tidmarsh-donates-5000-to-tauranga-community-foodbank/ZLESAQQNXVH6DDAE4MFR4ITAPQ",
+              "published_at": "2026-12-15T02:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T08:32:54.430245+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "0ed150de69f4e391",
+          "headline": "Popular Illawarra walking track re-opens after long closure for major works",
+          "link": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
+          "category": "World",
+          "published_at": "2026-12-15T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Illawarra Mercury",
+              "url": "https://www.illawarramercury.com.au/story/9409518/sublime-point-track-reopens-after-39m-steps-upgrade?src=rss",
+              "published_at": "2026-12-15T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T11:35:45.463002+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d9a74a0b8600e3eb",
           "headline": "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
