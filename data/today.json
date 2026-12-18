@@ -66,26 +66,6 @@
     {
       "n": 4,
       "story_ids": [
-        "71f66e3d2600d4de"
-      ],
-      "segments": [
-        {
-          "text": "Next, conservationists have used low cost methods, including imitation beaver dams, to "
-        },
-        {
-          "text": "restore parts of the Rio Grande basin",
-          "id": "71f66e3d2600d4de",
-          "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms"
-        },
-        {
-          "text": ". The headline puts the water replenished at 5 billion gallons."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 5,
-      "story_ids": [
         "f37dbb0631afd582"
       ],
       "segments": [
@@ -102,6 +82,25 @@
         }
       ],
       "written": true
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "2066930d59c67ebf"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from BBC News: "
+        },
+        {
+          "text": "This Country star takes on his first theatre role",
+          "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     },
     {
       "n": 6,
@@ -166,6 +165,25 @@
     {
       "n": 9,
       "story_ids": [
+        "714005524145ee7b"
+      ],
+      "segments": [
+        {
+          "text": "The ninth story comes from Waikato Times: "
+        },
+        {
+          "text": "Downer to build Cambridge to Piarere Expressway extension",
+          "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 10,
+      "story_ids": [
         "775d2bbf0945bfaf"
       ],
       "segments": [
@@ -184,7 +202,26 @@
       "written": true
     },
     {
-      "n": 10,
+      "n": 11,
+      "story_ids": [
+        "9bb1b30958726403"
+      ],
+      "segments": [
+        {
+          "text": "Then there is Dominica News Online: "
+        },
+        {
+          "text": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 12,
       "story_ids": [
         "012bbb8e4f7cd6ac"
       ],
@@ -204,7 +241,7 @@
       "written": true
     },
     {
-      "n": 11,
+      "n": 13,
       "story_ids": [
         "ace59cf1d65e6834"
       ],
@@ -224,7 +261,26 @@
       "written": true
     },
     {
-      "n": 12,
+      "n": 14,
+      "story_ids": [
+        "80b247e8e61eaa98"
+      ],
+      "segments": [
+        {
+          "text": "Next up is YourStory: "
+        },
+        {
+          "text": "Delhivery opens 4,580 centres across India for walk-in bookings",
+          "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 15,
       "story_ids": [
         "a886c5f0e8d31bdf"
       ],
@@ -242,70 +298,10 @@
         }
       ],
       "written": true
-    },
-    {
-      "n": 13,
-      "story_ids": [
-        "6274dae645e67b6a"
-      ],
-      "segments": [
-        {
-          "text": "Brazil is "
-        },
-        {
-          "text": "expanding weather monitoring",
-          "id": "6274dae645e67b6a",
-          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management"
-        },
-        {
-          "text": " to support water and energy management."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 14,
-      "story_ids": [
-        "1556aba1731168d8"
-      ],
-      "segments": [
-        {
-          "text": "A leading civil engineering firm has "
-        },
-        {
-          "text": "welcomed 11 new degree apprentices",
-          "id": "1556aba1731168d8",
-          "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open"
-        },
-        {
-          "text": ", and applications for its 2027 programme are now open."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 15,
-      "story_ids": [
-        "e2251980b40f5ce7"
-      ],
-      "segments": [
-        {
-          "text": "In Greater Masaka, "
-        },
-        {
-          "text": "Justice Nakintu has won the inaugural Judicial Excellence Award",
-          "id": "e2251980b40f5ce7",
-          "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": true
     }
   ],
   "is_today": true,
-  "total": 16,
+  "total": 26,
   "shown": 15,
   "opening": "Today's edition has 15 things.",
   "themes": [
@@ -333,13 +329,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
           "source": "The Guardian",
           "category": "Environment"
-        },
-        {
-          "id": "71f66e3d2600d4de",
-          "headline": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
-          "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
-          "source": "The Times of India",
-          "category": "Environment"
         }
       ]
     },
@@ -353,6 +342,19 @@
           "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
           "source": "Telangana Today",
           "category": "Community"
+        }
+      ]
+    },
+    {
+      "id": "sport-culture",
+      "title": "Sport and culture",
+      "items": [
+        {
+          "id": "2066930d59c67ebf",
+          "headline": "This Country star takes on his first theatre role",
+          "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo",
+          "source": "BBC News",
+          "category": "Culture"
         }
       ]
     },
@@ -382,10 +384,24 @@
           "category": "World"
         },
         {
+          "id": "714005524145ee7b",
+          "headline": "Downer to build Cambridge to Piarere Expressway extension",
+          "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
+          "source": "Waikato Times",
+          "category": "World"
+        },
+        {
           "id": "775d2bbf0945bfaf",
           "headline": "The Christmas house display with lasers so powerful they needed CAA approval",
           "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval",
           "source": "Stuff",
+          "category": "World"
+        },
+        {
+          "id": "9bb1b30958726403",
+          "headline": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
+          "source": "Dominica News Online",
           "category": "World"
         },
         {
@@ -403,37 +419,23 @@
           "category": "World"
         },
         {
+          "id": "80b247e8e61eaa98",
+          "headline": "Delhivery opens 4,580 centres across India for walk-in bookings",
+          "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+          "source": "YourStory",
+          "category": "World"
+        },
+        {
           "id": "a886c5f0e8d31bdf",
           "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
           "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
           "source": "BBC News",
           "category": "World"
-        },
-        {
-          "id": "6274dae645e67b6a",
-          "headline": "Brazil expands weather monitoring to support water and energy management",
-          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
-          "source": "Water Magazine",
-          "category": "World"
-        },
-        {
-          "id": "1556aba1731168d8",
-          "headline": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
-          "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
-          "source": "Nation.Cymru",
-          "category": "World"
-        },
-        {
-          "id": "e2251980b40f5ce7",
-          "headline": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
-          "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
-          "source": "Nile Post",
-          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-18T11:30:00.614486+00:00",
+  "latest_release": "2026-12-18T14:33:17.314506+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",

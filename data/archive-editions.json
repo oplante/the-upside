@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-18T11:38:49.693733+00:00",
+  "generated_at": "2026-12-18T14:34:06.248339+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "e7512caaee7a94c0",
+          "headline": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
+          "link": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+          "category": "Health",
+          "published_at": "2026-12-15T13:30:03+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-etavopivat-pain-crises-hemoglobin-people.html",
+              "published_at": "2026-12-15T13:30:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "da8a9ae81ad480ed",
           "headline": "Europeans to allocate first funds for own space program",
@@ -100,6 +120,26 @@
     {
       "key": "2026-12-15",
       "stories": [
+        {
+          "id": "784c276f05ab115a",
+          "headline": "More than 1 in 5 myeloma patients avoid hospitalization for 30 days after outpatient CAR T therapy",
+          "link": "https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html",
+          "category": "Health",
+          "published_at": "2026-12-15T14:00:07+00:00",
+          "summary": "City of Hope found that outpatient CAR T-cell therapy for patients with relapsed or refractory multiple myeloma was feasible, with some patients avoiding prolonged hospitalization and an analysis showing lower associated health care costs.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-myeloma-patients-hospitalization-days-outpatient.html",
+              "published_at": "2026-12-15T14:00:07+00:00"
+            }
+          ],
+          "released_at": "2026-12-15T17:36:21.426363+00:00",
+          "edition": "2026-12-15",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "4e505c6bd508d0d3",
           "headline": "Christmas Appeal: Community advocate Heidi Tidmarsh donates $5000 to Tauranga Community Foodbank",

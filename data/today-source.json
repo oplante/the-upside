@@ -51,6 +51,18 @@
       "in_list": true
     },
     {
+      "id": "714005524145ee7b",
+      "headline": "Downer to build Cambridge to Piarere Expressway extension",
+      "summary": "",
+      "why_good": "",
+      "source": "Waikato Times",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": true
+    },
+    {
       "id": "f554f5326bcab855",
       "headline": "Green bank doubles down on solar, wind and battery investment to “get projects built”",
       "summary": "",
@@ -72,6 +84,18 @@
       "theme": "world",
       "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval",
       "released_at": "2026-12-18T11:30:00.614486+00:00",
+      "in_list": true
+    },
+    {
+      "id": "9bb1b30958726403",
+      "headline": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
+      "summary": "",
+      "why_good": "",
+      "source": "Dominica News Online",
+      "category": "World",
+      "theme": "world",
+      "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
       "in_list": true
     },
     {
@@ -111,6 +135,18 @@
       "in_list": true
     },
     {
+      "id": "2066930d59c67ebf",
+      "headline": "This Country star takes on his first theatre role",
+      "summary": "",
+      "why_good": "",
+      "source": "BBC News",
+      "category": "Culture",
+      "theme": "sport-culture",
+      "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": true
+    },
+    {
       "id": "a4268686f9d3a6d3",
       "headline": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
       "summary": "",
@@ -120,6 +156,18 @@
       "theme": "nature-climate",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
       "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "in_list": true
+    },
+    {
+      "id": "80b247e8e61eaa98",
+      "headline": "Delhivery opens 4,580 centres across India for walk-in bookings",
+      "summary": "",
+      "why_good": "",
+      "source": "YourStory",
+      "category": "World",
+      "theme": "world",
+      "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
       "in_list": true
     },
     {
@@ -144,7 +192,7 @@
       "theme": "world",
       "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
       "released_at": "2026-12-18T08:31:17.888989+00:00",
-      "in_list": true
+      "in_list": false
     },
     {
       "id": "1556aba1731168d8",
@@ -156,7 +204,7 @@
       "theme": "world",
       "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
       "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "in_list": true
+      "in_list": false
     },
     {
       "id": "e2251980b40f5ce7",
@@ -168,7 +216,7 @@
       "theme": "world",
       "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
       "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "in_list": true
+      "in_list": false
     },
     {
       "id": "71f66e3d2600d4de",
@@ -180,7 +228,55 @@
       "theme": "nature-climate",
       "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
       "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "in_list": true
+      "in_list": false
+    },
+    {
+      "id": "20132677c5cbf492",
+      "headline": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+      "summary": "",
+      "why_good": "",
+      "source": "The Hindu",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": false
+    },
+    {
+      "id": "682729fbbf8249fe",
+      "headline": "Broad industry alliance unveils open-source software for smart vehicles",
+      "summary": "",
+      "why_good": "",
+      "source": "electrive.com",
+      "category": "Tech",
+      "theme": "science-health",
+      "url": "https://www.electrive.com/2026/12/16/broad-industry-alliance-unveils-open-source-software-for-smart-vehicles",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": false
+    },
+    {
+      "id": "eef93af3272e9177",
+      "headline": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation",
+      "summary": "",
+      "why_good": "",
+      "source": "VnExpress International",
+      "category": "World",
+      "theme": "world",
+      "url": "https://e.vnexpress.net/news/news/two-kilometer-stretch-of-ho-chi-minh-city-s-tham-luong-canal-transformed-after-renovation-5156459.html",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": false
+    },
+    {
+      "id": "1d2daf67d14653cd",
+      "headline": "The Big Toy Swap: The rise of the the second-hand Christmas present",
+      "summary": "",
+      "why_good": "",
+      "source": "Big Issue",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.bigissue.com/news/social-justice/the-big-toy-swap-second-hand-christmas-presents",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": false
     },
     {
       "id": "e85a4935874ecaa0",
@@ -192,6 +288,30 @@
       "theme": "world",
       "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
       "released_at": "2026-12-18T08:31:17.888989+00:00",
+      "in_list": false
+    },
+    {
+      "id": "bc5ada5f78dac0c9",
+      "headline": "DMEGC launches anti-glare solar panel for utility-scale projects",
+      "summary": "",
+      "why_good": "",
+      "source": "pv magazine Australia",
+      "category": "World",
+      "theme": "nature-climate",
+      "url": "https://www.pv-magazine-australia.com/2026/12/16/dmegc-launches-anti-glare-solar-panel-for-utility-scale-projects",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
+      "in_list": false
+    },
+    {
+      "id": "dd275167aff93649",
+      "headline": "MBA Student-Athlete Builds Business to Make Sports More Affordable",
+      "summary": "",
+      "why_good": "",
+      "source": "Syracuse University Today",
+      "category": "Business",
+      "theme": "world",
+      "url": "https://news.syr.edu/2026/12/15/mba-student-athlete-builds-business-to-make-sports-more-affordable",
+      "released_at": "2026-12-18T14:33:17.314506+00:00",
       "in_list": false
     }
   ]
