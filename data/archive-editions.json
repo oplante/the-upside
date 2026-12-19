@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-19T20:07:20.313280+00:00",
+  "generated_at": "2026-12-19T20:30:50.724407+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "20132677c5cbf492",
+          "headline": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+          "link": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+          "category": "World",
+          "published_at": "2026-12-17T01:31+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+              "published_at": "2026-12-17T01:31+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "682729fbbf8249fe",
           "headline": "Broad industry alliance unveils open-source software for smart vehicles",
