@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:30:46.801506+00:00",
+  "generated_at": "2026-12-19T18:33:59.538504+00:00",
   "days": 30,
   "editions": [
     {
@@ -130,6 +130,66 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "1d703d666fc865a6",
+          "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
+          "link": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+          "category": "Science",
+          "published_at": "2026-12-16T18:20:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
+              "published_at": "2026-12-16T18:20:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T17:38:24.931034+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "616fbd14c5b60b14",
+          "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
+          "link": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+          "category": "Science",
+          "published_at": "2026-12-16T18:00:06+00:00",
+          "summary": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
+              "published_at": "2026-12-16T18:00:06+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "6ee6f7685e6ea522",
+          "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
+          "link": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+          "category": "Science",
+          "published_at": "2026-12-16T16:40:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+              "published_at": "2026-12-16T16:40:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f04864c6027fa623",
           "headline": "the MAAK builds library in cape town where young learners can see their ideas take shape",

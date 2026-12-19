@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T16:30:51.009438+00:00",
+  "generated_at": "2026-12-19T18:34:03.830031+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 70, held for review 333, rejected 899. Carried 223 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1083 headlines. Accepted 66, held for review 327, rejected 900. Carried 214 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -1029,115 +1029,11 @@
       "new_today": false,
       "released_at": "2026-12-18T14:33:17.314506+00:00",
       "edition": "2026-12-18"
-    },
-    {
-      "id": "1d703d666fc865a6",
-      "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
-          "published_at": "2026-12-16T18:20:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T18:20:01+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "concrete outcome language; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-livestock-grazing-natural-tree-colonization.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T17:38:24.931034+00:00",
-      "edition": "2026-12-17"
-    },
-    {
-      "id": "616fbd14c5b60b14",
-      "headline": "More than 80 fungal species new to Finland and hundreds of unnamed fungi found",
-      "summary": "More than 80 fungal species have been recorded in Finland for the first time as part of a nationwide DNA survey coordinated by the University of Oulu.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
-          "published_at": "2026-12-16T18:00:06+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T18:00:06+00:00",
-      "positivity_score": 61,
-      "positivity_reason": "positive cues: first time; concrete outcome language; stated figure from the source",
-      "why_good": "In addition, more than 250 fungi were found that do not yet have scientific names.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-fungal-species-finland-hundreds-unnamed.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T11:30:01.341662+00:00",
-      "edition": "2026-12-17"
-    },
-    {
-      "id": "5c5912b7bf476158",
-      "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Syracuse University News",
-          "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
-          "published_at": "2026-12-16T17:30+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T17:30+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T08:35:12.258646+00:00",
-      "edition": "2026-12-17"
-    },
-    {
-      "id": "6ee6f7685e6ea522",
-      "headline": "Babylonian Erra Epic: 120 previously unknown lines discovered",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-          "published_at": "2026-12-16T16:40:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T16:40:01+00:00",
-      "positivity_score": 49,
-      "positivity_reason": "positive cues: discovered, works; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T11:30:01.341662+00:00",
-      "edition": "2026-12-17"
     }
   ],
   "archive": {
     "editions": 26,
-    "stories": 164,
+    "stories": 167,
     "newest": "2026-12-18",
     "oldest": "2026-11-19"
   }
