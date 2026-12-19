@@ -6,173 +6,138 @@
     {
       "n": 1,
       "story_ids": [
-        "6ddd4f7ebe53985d"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from Dominica News Online: "
-        },
-        {
-          "text": "Dominica State College restores Physics, continues Geography offering",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
-        "c3fa50e5c7667a65"
-      ],
-      "segments": [
-        {
-          "text": "Next comes Phys.org: "
-        },
-        {
-          "text": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
-          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "a5f225172831ece7"
-      ],
-      "segments": [
-        {
-          "text": "Then there is Medical Xpress: "
-        },
-        {
-          "text": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
-          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "a0db397d3fbcd321"
-      ],
-      "segments": [
-        {
-          "text": "After that comes Pharmaceutical Technology: "
-        },
-        {
-          "text": "Novo’s next-gen obesity drug Glemway gains FDA approval",
-          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 5,
-      "story_ids": [
+        "c3fa50e5c7667a65",
         "3c3e9195b27dd9df"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from The Better India: "
+          "text": "Good news often takes its time, and Saturday brings two reminders of what steady attention to the natural world can produce. In Costa Rica's tropical forests, "
         },
         {
-          "text": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+          "text": "four decades of fieldwork",
+          "id": "c3fa50e5c7667a65",
+          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
+        },
+        {
+          "text": " at the Área de Conservación Guanacaste have turned up 79 species of parasitoid fly previously unknown to science. According to Phys.org, the study nearly doubles the number of known species worldwide in the genus Lespesia, a quiet payoff for sticking with one corner of forest across generations of researchers. Half a world away, The Better India reports that tribal women in Odisha's Debrigarh are "
+        },
+        {
+          "text": "turning wildlife tourism into a source of livelihood",
+          "id": "3c3e9195b27dd9df",
           "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445"
         },
         {
-          "text": "."
+          "text": " beside the Hirakud wetland. Winter brings more than 110 migratory bird species to the wetland, where a 2-km birding trail was opened during Wildlife Week 2025, giving local residents a durable stake in the habitat around them."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 6,
+      "n": 2,
       "story_ids": [
-        "2863257feebb7723"
+        "a5f225172831ece7",
+        "a0db397d3fbcd321"
       ],
       "segments": [
         {
-          "text": "Next up is BBC Sport: "
+          "text": "Patient work is also paying off in medicine, where two updates point to longer-lasting options for patients. Medical Xpress reports on results published in JAMA Ophthalmology showing that patients with inherited vision loss have "
         },
         {
-          "text": "Dujardin wins record seventh London dressage title",
-          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
+          "text": "retained a 100-fold gain in light sensitivity",
+          "id": "a5f225172831ece7",
+          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
         },
         {
-          "text": "."
+          "text": " 3 years after gene therapy. Holding onto a gain of that size over multiple years is the sort of follow-up data clinicians look for once an initial trial wraps up, because durability is often the hardest question in genetic medicine. Elsewhere in health, Pharmaceutical Technology notes that Novo's next-gen obesity drug "
+        },
+        {
+          "text": "Glemway has gained FDA approval",
+          "id": "a0db397d3fbcd321",
+          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
+        },
+        {
+          "text": ", adding another approved option in obesity care to a rapidly expanding field."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 7,
+      "n": 3,
       "story_ids": [
-        "3c7d691f2be2cb04"
+        "3c7d691f2be2cb04",
+        "6ddd4f7ebe53985d"
       ],
       "segments": [
         {
-          "text": "Then comes pv magazine: "
+          "text": "Quiet progress on the foundations of daily life rarely grabs the front pages, yet it tends to matter for decades once it is in place. In energy, pv magazine reports that the "
         },
         {
-          "text": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+          "text": "France-Ireland electricity interconnector",
+          "id": "3c7d691f2be2cb04",
           "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action"
         },
         {
-          "text": "."
+          "text": " has retained its late 2028 delivery target after EU grant action, keeping a major cross-border grid link on schedule at a moment when large infrastructure projects regularly slip. On a smaller but equally practical scale, Dominica News Online writes that "
+        },
+        {
+          "text": "Dominica State College has restored Physics",
+          "id": "6ddd4f7ebe53985d",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
+        },
+        {
+          "text": " while continuing its Geography offering. Keeping both subjects on the timetable gives students the chance to build core scientific and environmental skills on campus."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 8,
+      "n": 4,
       "story_ids": [
+        "2863257feebb7723",
         "571c95921ecacc38"
       ],
       "segments": [
         {
-          "text": "The eighth story is BBC Sport: "
+          "text": "Sport supplies two very different markers of staying power today, both reported by BBC Sport. At the London International Horse Show, Charlotte Dujardin claimed a "
         },
         {
-          "text": "Essex stalwart Westley awarded testimonial year",
+          "text": "record-breaking seventh dressage World Cup Grand Prix freestyle title",
+          "id": "2863257feebb7723",
+          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
+        },
+        {
+          "text": ", extending a remarkable run in front of a home crowd. Winning once at that level is hard enough; coming back to set a new mark seven times over speaks for itself. In cricket, meanwhile, "
+        },
+        {
+          "text": "Essex stalwart Westley has been awarded a testimonial year",
+          "id": "571c95921ecacc38",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno"
         },
         {
-          "text": "."
+          "text": ", a traditional honour reserved for players who give long, steady service to a single county."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 9,
+      "n": 5,
       "story_ids": [
         "18d6c6ac1ff6066b"
       ],
       "segments": [
         {
-          "text": "The ninth story comes from RTÉ: "
+          "text": "Rounding off Saturday's edition is a welcome milestone from the music charts, where RTÉ reports that "
         },
         {
-          "text": "CMAT scores her first UK No. 1 single",
+          "text": "CMAT has scored her first UK No. 1 single",
+          "id": "18d6c6ac1ff6066b",
           "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single"
         },
         {
-          "text": "."
+          "text": ". Reaching the top spot for the first time is a fitting note to end on alongside a day of discoveries, medical follow-ups, restored classes and hard-won records. Put together, the nine stories make for calm, encouraging reading before the week turns."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -269,5 +234,138 @@
     }
   ],
   "latest_release": "2026-12-19T10:32:01.596602+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Good news often takes its time, and Saturday brings two reminders of what steady attention to the natural world can produce. In Costa Rica's tropical forests, "
+          },
+          {
+            "text": "four decades of fieldwork",
+            "id": "c3fa50e5c7667a65",
+            "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
+          },
+          {
+            "text": " at the Área de Conservación Guanacaste have turned up 79 species of parasitoid fly previously unknown to science. According to Phys.org, the study nearly doubles the number of known species worldwide in the genus Lespesia, a quiet payoff for sticking with one corner of forest across generations of researchers. Half a world away, The Better India reports that tribal women in Odisha's Debrigarh are "
+          },
+          {
+            "text": "turning wildlife tourism into a source of livelihood",
+            "id": "3c3e9195b27dd9df",
+            "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445"
+          },
+          {
+            "text": " beside the Hirakud wetland. Winter brings more than 110 migratory bird species to the wetland, where a 2-km birding trail was opened during Wildlife Week 2025, giving local residents a durable stake in the habitat around them."
+          }
+        ],
+        "ids": [
+          "c3fa50e5c7667a65",
+          "3c3e9195b27dd9df"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Patient work is also paying off in medicine, where two updates point to longer-lasting options for patients. Medical Xpress reports on results published in JAMA Ophthalmology showing that patients with inherited vision loss have "
+          },
+          {
+            "text": "retained a 100-fold gain in light sensitivity",
+            "id": "a5f225172831ece7",
+            "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
+          },
+          {
+            "text": " 3 years after gene therapy. Holding onto a gain of that size over multiple years is the sort of follow-up data clinicians look for once an initial trial wraps up, because durability is often the hardest question in genetic medicine. Elsewhere in health, Pharmaceutical Technology notes that Novo's next-gen obesity drug "
+          },
+          {
+            "text": "Glemway has gained FDA approval",
+            "id": "a0db397d3fbcd321",
+            "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
+          },
+          {
+            "text": ", adding another approved option in obesity care to a rapidly expanding field."
+          }
+        ],
+        "ids": [
+          "a5f225172831ece7",
+          "a0db397d3fbcd321"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Quiet progress on the foundations of daily life rarely grabs the front pages, yet it tends to matter for decades once it is in place. In energy, pv magazine reports that the "
+          },
+          {
+            "text": "France-Ireland electricity interconnector",
+            "id": "3c7d691f2be2cb04",
+            "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action"
+          },
+          {
+            "text": " has retained its late 2028 delivery target after EU grant action, keeping a major cross-border grid link on schedule at a moment when large infrastructure projects regularly slip. On a smaller but equally practical scale, Dominica News Online writes that "
+          },
+          {
+            "text": "Dominica State College has restored Physics",
+            "id": "6ddd4f7ebe53985d",
+            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
+          },
+          {
+            "text": " while continuing its Geography offering. Keeping both subjects on the timetable gives students the chance to build core scientific and environmental skills on campus."
+          }
+        ],
+        "ids": [
+          "3c7d691f2be2cb04",
+          "6ddd4f7ebe53985d"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Sport supplies two very different markers of staying power today, both reported by BBC Sport. At the London International Horse Show, Charlotte Dujardin claimed a "
+          },
+          {
+            "text": "record-breaking seventh dressage World Cup Grand Prix freestyle title",
+            "id": "2863257feebb7723",
+            "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
+          },
+          {
+            "text": ", extending a remarkable run in front of a home crowd. Winning once at that level is hard enough; coming back to set a new mark seven times over speaks for itself. In cricket, meanwhile, "
+          },
+          {
+            "text": "Essex stalwart Westley has been awarded a testimonial year",
+            "id": "571c95921ecacc38",
+            "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno"
+          },
+          {
+            "text": ", a traditional honour reserved for players who give long, steady service to a single county."
+          }
+        ],
+        "ids": [
+          "2863257feebb7723",
+          "571c95921ecacc38"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Rounding off Saturday's edition is a welcome milestone from the music charts, where RTÉ reports that "
+          },
+          {
+            "text": "CMAT has scored her first UK No. 1 single",
+            "id": "18d6c6ac1ff6066b",
+            "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single"
+          },
+          {
+            "text": ". Reaching the top spot for the first time is a fitting note to end on alongside a day of discoveries, medical follow-ups, restored classes and hard-won records. Put together, the nine stories make for calm, encouraging reading before the week turns."
+          }
+        ],
+        "ids": [
+          "18d6c6ac1ff6066b"
+        ]
+      }
+    ],
+    "words": 511,
+    "longform": true
+  }
 }
