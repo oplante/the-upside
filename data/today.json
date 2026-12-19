@@ -1,351 +1,229 @@
 {
-  "edition": "2026-12-18",
-  "edition_label": "Friday 18 December",
+  "edition": "2026-12-19",
+  "edition_label": "Saturday 19 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "6a1fb3c0201bdce2"
+        "6ddd4f7ebe53985d"
       ],
       "segments": [
         {
-          "text": "The first story comes from Scotland, where a rewilding charity hopes to create one of the UK's largest wildlife reserves in the Highlands after being given "
+          "text": "The first story comes from Dominica News Online: "
         },
         {
-          "text": "land valued at £40m",
-          "id": "6a1fb3c0201bdce2",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
+          "text": "Dominica State College restores Physics, continues Geography offering",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
         },
         {
-          "text": " by a billionaire financier."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "f554f5326bcab855"
+        "c3fa50e5c7667a65"
       ],
       "segments": [
         {
-          "text": "Next, a green bank is doubling down on "
+          "text": "Next comes Phys.org: "
         },
         {
-          "text": "solar, wind and battery investment",
-          "id": "f554f5326bcab855",
-          "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
+          "text": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
+          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
         },
         {
-          "text": " to get projects built."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 3,
       "story_ids": [
-        "a4268686f9d3a6d3"
+        "a5f225172831ece7"
       ],
       "segments": [
         {
-          "text": "Third, the US Forest Service has bought a vast Lake Tahoe plot in what is described as a "
+          "text": "Then there is Medical Xpress: "
         },
         {
-          "text": "landmark conservation deal",
-          "id": "a4268686f9d3a6d3",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
+          "text": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
+          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
         },
         {
           "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 4,
       "story_ids": [
-        "f37dbb0631afd582"
+        "a0db397d3fbcd321"
       ],
       "segments": [
         {
-          "text": "There is good news for young innovators too, as "
+          "text": "After that comes Pharmaceutical Technology: "
         },
         {
-          "text": "Narayanpet school students win first prize",
-          "id": "f37dbb0631afd582",
-          "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
+          "text": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
         },
         {
-          "text": " at the Telangana Future Innovation Challenge."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 5,
       "story_ids": [
-        "2066930d59c67ebf"
+        "3c3e9195b27dd9df"
       ],
       "segments": [
         {
-          "text": "On stage, a "
+          "text": "The fifth story comes from The Better India: "
         },
         {
-          "text": "This Country star takes on his first theatre role",
-          "id": "2066930d59c67ebf",
-          "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo"
+          "text": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445"
         },
         {
           "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 6,
       "story_ids": [
-        "5c7d07b17507c490"
+        "2863257feebb7723"
       ],
       "segments": [
         {
-          "text": "Elsewhere, the "
+          "text": "Next up is BBC Sport: "
         },
         {
-          "text": "first stage of the Waitara walkway has opened",
-          "id": "5c7d07b17507c490",
-          "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
+          "text": "Dujardin wins record seventh London dressage title",
+          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
         },
         {
           "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 7,
       "story_ids": [
-        "c8223fd443d0930b"
+        "3c7d691f2be2cb04"
       ],
       "segments": [
         {
-          "text": "PMC has cleared a "
+          "text": "Then comes pv magazine: "
         },
         {
-          "text": "glass bridge to the Sarasbaug temple",
-          "id": "c8223fd443d0930b",
-          "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html"
+          "text": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action"
         },
         {
-          "text": ", at a cost of ₹8.94 crore."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 8,
       "story_ids": [
-        "8bc7d311459023e1"
+        "571c95921ecacc38"
       ],
       "segments": [
         {
-          "text": "Bohemian Bakery has "
+          "text": "The eighth story is BBC Sport: "
         },
         {
-          "text": "opened its fifth store",
-          "id": "8bc7d311459023e1",
-          "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon"
+          "text": "Essex stalwart Westley awarded testimonial year",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno"
         },
         {
-          "text": ", with two more on the horizon."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 9,
       "story_ids": [
-        "714005524145ee7b"
+        "18d6c6ac1ff6066b"
       ],
       "segments": [
         {
-          "text": "Downer is "
+          "text": "The ninth story comes from RTÉ: "
         },
         {
-          "text": "to build the Cambridge to Piarere Expressway extension",
-          "id": "714005524145ee7b",
-          "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension"
+          "text": "CMAT scores her first UK No. 1 single",
+          "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single"
         },
         {
           "text": "."
         }
       ],
-      "written": true
-    },
-    {
-      "n": 10,
-      "story_ids": [
-        "775d2bbf0945bfaf"
-      ],
-      "segments": [
-        {
-          "text": "For a festive touch, one "
-        },
-        {
-          "text": "Christmas house display uses lasers so powerful",
-          "id": "775d2bbf0945bfaf",
-          "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
-        },
-        {
-          "text": " that they needed CAA approval."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 11,
-      "story_ids": [
-        "9bb1b30958726403"
-      ],
-      "segments": [
-        {
-          "text": "Caribbean authors have new openings too, as "
-        },
-        {
-          "text": "World Caribbean books opens global publishing opportunities",
-          "id": "9bb1b30958726403",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors"
-        },
-        {
-          "text": " for them."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 12,
-      "story_ids": [
-        "012bbb8e4f7cd6ac"
-      ],
-      "segments": [
-        {
-          "text": "TCDA has "
-        },
-        {
-          "text": "opened a Wa office",
-          "id": "012bbb8e4f7cd6ac",
-          "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west"
-        },
-        {
-          "text": " and recruited 13 Upper West indigenes to drive tree crop development."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 13,
-      "story_ids": [
-        "ace59cf1d65e6834"
-      ],
-      "segments": [
-        {
-          "text": "Lilly's Foundayo has "
-        },
-        {
-          "text": "secured EC approval",
-          "id": "ace59cf1d65e6834",
-          "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d"
-        },
-        {
-          "text": " in weight management and T2D."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 14,
-      "story_ids": [
-        "80b247e8e61eaa98"
-      ],
-      "segments": [
-        {
-          "text": "Delhivery has "
-        },
-        {
-          "text": "opened 4,580 centres across India for walk-in bookings",
-          "id": "80b247e8e61eaa98",
-          "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 15,
-      "story_ids": [
-        "a886c5f0e8d31bdf"
-      ],
-      "segments": [
-        {
-          "text": "Finally, there is a lovely surprise for a charity shop: a "
-        },
-        {
-          "text": "rare 300-year-old book donated to Oxfam",
-          "id": "a886c5f0e8d31bdf",
-          "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
-        },
-        {
-          "text": " in a mouldy box has sold for £8,000."
-        }
-      ],
-      "written": true
+      "written": false
     }
   ],
-  "is_today": false,
-  "total": 21,
-  "shown": 15,
-  "opening": "The Friday 18 December edition has 15 things.",
+  "is_today": true,
+  "total": 9,
+  "shown": 9,
+  "opening": "Today's edition has nine things.",
   "themes": [
+    {
+      "id": "science-health",
+      "title": "Science and health",
+      "items": [
+        {
+          "id": "6ddd4f7ebe53985d",
+          "headline": "Dominica State College restores Physics, continues Geography offering",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering",
+          "source": "Dominica News Online",
+          "category": "Science"
+        },
+        {
+          "id": "c3fa50e5c7667a65",
+          "headline": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
+          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
+          "source": "Phys.org",
+          "category": "Science"
+        },
+        {
+          "id": "a5f225172831ece7",
+          "headline": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
+          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
+          "source": "Medical Xpress",
+          "category": "Health"
+        },
+        {
+          "id": "a0db397d3fbcd321",
+          "headline": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management",
+          "source": "Pharmaceutical Technology",
+          "category": "Health"
+        }
+      ]
+    },
     {
       "id": "nature-climate",
       "title": "Nature and climate",
       "items": [
         {
-          "id": "6a1fb3c0201bdce2",
-          "headline": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
-          "source": "The Guardian",
+          "id": "3c3e9195b27dd9df",
+          "headline": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+          "source": "The Better India",
           "category": "Environment"
-        },
-        {
-          "id": "f554f5326bcab855",
-          "headline": "Green bank doubles down on solar, wind and battery investment to “get projects built”",
-          "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
-          "source": "RenewEconomy",
-          "category": "Business"
-        },
-        {
-          "id": "a4268686f9d3a6d3",
-          "headline": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
-          "source": "The Guardian",
-          "category": "Environment"
-        }
-      ]
-    },
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "f37dbb0631afd582",
-          "headline": "Narayanpet school students win first prize at Telangana Future Innovation Challenge",
-          "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
-          "source": "Telangana Today",
-          "category": "Community"
         }
       ]
     },
@@ -354,11 +232,11 @@
       "title": "Sport and culture",
       "items": [
         {
-          "id": "2066930d59c67ebf",
-          "headline": "This Country star takes on his first theatre role",
-          "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo",
-          "source": "BBC News",
-          "category": "Culture"
+          "id": "2863257feebb7723",
+          "headline": "Dujardin wins record seventh London dressage title",
+          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o",
+          "source": "BBC Sport",
+          "category": "Sports"
         }
       ]
     },
@@ -367,354 +245,29 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "5c7d07b17507c490",
-          "headline": "First stage of Waitara walkway opens",
-          "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
-          "source": "RNZ News",
+          "id": "3c7d691f2be2cb04",
+          "headline": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action",
+          "source": "pv magazine",
           "category": "World"
         },
         {
-          "id": "c8223fd443d0930b",
-          "headline": "PMC clears ₹8.94-crore glass bridge to Sarasbaug temple",
-          "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html",
-          "source": "Hindustan Times",
+          "id": "571c95921ecacc38",
+          "headline": "Essex stalwart Westley awarded testimonial year",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno",
+          "source": "BBC Sport",
           "category": "World"
         },
         {
-          "id": "8bc7d311459023e1",
-          "headline": "Bohemian Bakery opens fifth store, two more on the horizon",
-          "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon",
-          "source": "The Press",
-          "category": "World"
-        },
-        {
-          "id": "714005524145ee7b",
-          "headline": "Downer to build Cambridge to Piarere Expressway extension",
-          "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
-          "source": "Waikato Times",
-          "category": "World"
-        },
-        {
-          "id": "775d2bbf0945bfaf",
-          "headline": "The Christmas house display with lasers so powerful they needed CAA approval",
-          "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval",
-          "source": "Stuff",
-          "category": "World"
-        },
-        {
-          "id": "9bb1b30958726403",
-          "headline": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
-          "source": "Dominica News Online",
-          "category": "World"
-        },
-        {
-          "id": "012bbb8e4f7cd6ac",
-          "headline": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
-          "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west",
-          "source": "3News",
-          "category": "World"
-        },
-        {
-          "id": "ace59cf1d65e6834",
-          "headline": "Lilly’s Foundayo secures EC approval in weight management, T2D",
-          "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d",
-          "source": "Pharmaceutical Technology",
-          "category": "World"
-        },
-        {
-          "id": "80b247e8e61eaa98",
-          "headline": "Delhivery opens 4,580 centres across India for walk-in bookings",
-          "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
-          "source": "YourStory",
-          "category": "World"
-        },
-        {
-          "id": "a886c5f0e8d31bdf",
-          "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
-          "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
-          "source": "BBC News",
+          "id": "18d6c6ac1ff6066b",
+          "headline": "CMAT scores her first UK No. 1 single",
+          "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single",
+          "source": "RTÉ",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-18T14:33:17.314506+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "The first story comes from Scotland, where a rewilding charity hopes to create one of the UK's largest wildlife reserves in the Highlands after being given "
-          },
-          {
-            "text": "land valued at £40m",
-            "id": "6a1fb3c0201bdce2",
-            "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
-          },
-          {
-            "text": " by a billionaire financier."
-          }
-        ],
-        "ids": [
-          "6a1fb3c0201bdce2"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Next, a green bank is doubling down on "
-          },
-          {
-            "text": "solar, wind and battery investment",
-            "id": "f554f5326bcab855",
-            "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built"
-          },
-          {
-            "text": " to get projects built."
-          }
-        ],
-        "ids": [
-          "f554f5326bcab855"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Third, the US Forest Service has bought a vast Lake Tahoe plot in what is described as a "
-          },
-          {
-            "text": "landmark conservation deal",
-            "id": "a4268686f9d3a6d3",
-            "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "a4268686f9d3a6d3"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "There is good news for young innovators too, as "
-          },
-          {
-            "text": "Narayanpet school students win first prize",
-            "id": "f37dbb0631afd582",
-            "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge"
-          },
-          {
-            "text": " at the Telangana Future Innovation Challenge."
-          }
-        ],
-        "ids": [
-          "f37dbb0631afd582"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "On stage, a "
-          },
-          {
-            "text": "This Country star takes on his first theatre role",
-            "id": "2066930d59c67ebf",
-            "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "2066930d59c67ebf"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Elsewhere, the "
-          },
-          {
-            "text": "first stage of the Waitara walkway has opened",
-            "id": "5c7d07b17507c490",
-            "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "5c7d07b17507c490"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "PMC has cleared a "
-          },
-          {
-            "text": "glass bridge to the Sarasbaug temple",
-            "id": "c8223fd443d0930b",
-            "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html"
-          },
-          {
-            "text": ", at a cost of ₹8.94 crore."
-          }
-        ],
-        "ids": [
-          "c8223fd443d0930b"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Bohemian Bakery has "
-          },
-          {
-            "text": "opened its fifth store",
-            "id": "8bc7d311459023e1",
-            "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon"
-          },
-          {
-            "text": ", with two more on the horizon."
-          }
-        ],
-        "ids": [
-          "8bc7d311459023e1"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Downer is "
-          },
-          {
-            "text": "to build the Cambridge to Piarere Expressway extension",
-            "id": "714005524145ee7b",
-            "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "714005524145ee7b"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "For a festive touch, one "
-          },
-          {
-            "text": "Christmas house display uses lasers so powerful",
-            "id": "775d2bbf0945bfaf",
-            "url": "https://www.stuff.co.nz/nz-news/361072168/christmas-house-display-lasers-so-powerful-they-needed-caa-approval"
-          },
-          {
-            "text": " that they needed CAA approval."
-          }
-        ],
-        "ids": [
-          "775d2bbf0945bfaf"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Caribbean authors have new openings too, as "
-          },
-          {
-            "text": "World Caribbean books opens global publishing opportunities",
-            "id": "9bb1b30958726403",
-            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors"
-          },
-          {
-            "text": " for them."
-          }
-        ],
-        "ids": [
-          "9bb1b30958726403"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "TCDA has "
-          },
-          {
-            "text": "opened a Wa office",
-            "id": "012bbb8e4f7cd6ac",
-            "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west"
-          },
-          {
-            "text": " and recruited 13 Upper West indigenes to drive tree crop development."
-          }
-        ],
-        "ids": [
-          "012bbb8e4f7cd6ac"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Lilly's Foundayo has "
-          },
-          {
-            "text": "secured EC approval",
-            "id": "ace59cf1d65e6834",
-            "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d"
-          },
-          {
-            "text": " in weight management and T2D."
-          }
-        ],
-        "ids": [
-          "ace59cf1d65e6834"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Delhivery has "
-          },
-          {
-            "text": "opened 4,580 centres across India for walk-in bookings",
-            "id": "80b247e8e61eaa98",
-            "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-"
-          },
-          {
-            "text": "."
-          }
-        ],
-        "ids": [
-          "80b247e8e61eaa98"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Finally, there is a lovely surprise for a charity shop: a "
-          },
-          {
-            "text": "rare 300-year-old book donated to Oxfam",
-            "id": "a886c5f0e8d31bdf",
-            "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go"
-          },
-          {
-            "text": " in a mouldy box has sold for £8,000."
-          }
-        ],
-        "ids": [
-          "a886c5f0e8d31bdf"
-        ]
-      }
-    ],
-    "words": 250
-  }
+  "latest_release": "2026-12-19T10:32:01.596602+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }

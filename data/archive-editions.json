@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:15:06.870985+00:00",
+  "generated_at": "2026-12-19T10:32:48.383154+00:00",
   "days": 30,
   "editions": [
     {
@@ -110,6 +110,26 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "f04864c6027fa623",
+          "headline": "the MAAK builds library in cape town where young learners can see their ideas take shape",
+          "link": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
+          "category": "Community",
+          "published_at": "2026-12-16T09:35+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "designboom",
+              "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school",
+              "published_at": "2026-12-16T09:35+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T15:42:22.915272+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "e7512caaee7a94c0",
           "headline": "Etavopivat reduces pain crises and improves hemoglobin in people with sickle cell disease",
