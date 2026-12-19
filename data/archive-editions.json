@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:33:59.538504+00:00",
+  "generated_at": "2026-12-19T19:43:33.066066+00:00",
   "days": 30,
   "editions": [
     {
@@ -166,6 +166,26 @@
             }
           ],
           "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "5c5912b7bf476158",
+          "headline": "2 High School Seniors Receive a Hollywood Welcome to the Orange Family",
+          "link": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
+          "category": "Community",
+          "published_at": "2026-12-16T17:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Syracuse University News",
+              "url": "https://news.syr.edu/2026/12/16/2-high-school-seniors-receive-a-hollywood-welcome-to-the-orange-family",
+              "published_at": "2026-12-16T17:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T08:35:12.258646+00:00",
           "edition": "2026-12-17",
           "new_today": false,
           "archived": true
@@ -416,6 +436,46 @@
             }
           ],
           "released_at": "2026-12-16T14:32:40.359435+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "aef04312e61f1c4c",
+          "headline": "US approves a blood test that spots early signs of cancers",
+          "link": "https://medicalxpress.com/news/2026-12-blood-early-cancers.html",
+          "category": "Health",
+          "published_at": "2026-12-15T14:41-05:00",
+          "summary": "",
+          "source_count": 5,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-blood-early-cancers.html",
+              "published_at": "2026-12-15T14:41-05:00"
+            },
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/sci-tech/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/article71822857.ece",
+              "published_at": "2026-12-16T18:33+05:30"
+            },
+            {
+              "name": "WBUR",
+              "url": "https://www.wbur.org/hereandnow/2026/12/16/multiple-cancers-blood-test",
+              "published_at": "2026-12-16T12:07-05:00"
+            },
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/us-clears-multi-cancer-blood-test",
+              "published_at": "2026-12-16T06:20+05:30"
+            },
+            {
+              "name": "Interesting Engineering",
+              "url": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test",
+              "published_at": "2026-12-15T22:56+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
           "edition": "2026-12-16",
           "new_today": false,
           "archived": true
