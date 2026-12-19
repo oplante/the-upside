@@ -304,10 +304,10 @@
       "written": true
     }
   ],
-  "is_today": true,
-  "total": 25,
+  "is_today": false,
+  "total": 23,
   "shown": 15,
-  "opening": "Today's edition has 15 things.",
+  "opening": "The Friday 18 December edition has 15 things.",
   "themes": [
     {
       "id": "nature-climate",

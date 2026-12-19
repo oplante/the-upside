@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:12:03.109933+00:00",
+  "generated_at": "2026-12-19T00:45:04.857805+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 76, held for review 367, rejected 890. Carried 262 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 24. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 72, held for review 361, rejected 899. Carried 258 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T08:31:17.888989+00:00",
       "edition": "2026-12-18"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T11:30:00.614486+00:00",
       "edition": "2026-12-18"
     },
@@ -95,7 +95,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T08:31:17.888989+00:00",
       "edition": "2026-12-18"
     },
@@ -124,7 +124,7 @@
         "label": "land gift paves way for vast"
       },
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T11:30:00.614486+00:00",
       "edition": "2026-12-18"
     },
@@ -150,7 +150,7 @@
       "link": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T11:30:00.614486+00:00",
       "edition": "2026-12-18"
     },
@@ -176,7 +176,7 @@
       "link": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T14:33:17.314506+00:00",
       "edition": "2026-12-18"
     },
@@ -202,7 +202,7 @@
       "link": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-18T08:31:17.888989+00:00",
       "edition": "2026-12-18"
     },
@@ -1070,115 +1070,6 @@
       "edition": "2026-12-16"
     },
     {
-      "id": "f59987852a9e47a4",
-      "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
-          "published_at": "2026-12-16T00:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T00:01+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-16T08:35:40.790457+00:00",
-      "edition": "2026-12-16"
-    },
-    {
-      "id": "73981725c95bcfb7",
-      "headline": "'Very ecstatic when I opened it': sleepless nights turn to joy as HSC results roll in",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Northern Daily Leader",
-          "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
-          "published_at": "2026-12-16T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opened; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-16T08:35:40.790457+00:00",
-      "edition": "2026-12-16"
-    },
-    {
-      "id": "a06e18fd73d081ea",
-      "headline": "New \u201cSuper\u201d Nature Reserve opens in \u2018Bunyan\u2019s Backyard\u2019",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
-          "published_at": "2026-12-16T00:00+00:00"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx13nqd1yeo",
-          "published_at": "2026-12-16T06:07+00:00"
-        }
-      ],
-      "source_count": 2,
-      "published_at": "2026-12-16T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-16T08:35:40.790457+00:00",
-      "edition": "2026-12-16"
-    },
-    {
-      "id": "e85a4935874ecaa0",
-      "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
-          "published_at": "2026-12-16T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-16T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T08:31:17.888989+00:00",
-      "edition": "2026-12-18"
-    },
-    {
       "id": "97b3e141e21ca174",
       "headline": "Phase 3 trial demonstrates elranatamab's benefits in relapsed multiple myeloma",
       "summary": "",
@@ -1202,68 +1093,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-16T18:25:46.694870+00:00",
-      "edition": "2026-12-16"
-    },
-    {
-      "id": "bc5ada5f78dac0c9",
-      "headline": "DMEGC launches anti-glare solar panel for utility-scale projects",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "pv magazine Australia",
-          "url": "https://www.pv-magazine-australia.com/2026/12/16/dmegc-launches-anti-glare-solar-panel-for-utility-scale-projects",
-          "published_at": "2026-12-15T22:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-15T22:19+00:00",
-      "positivity_score": 42,
-      "positivity_reason": "positive cues: launches, solar; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.pv-magazine-australia.com/2026/12/16/dmegc-launches-anti-glare-solar-panel-for-utility-scale-projects",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T14:33:17.314506+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "da2375ceff1e17f2",
-      "headline": "Philanthropist MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-          "published_at": "2026-12-15T21:49:30+00:00"
-        },
-        {
-          "name": "Texas Tribune",
-          "url": "https://feeds.texastribune.org/link/16799/17571376/texas-food-banks-mackenzie-scott-donation",
-          "published_at": "2026-12-16T22:23+00:00"
-        },
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-          "published_at": "2026-12-16T16:05:41+00:00"
-        }
-      ],
-      "source_count": 3,
-      "published_at": "2026-12-15T21:49:30+00:00",
-      "positivity_score": 60,
-      "positivity_reason": "positive cues: donation; stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.pbs.org/newshour/nation/philanthropist-mackenzie-scott-donates-1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-16T08:35:40.790457+00:00",
       "edition": "2026-12-16"
     }
   ],
