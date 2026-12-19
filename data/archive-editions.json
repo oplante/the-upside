@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-19T16:02:56.894063+00:00",
+  "generated_at": "2026-12-19T16:30:46.801506+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "682729fbbf8249fe",
+          "headline": "Broad industry alliance unveils open-source software for smart vehicles",
+          "link": "https://www.electrive.com/2026/12/16/broad-industry-alliance-unveils-open-source-software-for-smart-vehicles",
+          "category": "Tech",
+          "published_at": "2026-12-16T15:23+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "electrive.com",
+              "url": "https://www.electrive.com/2026/12/16/broad-industry-alliance-unveils-open-source-software-for-smart-vehicles",
+              "published_at": "2026-12-16T15:23+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "eef93af3272e9177",
           "headline": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation",
