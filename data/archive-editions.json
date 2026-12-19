@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-19T00:45:00.536235+00:00",
+  "generated_at": "2026-12-19T06:28:33.832681+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "e85a4935874ecaa0",
+          "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
+          "link": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+          "category": "World",
+          "published_at": "2026-12-16T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/new-active-travel-route-opens-as-part-of-wider-linking-up-of-severnside-communities",
+              "published_at": "2026-12-16T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "bc5ada5f78dac0c9",
+          "headline": "DMEGC launches anti-glare solar panel for utility-scale projects",
+          "link": "https://www.pv-magazine-australia.com/2026/12/16/dmegc-launches-anti-glare-solar-panel-for-utility-scale-projects",
+          "category": "World",
+          "published_at": "2026-12-15T22:19+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "pv magazine Australia",
+              "url": "https://www.pv-magazine-australia.com/2026/12/16/dmegc-launches-anti-glare-solar-panel-for-utility-scale-projects",
+              "published_at": "2026-12-15T22:19+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "dd275167aff93649",
           "headline": "MBA Student-Athlete Builds Business to Make Sports More Affordable",
@@ -75,6 +115,46 @@
     {
       "key": "2026-12-16",
       "stories": [
+        {
+          "id": "f59987852a9e47a4",
+          "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
+          "link": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+          "category": "World",
+          "published_at": "2026-12-16T00:01+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "GOV.UK",
+              "url": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
+              "published_at": "2026-12-16T00:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "73981725c95bcfb7",
+          "headline": "'Very ecstatic when I opened it': sleepless nights turn to joy as HSC results roll in",
+          "link": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
+          "category": "World",
+          "published_at": "2026-12-16T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Northern Daily Leader",
+              "url": "https://www.northerndailyleader.com.au/story/9410381/2026-hsc-results-oxley-high-students-celebrate-their-marks?src=rss",
+              "published_at": "2026-12-16T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "99c8d552f87699a3",
           "headline": "Short course of targeted therapy clears visible cancer in 74% of patients with marginal zone lymphoma",
