@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:34:06.469932+00:00",
+  "generated_at": "2026-12-19T08:28:01.144853+00:00",
   "days": 30,
   "editions": [
     {
@@ -748,26 +748,6 @@
               "name": "RNZ News",
               "url": "https://www.rnz.co.nz/news/health/3195608/expanded-north-shore-respite-house-re-opens-after-repair-delays",
               "published_at": "2026-12-14T08:08+13:00"
-            }
-          ],
-          "released_at": "2026-12-14T08:31:23.009238+00:00",
-          "edition": "2026-12-14",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "13ae4ffb723b410d",
-          "headline": "Toddler's first Christmas off palliative care",
-          "link": "https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo",
-          "category": "World",
-          "published_at": "2026-12-14T06:04+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "BBC Shropshire",
-              "url": "https://www.bbc.co.uk/news/articles/c5n4erkkkxvxo",
-              "published_at": "2026-12-14T06:04+00:00"
             }
           ],
           "released_at": "2026-12-14T08:31:23.009238+00:00",
