@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-19T06:28:33.832681+00:00",
+  "generated_at": "2026-12-19T07:34:06.469932+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "eef93af3272e9177",
+          "headline": "Two-kilometer stretch of Ho Chi Minh City's Tham Luong Canal transformed after renovation",
+          "link": "https://e.vnexpress.net/news/news/two-kilometer-stretch-of-ho-chi-minh-city-s-tham-luong-canal-transformed-after-renovation-5156459.html",
+          "category": "World",
+          "published_at": "2026-12-16T10:00+07:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "VnExpress International",
+              "url": "https://e.vnexpress.net/news/news/two-kilometer-stretch-of-ho-chi-minh-city-s-tham-luong-canal-transformed-after-renovation-5156459.html",
+              "published_at": "2026-12-16T10:00+07:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "1d2daf67d14653cd",
+          "headline": "The Big Toy Swap: The rise of the the second-hand Christmas present",
+          "link": "https://www.bigissue.com/news/social-justice/the-big-toy-swap-second-hand-christmas-presents",
+          "category": "World",
+          "published_at": "2026-12-16T06:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Big Issue",
+              "url": "https://www.bigissue.com/news/social-justice/the-big-toy-swap-second-hand-christmas-presents",
+              "published_at": "2026-12-16T06:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "e85a4935874ecaa0",
           "headline": "New active travel route opens as part of wider linking up of 'Severnside' communities",
@@ -116,6 +156,66 @@
       "key": "2026-12-16",
       "stories": [
         {
+          "id": "55189e9563dc7f2e",
+          "headline": "India launches home-grown antibiotic against drug-resistant superbugs",
+          "link": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms",
+          "category": "Health",
+          "published_at": "2026-12-16T07:50+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/city/mumbai/india-launches-home-grown-antibiotic-against-drug-resistant-superbugs/articleshow/136775657.cms",
+              "published_at": "2026-12-16T07:50+05:30"
+            }
+          ],
+          "released_at": "2026-12-16T11:30:00.940894+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "1a7f73a2e6c0c598",
+          "headline": "Ready, set, race: Central Hamilton’s first playground opens at Hinemoa Park",
+          "link": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park",
+          "category": "World",
+          "published_at": "2026-12-16T03:42+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Waikato Times",
+              "url": "https://www.waikatotimes.co.nz/nz-news/361135945/ready-set-race-central-hamiltons-first-playground-opens-hinemoa-park",
+              "published_at": "2026-12-16T03:42+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T11:30:00.940894+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "5bb1d3742ad0b16e",
+          "headline": "KEPCO opens Korea's first plant to turn agricultural waste into biogas",
+          "link": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas",
+          "category": "World",
+          "published_at": "2026-12-16T03:24+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/companies/20261216/kepco-opens-koreas-first-plant-to-turn-agricultural-waste-into-biogas",
+              "published_at": "2026-12-16T03:24+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T11:30:00.940894+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
           "id": "f59987852a9e47a4",
           "headline": "Norfolk path completed as final 37-mile stretch opens for walkers",
           "link": "https://www.gov.uk/government/news/norfolk-path-completed-as-final-37-mile-stretch-opens-for-walkers",
@@ -151,6 +251,51 @@
             }
           ],
           "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "a06e18fd73d081ea",
+          "headline": "New “Super” Nature Reserve opens in ‘Bunyan’s Backyard’",
+          "link": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+          "category": "World",
+          "published_at": "2026-12-16T00:00+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "GOV.UK",
+              "url": "https://www.gov.uk/government/news/new-super-nature-reserve-opens-in-bunyans-backyard",
+              "published_at": "2026-12-16T00:00+00:00"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmdx13nqd1yeo",
+              "published_at": "2026-12-16T06:07+00:00"
+            }
+          ],
+          "released_at": "2026-12-16T08:35:40.790457+00:00",
+          "edition": "2026-12-16",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "97b3e141e21ca174",
+          "headline": "Phase 3 trial demonstrates elranatamab's benefits in relapsed multiple myeloma",
+          "link": "https://www.news-medical.net/news/20261215/Phase-3-trial-demonstrates-elranatamabs-benefits-in-relapsed-multiple-myeloma.aspx",
+          "category": "World",
+          "published_at": "2026-12-15T23:48-05:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "News-Medical",
+              "url": "https://www.news-medical.net/news/20261215/Phase-3-trial-demonstrates-elranatamabs-benefits-in-relapsed-multiple-myeloma.aspx",
+              "published_at": "2026-12-15T23:48-05:00"
+            }
+          ],
+          "released_at": "2026-12-16T18:25:46.694870+00:00",
           "edition": "2026-12-16",
           "new_today": false,
           "archived": true
