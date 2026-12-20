@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:43:04.181357+00:00",
+  "generated_at": "2026-12-20T18:24:33.241322+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "012bbb8e4f7cd6ac",
+          "headline": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
+          "link": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west",
+          "category": "World",
+          "published_at": "2026-12-17T17:18+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "3News",
+              "url": "https://3news.com/business/agribusiness/tcda-opens-wa-office-recruits-13-upper-west",
+              "published_at": "2026-12-17T17:18+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f37dbb0631afd582",
           "headline": "Narayanpet school students win first prize at Telangana Future Innovation Challenge",
