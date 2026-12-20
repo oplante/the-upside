@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:00:48.566638+00:00",
+  "generated_at": "2026-12-20T16:30:48.128361+00:00",
   "days": 30,
   "editions": [
     {
@@ -46,6 +46,26 @@
             }
           ],
           "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "ace59cf1d65e6834",
+          "headline": "Lilly’s Foundayo secures EC approval in weight management, T2D",
+          "link": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d",
+          "category": "World",
+          "published_at": "2026-12-17T15:59+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Pharmaceutical Technology",
+              "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d",
+              "published_at": "2026-12-17T15:59+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
           "edition": "2026-12-18",
           "new_today": false,
           "archived": true
