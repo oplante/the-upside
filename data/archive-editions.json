@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-20T06:05:08.476915+00:00",
+  "generated_at": "2026-12-20T06:36:22.995216+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "e2251980b40f5ce7",
+          "headline": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
+          "link": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
+          "category": "World",
+          "published_at": "2026-12-17T06:34+03:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nile Post",
+              "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
+              "published_at": "2026-12-17T06:34+03:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "71f66e3d2600d4de",
           "headline": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
