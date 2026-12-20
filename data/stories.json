@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T20:18:44.793177+00:00",
+  "generated_at": "2026-12-20T20:30:51.883376+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1055 headlines. Accepted 62, held for review 266, rejected 875. Carried 150 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 61, held for review 264, rejected 895. Carried 142 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -740,32 +740,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-18T08:31:17.888989+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "9bb1b30958726403",
-      "headline": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Dominica News Online",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
-          "published_at": "2026-12-17T20:29+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T20:29+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T14:33:17.314506+00:00",
       "edition": "2026-12-18"
     }
   ],
