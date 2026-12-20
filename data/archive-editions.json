@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-19T23:30:47.229184+00:00",
+  "generated_at": "2026-12-20T00:46:48.215377+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "71f66e3d2600d4de",
+          "headline": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
+          "link": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
+          "category": "Environment",
+          "published_at": "2026-12-17T05:55+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
+              "published_at": "2026-12-17T05:55+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "20132677c5cbf492",
           "headline": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
@@ -3412,211 +3432,6 @@
           ],
           "released_at": "2026-11-20T16:00:43.091544+00:00",
           "edition": "2026-11-20",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-19",
-      "stories": [
-        {
-          "id": "9d6618883cc6de09",
-          "headline": "A rare disease reveals a hidden flaw in the immune system",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261117035052.htm",
-          "category": "Health",
-          "published_at": "2026-11-18T12:33:09+00:00",
-          "summary": "Scientists have discovered that a rare, potentially life-threatening inflammatory disorder is driven by malfunctioning immune cells, overturning three decades of scientific understanding.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "ScienceDaily Health",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261117035052.htm",
-              "published_at": "2026-11-18T12:33:09+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "6979d2ddf2d3a8e8",
-          "headline": "NASA pushes Mars helicopter blades beyond the speed of sound",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm",
-          "category": "Tech",
-          "published_at": "2026-11-18T03:16:19+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "ScienceDaily Technology",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm",
-              "published_at": "2026-11-18T03:16:19+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "b25fb6207b2fcdd4",
-          "headline": "US homelessness decline hits its steepest one-year drop in a decade",
-          "link": "https://www.optimistdaily.com/2026/11/us-homelessness-decline-hits-its-steepest-one-year-drop-in-a-decade/",
-          "category": "Community",
-          "published_at": "2026-11-18T00:00:36+00:00",
-          "summary": "Homelessness in the United States fell by more than six percent in 2025, the steepest one-year homelessness decline in more than a decade, which works out to roughly 49,000 fewer people without housing.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Optimist Daily",
-              "url": "https://www.optimistdaily.com/2026/11/us-homelessness-decline-hits-its-steepest-one-year-drop-in-a-decade/",
-              "published_at": "2026-11-18T00:00:36+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "5586bcb08d8cacee",
-          "headline": "New Asian flying frog species identified in Indonesia",
-          "link": "https://phys.org/news/2026-11-asian-flying-frog-species-indonesia.html",
-          "category": "Science",
-          "published_at": "2026-11-17T22:20:06+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Phys.org",
-              "url": "https://phys.org/news/2026-11-asian-flying-frog-species-indonesia.html",
-              "published_at": "2026-11-17T22:20:06+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "c4c10536bcd90cba",
-          "headline": "NASA Space Apps Challenge Breaks Global Hackathon Records",
-          "link": "https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/",
-          "category": "Science",
-          "published_at": "2026-11-17T21:50:34+00:00",
-          "summary": "On Nov. 14 and 15, NASA held the annual Space Apps Challenge with a record-breaking 181,835 registered participants taking part in 593 events around the world.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://science.nasa.gov/open-science/nasa-space-apps-challenge-breaks-global-hackathon-records/",
-              "published_at": "2026-11-17T21:50:34+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "4ddf00a5da654553",
-          "headline": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-          "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-          "category": "Community",
-          "published_at": "2026-11-17T19:30:43+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Good News Network",
-              "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-              "published_at": "2026-11-17T19:30:43+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "7f2c29e713411b27",
-          "headline": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
-          "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-          "category": "Business",
-          "published_at": "2026-11-17T15:55:24+00:00",
-          "summary": "Warren Buffett marked another Thanksgiving by converting thousands of Berkshire Hathaway shares into a charitable donation valued at about $5.5 billion.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Good News Network",
-              "url": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-              "published_at": "2026-11-17T15:55:24+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "700a11c5bdb247ce",
-          "headline": "Cameras Capture First Animal To Use World’s Largest Wildlife Crossing, Which Stretches Over 10 Freeway Lanes and Cost $114 Million",
-          "link": "https://notallnewsisbad.com/cameras-capture-first-animal-to-use-worlds-largest-wildlife-crossing-which-stretches-over-10-freeway-lanes-and-cost-114-million/",
-          "category": "Environment",
-          "published_at": "2026-11-17T15:00:11+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Not All News Is Bad",
-              "url": "https://notallnewsisbad.com/cameras-capture-first-animal-to-use-worlds-largest-wildlife-crossing-which-stretches-over-10-freeway-lanes-and-cost-114-million/",
-              "published_at": "2026-11-17T15:00:11+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "a04d403a74ac7e0f",
-          "headline": "Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates",
-          "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-          "category": "Community",
-          "published_at": "2026-11-17T14:00:28+00:00",
-          "summary": "The largest fleet of electric school buses in New York State is up and running in a South Bronx neighborhood where childhood asthma rates are more than twice the national average.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Good News Network",
-              "url": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-              "published_at": "2026-11-17T14:00:28+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "ae0bc23dc1726acb",
-          "headline": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
-          "link": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
-          "category": "Community",
-          "published_at": "2026-11-17T12:30:18+00:00",
-          "summary": "From a waterfall of fog to almighty storms and sunrises, the winners of the 2026 Weather Photographer of the Year competition have been announced.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Good News Network",
-              "url": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
-              "published_at": "2026-11-17T12:30:18+00:00"
-            }
-          ],
-          "released_at": "2026-11-19T14:41:26.547502+00:00",
-          "edition": "2026-11-19",
           "new_today": false,
           "archived": true
         }

@@ -140,10 +140,10 @@
       "written": true
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 9,
   "shown": 9,
-  "opening": "Today's edition has nine things.",
+  "opening": "The Saturday 19 December edition has nine things.",
   "themes": [
     {
       "id": "science-health",

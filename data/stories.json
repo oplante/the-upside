@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T23:30:51.216996+00:00",
+  "generated_at": "2026-12-20T00:46:52.289714+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 66, held for review 301, rejected 901. Carried 190 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 65, held for review 297, rejected 901. Carried 184 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-19T10:32:01.596602+00:00",
       "edition": "2026-12-19"
     },
@@ -562,14 +562,9 @@
           "name": "Telangana Today",
           "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
           "published_at": "2026-12-17T16:25+05:30"
-        },
-        {
-          "name": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/education/news/meet-anil-and-sadhanand-the-telangana-government-school-students-whose-road-safety-innovation-beat-15327-entries-to-win-first-prize-at-hyderabads-t-hub/articleshow/136842672.cms",
-          "published_at": "2026-12-17T00:00+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "published_at": "2026-12-17T16:25+05:30",
       "positivity_score": 36,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
@@ -792,32 +787,6 @@
       "edition": "2026-12-18"
     },
     {
-      "id": "b254e48bf2778dab",
-      "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Canberra Times",
-          "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
-          "published_at": "2026-12-17T10:36+11:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T10:36+11:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T15:42:22.915272+00:00",
-      "edition": "2026-12-17"
-    },
-    {
       "id": "a886c5f0e8d31bdf",
       "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for \u00a38,000",
       "summary": "",
@@ -927,32 +896,6 @@
       "edition": "2026-12-18"
     },
     {
-      "id": "71f66e3d2600d4de",
-      "headline": "Conservationists use imitation beaver dams to restore Rio Grande basin, replenish 5 billion gallons",
-      "summary": "",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
-          "published_at": "2026-12-17T05:55+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T05:55+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "edition": "2026-12-18"
-    },
-    {
       "id": "1a629739e96caf7a",
       "headline": "14 of 55 Mehrauli structures restored as LG orders work on Rani Ka Talab, Nizamuddin and more",
       "summary": "",
@@ -1006,9 +949,9 @@
     }
   ],
   "archive": {
-    "editions": 26,
-    "stories": 170,
+    "editions": 25,
+    "stories": 161,
     "newest": "2026-12-18",
-    "oldest": "2026-11-19"
+    "oldest": "2026-11-20"
   }
 }
