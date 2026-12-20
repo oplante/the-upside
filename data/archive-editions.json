@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:09:32.201347+00:00",
+  "generated_at": "2026-12-20T15:51:43.782707+00:00",
   "days": 30,
   "editions": [
     {
@@ -380,6 +380,26 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "cb19d3a4d16300d9",
+          "headline": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+          "link": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "category": "Community",
+          "published_at": "2026-12-17T15:22:24+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+              "published_at": "2026-12-17T15:22:24+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T17:38:24.931034+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c30e2a7b1a7f1e24",
           "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
