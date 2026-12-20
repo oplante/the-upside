@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:46:48.215377+00:00",
+  "generated_at": "2026-12-20T06:05:08.476915+00:00",
   "days": 30,
   "editions": [
     {
@@ -18,6 +18,26 @@
               "name": "The Times of India",
               "url": "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
               "published_at": "2026-12-17T05:55+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "1a629739e96caf7a",
+          "headline": "14 of 55 Mehrauli structures restored as LG orders work on Rani Ka Talab, Nizamuddin and more",
+          "link": "https://indianexpress.com/article/cities/delhi/mehrauli-archaeological-park-14-heritage-structures-conservation-complete-11009324",
+          "category": "World",
+          "published_at": "2026-12-17T04:37+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/cities/delhi/mehrauli-archaeological-park-14-heritage-structures-conservation-complete-11009324",
+              "published_at": "2026-12-17T04:37+00:00"
             }
           ],
           "released_at": "2026-12-18T11:30:00.614486+00:00",
@@ -170,6 +190,46 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "b254e48bf2778dab",
+          "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
+          "link": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
+          "category": "World",
+          "published_at": "2026-12-17T10:36+11:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Canberra Times",
+              "url": "https://www.canberratimes.com.au/story/9407854/cameron-myers-runs-fastest-3000m-ever-on-australian-soil?src=rss",
+              "published_at": "2026-12-17T10:36+11:00"
+            }
+          ],
+          "released_at": "2026-12-17T15:42:22.915272+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "3819ecf8e627e1bc",
+          "headline": "‘Dogs Should Live Fuller Lives’: An Injured Puppy Inspired This Engineer To Build Affordable Dog Wheelchairs",
+          "link": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+          "category": "Community",
+          "published_at": "2026-12-17T03:25:48+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
+              "published_at": "2026-12-17T03:25:48+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "1d703d666fc865a6",
           "headline": "Study shows that livestock grazing can go hand in hand with natural tree colonization",

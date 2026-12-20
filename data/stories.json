@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T00:46:52.289714+00:00",
+  "generated_at": "2026-12-20T06:05:12.446618+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 65, held for review 297, rejected 901. Carried 184 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 64, held for review 294, rejected 898. Carried 176 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 26. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -868,89 +868,11 @@
       "new_today": false,
       "released_at": "2026-12-18T11:30:00.614486+00:00",
       "edition": "2026-12-18"
-    },
-    {
-      "id": "e2251980b40f5ce7",
-      "headline": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nile Post",
-          "url": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
-          "published_at": "2026-12-17T06:34+03:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T06:34+03:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nilepost.co.ug/news/395332/justice-nakintu-wins-inaugural-judicial-excellence-award-in-greater-masaka",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "1a629739e96caf7a",
-      "headline": "14 of 55 Mehrauli structures restored as LG orders work on Rani Ka Talab, Nizamuddin and more",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Indian Express",
-          "url": "https://indianexpress.com/article/cities/delhi/mehrauli-archaeological-park-14-heritage-structures-conservation-complete-11009324",
-          "published_at": "2026-12-17T04:37+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T04:37+00:00",
-      "positivity_score": 54,
-      "positivity_reason": "positive cues: restored; improvement framing of a grim topic; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://indianexpress.com/article/cities/delhi/mehrauli-archaeological-park-14-heritage-structures-conservation-complete-11009324",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T11:30:00.614486+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "3819ecf8e627e1bc",
-      "headline": "\u2018Dogs Should Live Fuller Lives\u2019: An Injured Puppy Inspired This Engineer To Build Affordable Dog Wheelchairs",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
-          "published_at": "2026-12-17T03:25:48+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T03:25:48+00:00",
-      "positivity_score": 55,
-      "positivity_reason": "solutions-focused source; positive cues: affordable, survived; improvement framing of a grim topic; headline-only card",
-      "why_good": "In 2021, Chinmaya Kumar was just a passer-by when he stopped to help a dog named Peepee cross the road.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-17T11:30:01.341662+00:00",
-      "edition": "2026-12-17"
     }
   ],
   "archive": {
     "editions": 25,
-    "stories": 161,
+    "stories": 164,
     "newest": "2026-12-18",
     "oldest": "2026-11-20"
   }
