@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:30:48.017510+00:00",
+  "generated_at": "2026-12-20T22:50:06.910605+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,46 @@
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "83ee8e54a9c62620",
+          "headline": "Research demonstrates scalable model for earlier detection of bladder cancer",
+          "link": "https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html",
+          "category": "Health",
+          "published_at": "2026-12-17T22:20:05+00:00",
+          "summary": "Researchers from Kaiser Permanente in Southern California have shown success in shortening the timeline for bladder cancer diagnoses.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-scalable-earlier-bladder-cancer.html",
+              "published_at": "2026-12-17T22:20:05+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "9bb1b30958726403",
+          "headline": "World Caribbean books opens global publishing opportunities for Caribbean Authors",
+          "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
+          "category": "World",
+          "published_at": "2026-12-17T20:29+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Dominica News Online",
+              "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/world-caribbean-books-opens-global-publishing-opportunities-for-caribbean-authors",
+              "published_at": "2026-12-17T20:29+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "012bbb8e4f7cd6ac",
           "headline": "TCDA opens Wa office, recruits 13 Upper West indigenes to drive tree crop development",
