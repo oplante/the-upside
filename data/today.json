@@ -1,194 +1,215 @@
 {
-  "edition": "2026-12-19",
-  "edition_label": "Saturday 19 December",
+  "edition": "2026-12-20",
+  "edition_label": "Sunday 20 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "c3fa50e5c7667a65",
-        "3c3e9195b27dd9df"
+        "f580e91844d0a29f"
       ],
       "segments": [
         {
-          "text": "Good news often takes its time, and Saturday brings two reminders of what steady attention to the natural world can produce. In Costa Rica's tropical forests, "
+          "text": "The first story comes from BBC News: "
         },
         {
-          "text": "four decades of fieldwork",
-          "id": "c3fa50e5c7667a65",
-          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
+          "text": "Former patient donates Christmas gifts to service",
+          "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko"
         },
         {
-          "text": " at the Área de Conservación Guanacaste have turned up 79 species of parasitoid fly previously unknown to science. According to Phys.org, the study nearly doubles the number of known species worldwide in the genus Lespesia, a quiet payoff for sticking with one corner of forest across generations of researchers. Half a world away, The Better India reports that tribal women in Odisha's Debrigarh are "
-        },
-        {
-          "text": "turning wildlife tourism into a source of livelihood",
-          "id": "3c3e9195b27dd9df",
-          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445"
-        },
-        {
-          "text": " beside the Hirakud wetland. Winter brings more than 110 migratory bird species to the wetland, where a 2-km birding trail was opened during Wildlife Week 2025, giving local residents a durable stake in the habitat around them."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "a5f225172831ece7",
-        "a0db397d3fbcd321"
+        "98884d6e95e208f3"
       ],
       "segments": [
         {
-          "text": "Patient work is also paying off in medicine, where two updates point to longer-lasting options for patients. Medical Xpress reports on results published in JAMA Ophthalmology showing that patients with inherited vision loss have "
+          "text": "Next comes Bailiwick Express: "
         },
         {
-          "text": "retained a 100-fold gain in light sensitivity",
-          "id": "a5f225172831ece7",
-          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
+          "text": "Catholic school kids raise money to give 10,000 people clean water for lent",
+          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent"
         },
         {
-          "text": " 3 years after gene therapy. Holding onto a gain of that size over multiple years is the sort of follow-up data clinicians look for once an initial trial wraps up, because durability is often the hardest question in genetic medicine. Elsewhere in health, Pharmaceutical Technology notes that Novo's next-gen obesity drug "
-        },
-        {
-          "text": "Glemway has gained FDA approval",
-          "id": "a0db397d3fbcd321",
-          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
-        },
-        {
-          "text": ", adding another approved option in obesity care to a rapidly expanding field."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 3,
       "story_ids": [
-        "3c7d691f2be2cb04",
-        "6ddd4f7ebe53985d"
+        "d91e676e84c81475"
       ],
       "segments": [
         {
-          "text": "Quiet progress on the foundations of daily life rarely grabs the front pages, yet it tends to matter for decades once it is in place. In energy, pv magazine reports that the "
+          "text": "Then there is pv magazine Australia: "
         },
         {
-          "text": "France-Ireland electricity interconnector",
-          "id": "3c7d691f2be2cb04",
-          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action"
+          "text": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
+          "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs"
         },
         {
-          "text": " has retained its late 2028 delivery target after EU grant action, keeping a major cross-border grid link on schedule at a moment when large infrastructure projects regularly slip. On a smaller but equally practical scale, Dominica News Online writes that "
-        },
-        {
-          "text": "Dominica State College has restored Physics",
-          "id": "6ddd4f7ebe53985d",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
-        },
-        {
-          "text": " while continuing its Geography offering. Keeping both subjects on the timetable gives students the chance to build core scientific and environmental skills on campus."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 4,
       "story_ids": [
-        "2863257feebb7723",
-        "571c95921ecacc38"
+        "ec55a5568aac5aa7"
       ],
       "segments": [
         {
-          "text": "Sport supplies two very different markers of staying power today, both reported by BBC Sport. At the London International Horse Show, Charlotte Dujardin claimed a "
+          "text": "After that comes The Guardian: "
         },
         {
-          "text": "record-breaking seventh dressage World Cup Grand Prix freestyle title",
-          "id": "2863257feebb7723",
-          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
+          "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
         },
         {
-          "text": ", extending a remarkable run in front of a home crowd. Winning once at that level is hard enough; coming back to set a new mark seven times over speaks for itself. In cricket, meanwhile, "
-        },
-        {
-          "text": "Essex stalwart Westley has been awarded a testimonial year",
-          "id": "571c95921ecacc38",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno"
-        },
-        {
-          "text": ", a traditional honour reserved for players who give long, steady service to a single county."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 5,
       "story_ids": [
-        "18d6c6ac1ff6066b"
+        "1262f04168aa3605"
       ],
       "segments": [
         {
-          "text": "Rounding off Saturday's edition is a welcome milestone from the music charts, where RTÉ reports that "
+          "text": "The fifth story comes from Philenews: "
         },
         {
-          "text": "CMAT has scored her first UK No. 1 single",
-          "id": "18d6c6ac1ff6066b",
-          "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single"
+          "text": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
+          "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme"
         },
         {
-          "text": ". Reaching the top spot for the first time is a fitting note to end on alongside a day of discoveries, medical follow-ups, restored classes and hard-won records. Put together, the nine stories make for calm, encouraging reading before the week turns."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "05e9b3e3fdb1c6df"
+      ],
+      "segments": [
+        {
+          "text": "Next up is Nile Post: "
+        },
+        {
+          "text": "Over 300 Benefit from Free Dental Camp in Kayunga",
+          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 7,
+      "story_ids": [
+        "714ea1b28b416575"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Nation.Cymru: "
+        },
+        {
+          "text": "Extra £1m approved for skate park projects in Welsh city",
+          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 8,
+      "story_ids": [
+        "d618be6a4ca0e4d1"
+      ],
+      "segments": [
+        {
+          "text": "The eighth story is Nation.Cymru: "
+        },
+        {
+          "text": "New murals transform historic Welsh market hall",
+          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 9,
+      "story_ids": [
+        "0bbd74996b91b590"
+      ],
+      "segments": [
+        {
+          "text": "The ninth story comes from Times of Malta: "
+        },
+        {
+          "text": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
+          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
-  "is_today": false,
+  "is_today": true,
   "total": 9,
   "shown": 9,
-  "opening": "The Saturday 19 December edition has nine things.",
+  "opening": "Today's edition has nine things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "6ddd4f7ebe53985d",
-          "headline": "Dominica State College restores Physics, continues Geography offering",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering",
-          "source": "Dominica News Online",
-          "category": "Science"
-        },
-        {
-          "id": "c3fa50e5c7667a65",
-          "headline": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
-          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "a5f225172831ece7",
-          "headline": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
-          "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
-          "source": "Medical Xpress",
-          "category": "Health"
-        },
-        {
-          "id": "a0db397d3fbcd321",
-          "headline": "Novo’s next-gen obesity drug Glemway gains FDA approval",
-          "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management",
-          "source": "Pharmaceutical Technology",
+          "id": "f580e91844d0a29f",
+          "headline": "Former patient donates Christmas gifts to service",
+          "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
+          "source": "BBC News",
           "category": "Health"
         }
       ]
     },
     {
-      "id": "nature-climate",
-      "title": "Nature and climate",
+      "id": "people-community",
+      "title": "People and community",
       "items": [
         {
-          "id": "3c3e9195b27dd9df",
-          "headline": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
-          "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
-          "source": "The Better India",
-          "category": "Environment"
+          "id": "98884d6e95e208f3",
+          "headline": "Catholic school kids raise money to give 10,000 people clean water for lent",
+          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
+          "source": "Bailiwick Express",
+          "category": "Community"
+        },
+        {
+          "id": "d91e676e84c81475",
+          "headline": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
+          "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs",
+          "source": "pv magazine Australia",
+          "category": "Community"
         }
       ]
     },
@@ -197,11 +218,18 @@
       "title": "Sport and culture",
       "items": [
         {
-          "id": "2863257feebb7723",
-          "headline": "Dujardin wins record seventh London dressage title",
-          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o",
-          "source": "BBC Sport",
+          "id": "ec55a5568aac5aa7",
+          "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+          "source": "The Guardian",
           "category": "Sports"
+        },
+        {
+          "id": "1262f04168aa3605",
+          "headline": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
+          "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme",
+          "source": "Philenews",
+          "category": "Culture"
         }
       ]
     },
@@ -210,162 +238,36 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "3c7d691f2be2cb04",
-          "headline": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
-          "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action",
-          "source": "pv magazine",
+          "id": "05e9b3e3fdb1c6df",
+          "headline": "Over 300 Benefit from Free Dental Camp in Kayunga",
+          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga",
+          "source": "Nile Post",
           "category": "World"
         },
         {
-          "id": "571c95921ecacc38",
-          "headline": "Essex stalwart Westley awarded testimonial year",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno",
-          "source": "BBC Sport",
+          "id": "714ea1b28b416575",
+          "headline": "Extra £1m approved for skate park projects in Welsh city",
+          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+          "source": "Nation.Cymru",
           "category": "World"
         },
         {
-          "id": "18d6c6ac1ff6066b",
-          "headline": "CMAT scores her first UK No. 1 single",
-          "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single",
-          "source": "RTÉ",
+          "id": "d618be6a4ca0e4d1",
+          "headline": "New murals transform historic Welsh market hall",
+          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
+          "source": "Nation.Cymru",
+          "category": "Business"
+        },
+        {
+          "id": "0bbd74996b91b590",
+          "headline": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
+          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
+          "source": "Times of Malta",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-19T10:32:01.596602+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Good news often takes its time, and Saturday brings two reminders of what steady attention to the natural world can produce. In Costa Rica's tropical forests, "
-          },
-          {
-            "text": "four decades of fieldwork",
-            "id": "c3fa50e5c7667a65",
-            "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html"
-          },
-          {
-            "text": " at the Área de Conservación Guanacaste have turned up 79 species of parasitoid fly previously unknown to science. According to Phys.org, the study nearly doubles the number of known species worldwide in the genus Lespesia, a quiet payoff for sticking with one corner of forest across generations of researchers. Half a world away, The Better India reports that tribal women in Odisha's Debrigarh are "
-          },
-          {
-            "text": "turning wildlife tourism into a source of livelihood",
-            "id": "3c3e9195b27dd9df",
-            "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445"
-          },
-          {
-            "text": " beside the Hirakud wetland. Winter brings more than 110 migratory bird species to the wetland, where a 2-km birding trail was opened during Wildlife Week 2025, giving local residents a durable stake in the habitat around them."
-          }
-        ],
-        "ids": [
-          "c3fa50e5c7667a65",
-          "3c3e9195b27dd9df"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Patient work is also paying off in medicine, where two updates point to longer-lasting options for patients. Medical Xpress reports on results published in JAMA Ophthalmology showing that patients with inherited vision loss have "
-          },
-          {
-            "text": "retained a 100-fold gain in light sensitivity",
-            "id": "a5f225172831ece7",
-            "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html"
-          },
-          {
-            "text": " 3 years after gene therapy. Holding onto a gain of that size over multiple years is the sort of follow-up data clinicians look for once an initial trial wraps up, because durability is often the hardest question in genetic medicine. Elsewhere in health, Pharmaceutical Technology notes that Novo's next-gen obesity drug "
-          },
-          {
-            "text": "Glemway has gained FDA approval",
-            "id": "a0db397d3fbcd321",
-            "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management"
-          },
-          {
-            "text": ", adding another approved option in obesity care to a rapidly expanding field."
-          }
-        ],
-        "ids": [
-          "a5f225172831ece7",
-          "a0db397d3fbcd321"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Quiet progress on the foundations of daily life rarely grabs the front pages, yet it tends to matter for decades once it is in place. In energy, pv magazine reports that the "
-          },
-          {
-            "text": "France-Ireland electricity interconnector",
-            "id": "3c7d691f2be2cb04",
-            "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action"
-          },
-          {
-            "text": " has retained its late 2028 delivery target after EU grant action, keeping a major cross-border grid link on schedule at a moment when large infrastructure projects regularly slip. On a smaller but equally practical scale, Dominica News Online writes that "
-          },
-          {
-            "text": "Dominica State College has restored Physics",
-            "id": "6ddd4f7ebe53985d",
-            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering"
-          },
-          {
-            "text": " while continuing its Geography offering. Keeping both subjects on the timetable gives students the chance to build core scientific and environmental skills on campus."
-          }
-        ],
-        "ids": [
-          "3c7d691f2be2cb04",
-          "6ddd4f7ebe53985d"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Sport supplies two very different markers of staying power today, both reported by BBC Sport. At the London International Horse Show, Charlotte Dujardin claimed a "
-          },
-          {
-            "text": "record-breaking seventh dressage World Cup Grand Prix freestyle title",
-            "id": "2863257feebb7723",
-            "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o"
-          },
-          {
-            "text": ", extending a remarkable run in front of a home crowd. Winning once at that level is hard enough; coming back to set a new mark seven times over speaks for itself. In cricket, meanwhile, "
-          },
-          {
-            "text": "Essex stalwart Westley has been awarded a testimonial year",
-            "id": "571c95921ecacc38",
-            "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno"
-          },
-          {
-            "text": ", a traditional honour reserved for players who give long, steady service to a single county."
-          }
-        ],
-        "ids": [
-          "2863257feebb7723",
-          "571c95921ecacc38"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Rounding off Saturday's edition is a welcome milestone from the music charts, where RTÉ reports that "
-          },
-          {
-            "text": "CMAT has scored her first UK No. 1 single",
-            "id": "18d6c6ac1ff6066b",
-            "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single"
-          },
-          {
-            "text": ". Reaching the top spot for the first time is a fitting note to end on alongside a day of discoveries, medical follow-ups, restored classes and hard-won records. Put together, the nine stories make for calm, encouraging reading before the week turns."
-          }
-        ],
-        "ids": [
-          "18d6c6ac1ff6066b"
-        ]
-      }
-    ],
-    "words": 511,
-    "longform": true
-  }
+  "latest_release": "2026-12-20T10:30:01.110308+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }

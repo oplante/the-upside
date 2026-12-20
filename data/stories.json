@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T10:14:02.632764+00:00",
+  "generated_at": "2026-12-20T10:30:52.136743+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 63, held for review 297, rejected 895. Carried 174 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 68, held for review 295, rejected 899. Carried 182 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 22. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,222 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "05e9b3e3fdb1c6df",
+      "headline": "Over 300 Benefit from Free Dental Camp in Kayunga",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Nile Post",
+          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga",
+          "published_at": "2026-12-20T06:35+03:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-20T06:35+03:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "714ea1b28b416575",
+      "headline": "Extra \u00a31m approved for skate park projects in Welsh city",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+          "published_at": "2026-12-19T17:13+00:00"
+        },
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/index.php/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+          "published_at": "2026-12-19T17:13+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T17:13+00:00",
+      "positivity_score": 47,
+      "positivity_reason": "positive cues: approved; stated figure from the source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "ec55a5568aac5aa7",
+      "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa.",
+      "category": "Sports",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+          "published_at": "2026-12-19T15:36:58+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T15:36:58+00:00",
+      "positivity_score": 52,
+      "positivity_reason": "positive cues: saved, saves; multiple outcome cues",
+      "why_good": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "d618be6a4ca0e4d1",
+      "headline": "New murals transform historic Welsh market hall",
+      "summary": "",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
+          "published_at": "2026-12-19T14:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T14:04+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "0bbd74996b91b590",
+      "headline": "Si\u0121\u0121iewi gets 600-metre walking and cycling path, 74 new parking spaces",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Times of Malta",
+          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
+          "published_at": "2026-12-19T14:00+01:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T14:00+01:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "1262f04168aa3605",
+      "headline": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
+      "summary": "",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "Philenews",
+          "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme",
+          "published_at": "2026-12-19T09:57+02:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T09:57+02:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "98884d6e95e208f3",
+      "headline": "Catholic school kids raise money to give 10,000 people clean water for lent",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Bailiwick Express",
+          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
+          "published_at": "2026-12-19T09:46+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T09:46+00:00",
+      "positivity_score": 51,
+      "positivity_reason": "positive cues: clean water; stated figure from the source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
+      "impact": {
+        "value": "10,000",
+        "label": "people clean water for lent"
+      },
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
+      "id": "f580e91844d0a29f",
+      "headline": "Former patient donates Christmas gifts to service",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
+          "published_at": "2026-12-19T07:19+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T07:19+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
     {
       "id": "3c3e9195b27dd9df",
       "headline": "In Odisha\u2019s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
@@ -449,6 +665,32 @@
       "edition": "2026-12-19"
     },
     {
+      "id": "d91e676e84c81475",
+      "headline": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "pv magazine Australia",
+          "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs",
+          "published_at": "2026-12-17T23:45+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T23:45+00:00",
+      "positivity_score": 38,
+      "positivity_reason": "positive cues: community; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
       "id": "775d2bbf0945bfaf",
       "headline": "The Christmas house display with lasers so powerful they needed CAA approval",
       "summary": "",
@@ -657,6 +899,32 @@
       "edition": "2026-12-18"
     },
     {
+      "id": "ef4a681481efd8e7",
+      "headline": "\u2018Survival supermarket\u2019 in support of Big Issue opening at Tottenham Court Road this weekend",
+      "summary": "",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "Big Issue",
+          "url": "https://www.bigissue.com/news/survival-supermarket-tottenham-court-road-konn-artiss",
+          "published_at": "2026-12-17T14:06+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-17T14:06+00:00",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: opening; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bigissue.com/news/survival-supermarket-tottenham-court-road-konn-artiss",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-20T10:30:01.110308+00:00",
+      "edition": "2026-12-20"
+    },
+    {
       "id": "c30e2a7b1a7f1e24",
       "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
@@ -815,7 +1083,7 @@
   ],
   "archive": {
     "editions": 25,
-    "stories": 166,
+    "stories": 167,
     "newest": "2026-12-18",
     "oldest": "2026-11-20"
   }

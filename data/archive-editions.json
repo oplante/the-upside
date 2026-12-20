@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-20T10:13:58.563791+00:00",
+  "generated_at": "2026-12-20T10:30:48.030106+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "6274dae645e67b6a",
+          "headline": "Brazil expands weather monitoring to support water and energy management",
+          "link": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
+          "category": "World",
+          "published_at": "2026-12-17T10:10+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Water Magazine",
+              "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
+              "published_at": "2026-12-17T10:10+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "1556aba1731168d8",
           "headline": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
