@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-20T09:26:01.528172+00:00",
+  "generated_at": "2026-12-20T09:30:46.408100+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "1556aba1731168d8",
+          "headline": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
+          "link": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
+          "category": "World",
+          "published_at": "2026-12-17T09:25+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
+              "published_at": "2026-12-17T09:25+00:00"
+            },
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nationcymru.dev/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
+              "published_at": "2026-12-17T09:25+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "e2251980b40f5ce7",
           "headline": "Justice Nakintu Wins Inaugural Judicial Excellence Award In Greater Masaka",
