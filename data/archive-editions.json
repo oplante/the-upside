@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:00:48.671935+00:00",
+  "generated_at": "2026-12-20T14:29:49.450088+00:00",
   "days": 30,
   "editions": [
     {
@@ -18,6 +18,26 @@
               "name": "Telangana Today",
               "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
               "published_at": "2026-12-17T16:25+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "a4268686f9d3a6d3",
+          "headline": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
+          "link": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+          "category": "Environment",
+          "published_at": "2026-12-17T14:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+              "published_at": "2026-12-17T14:00+00:00"
             }
           ],
           "released_at": "2026-12-18T08:31:17.888989+00:00",
@@ -315,6 +335,46 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "c30e2a7b1a7f1e24",
+          "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+          "category": "Business",
+          "published_at": "2026-12-17T14:04:59+00:00",
+          "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Business",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
+              "published_at": "2026-12-17T14:04:59+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T11:30:01.341662+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "efbbc24ec7d800f6",
+          "headline": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+          "link": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+          "category": "Sports",
+          "published_at": "2026-12-17T14:00:39+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+              "published_at": "2026-12-17T14:00:39+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T17:38:24.931034+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f6dc42fef2c6d304",
           "headline": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
