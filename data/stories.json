@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T08:30:50.683571+00:00",
+  "generated_at": "2026-12-20T09:26:05.913887+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 65, held for review 297, rejected 895. Carried 178 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 64, held for review 297, rejected 896. Carried 177 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -836,37 +836,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-18T08:31:17.888989+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "1556aba1731168d8",
-      "headline": "Leading civil engineering firm welcomes 11 new degree apprentices as applications for 2027 programme open",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
-          "published_at": "2026-12-17T09:25+00:00"
-        },
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nationcymru.dev/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
-          "published_at": "2026-12-17T09:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T09:25+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/news/leading-civil-engineering-firm-welcomes-11-new-degree-apprentices-as-applications-for-2027-programme-open",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T11:30:00.614486+00:00",
       "edition": "2026-12-18"
     }
   ],
