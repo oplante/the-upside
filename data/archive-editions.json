@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-20T10:30:48.030106+00:00",
+  "generated_at": "2026-12-20T11:00:48.876490+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "a886c5f0e8d31bdf",
+          "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
+          "link": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
+          "category": "World",
+          "published_at": "2026-12-17T10:33+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
+              "published_at": "2026-12-17T10:33+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6274dae645e67b6a",
           "headline": "Brazil expands weather monitoring to support water and energy management",
