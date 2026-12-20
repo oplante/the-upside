@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-20T11:00:48.876490+00:00",
+  "generated_at": "2026-12-20T12:34:48.736528+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "f37dbb0631afd582",
+          "headline": "Narayanpet school students win first prize at Telangana Future Innovation Challenge",
+          "link": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
+          "category": "Community",
+          "published_at": "2026-12-17T16:25+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/save-journey-wins-future-innovation-challenge",
+              "published_at": "2026-12-17T16:25+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a886c5f0e8d31bdf",
           "headline": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
@@ -275,6 +295,26 @@
     {
       "key": "2026-12-17",
       "stories": [
+        {
+          "id": "f6dc42fef2c6d304",
+          "headline": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+          "link": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+          "category": "Community",
+          "published_at": "2026-12-17T12:30:08+00:00",
+          "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+              "published_at": "2026-12-17T12:30:08+00:00"
+            }
+          ],
+          "released_at": "2026-12-17T15:42:22.915272+00:00",
+          "edition": "2026-12-17",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "b254e48bf2778dab",
           "headline": "'Feels unbelievable': Canberra sensation wins prestigious award after record-shattering year",
