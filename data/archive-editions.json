@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:34:48.736528+00:00",
+  "generated_at": "2026-12-20T13:00:48.671935+00:00",
   "days": 30,
   "editions": [
     {
@@ -21,6 +21,26 @@
             }
           ],
           "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "80b247e8e61eaa98",
+          "headline": "Delhivery opens 4,580 centres across India for walk-in bookings",
+          "link": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+          "category": "World",
+          "published_at": "2026-12-17T11:15+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "YourStory",
+              "url": "https://yourstory.com/2026/12/delhivery-opens-4580-centres-across-india-for-walk-in-",
+              "published_at": "2026-12-17T11:15+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
           "edition": "2026-12-18",
           "new_today": false,
           "archived": true

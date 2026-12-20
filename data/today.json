@@ -6,173 +6,138 @@
     {
       "n": 1,
       "story_ids": [
+        "05e9b3e3fdb1c6df",
+        "98884d6e95e208f3",
         "f580e91844d0a29f"
       ],
       "segments": [
         {
-          "text": "The first story comes from BBC News: "
+          "text": "Sunday opens with three straightforward acts of generosity that put help right where people can use it. In Kayunga, Nile Post reports that "
         },
         {
-          "text": "Former patient donates Christmas gifts to service",
+          "text": "over 300 people have benefited from a free dental camp",
+          "id": "05e9b3e3fdb1c6df",
+          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga"
+        },
+        {
+          "text": ", widening access to basic care that many families otherwise struggle to reach. Elsewhere, Bailiwick Express writes that "
+        },
+        {
+          "text": "Catholic school kids have raised money",
+          "id": "98884d6e95e208f3",
+          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent"
+        },
+        {
+          "text": " to give 10,000 people clean water for Lent, turning a seasonal school effort into support with real reach. On a quieter, personal scale, BBC News notes that a "
+        },
+        {
+          "text": "former patient has donated Christmas gifts to a service",
+          "id": "f580e91844d0a29f",
           "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko"
         },
         {
-          "text": "."
+          "text": ", a simple way of returning kindness to the people who once looked after them at one of the busiest times of the year."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
       "story_ids": [
-        "98884d6e95e208f3"
+        "714ea1b28b416575",
+        "d618be6a4ca0e4d1"
       ],
       "segments": [
         {
-          "text": "Next comes Bailiwick Express: "
+          "text": "Two updates from Nation.Cymru show local public spaces getting fresh energy and financial backing. First, an "
         },
         {
-          "text": "Catholic school kids raise money to give 10,000 people clean water for lent",
-          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent"
+          "text": "extra £1m has been approved for skate park projects",
+          "id": "714ea1b28b416575",
+          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city"
         },
         {
-          "text": "."
+          "text": " in a Welsh city, putting meaningful public money into free outdoor spaces where young people can gather and spend time. Alongside that funding, "
+        },
+        {
+          "text": "new murals have transformed a historic Welsh market hall",
+          "id": "d618be6a4ca0e4d1",
+          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall"
+        },
+        {
+          "text": ", giving a familiar civic building a brighter face while keeping it at the centre of everyday town life. Neither scheme is flashy on its own, yet both strengthen the shared places that make a neighbourhood feel looked after."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 3,
       "story_ids": [
+        "0bbd74996b91b590",
         "d91e676e84c81475"
       ],
       "segments": [
         {
-          "text": "Then there is pv magazine Australia: "
+          "text": "Practical upgrades to how neighbourhoods move around and store power feature in today's edition as well. Times of Malta reports that "
         },
         {
-          "text": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
+          "text": "Siġġiewi has gained a 600-metre walking and cycling path",
+          "id": "0bbd74996b91b590",
+          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822"
+        },
+        {
+          "text": " together with 74 new parking spaces, easing daily trips for residents whether they travel on foot, by bike or by car. In Australia, pv magazine Australia reports that "
+        },
+        {
+          "text": "Ausgrid has boosted its energy-storage-as-a-service program",
+          "id": "d91e676e84c81475",
           "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs"
         },
         {
-          "text": "."
+          "text": " with seven community battery installs, adding shared local storage that helps everyday neighbourhood grids handle cleaner power more smoothly."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 4,
-      "story_ids": [
-        "ec55a5568aac5aa7"
-      ],
-      "segments": [
-        {
-          "text": "After that comes The Guardian: "
-        },
-        {
-          "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 5,
       "story_ids": [
         "1262f04168aa3605"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from Philenews: "
+          "text": "Culture and civic life share the spotlight in Philenews, which reports that the "
         },
         {
-          "text": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
+          "text": "Paravasi theatre group and the Imagine programme",
+          "id": "1262f04168aa3605",
           "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme"
         },
         {
-          "text": "."
+          "text": " have received the 2026 Cyprus Peace Award. Honouring a theatre group alongside a programme in the same year draws attention to the steady, unhurried work that happens on local stages and in shared spaces, often far from the usual news cycle yet vital to keeping communities talking to one another."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 6,
+      "n": 5,
       "story_ids": [
-        "05e9b3e3fdb1c6df"
+        "ec55a5568aac5aa7"
       ],
       "segments": [
         {
-          "text": "Next up is Nile Post: "
+          "text": "Finally, Sunday's standout sporting feat comes from The Guardian, where former England goalkeeper "
         },
         {
-          "text": "Over 300 Benefit from Free Dental Camp in Kayunga",
-          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga"
+          "text": "Mary Earps saved another penalty",
+          "id": "ec55a5568aac5aa7",
+          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
         },
         {
-          "text": "."
+          "text": " as London City Lionesses secured a 1-0 win at Aston Villa. That stop was her sixth penalty save in four days, an extraordinary burst of nerve and composure that decided a tight match. Saving one spot-kick can swing an afternoon; stopping six inside a week is the kind of run players and supporters remember for years. Taken together, today's nine stories offer a calm, grounded mix of care, civic investment, community energy and sporting grit to carry into the new week."
         }
       ],
-      "written": false
-    },
-    {
-      "n": 7,
-      "story_ids": [
-        "714ea1b28b416575"
-      ],
-      "segments": [
-        {
-          "text": "Then comes Nation.Cymru: "
-        },
-        {
-          "text": "Extra £1m approved for skate park projects in Welsh city",
-          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 8,
-      "story_ids": [
-        "d618be6a4ca0e4d1"
-      ],
-      "segments": [
-        {
-          "text": "The eighth story is Nation.Cymru: "
-        },
-        {
-          "text": "New murals transform historic Welsh market hall",
-          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 9,
-      "story_ids": [
-        "0bbd74996b91b590"
-      ],
-      "segments": [
-        {
-          "text": "The ninth story comes from Times of Malta: "
-        },
-        {
-          "text": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
-          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -269,5 +234,138 @@
     }
   ],
   "latest_release": "2026-12-20T10:30:01.110308+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Sunday opens with three straightforward acts of generosity that put help right where people can use it. In Kayunga, Nile Post reports that "
+          },
+          {
+            "text": "over 300 people have benefited from a free dental camp",
+            "id": "05e9b3e3fdb1c6df",
+            "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga"
+          },
+          {
+            "text": ", widening access to basic care that many families otherwise struggle to reach. Elsewhere, Bailiwick Express writes that "
+          },
+          {
+            "text": "Catholic school kids have raised money",
+            "id": "98884d6e95e208f3",
+            "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent"
+          },
+          {
+            "text": " to give 10,000 people clean water for Lent, turning a seasonal school effort into support with real reach. On a quieter, personal scale, BBC News notes that a "
+          },
+          {
+            "text": "former patient has donated Christmas gifts to a service",
+            "id": "f580e91844d0a29f",
+            "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko"
+          },
+          {
+            "text": ", a simple way of returning kindness to the people who once looked after them at one of the busiest times of the year."
+          }
+        ],
+        "ids": [
+          "05e9b3e3fdb1c6df",
+          "98884d6e95e208f3",
+          "f580e91844d0a29f"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Two updates from Nation.Cymru show local public spaces getting fresh energy and financial backing. First, an "
+          },
+          {
+            "text": "extra £1m has been approved for skate park projects",
+            "id": "714ea1b28b416575",
+            "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city"
+          },
+          {
+            "text": " in a Welsh city, putting meaningful public money into free outdoor spaces where young people can gather and spend time. Alongside that funding, "
+          },
+          {
+            "text": "new murals have transformed a historic Welsh market hall",
+            "id": "d618be6a4ca0e4d1",
+            "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall"
+          },
+          {
+            "text": ", giving a familiar civic building a brighter face while keeping it at the centre of everyday town life. Neither scheme is flashy on its own, yet both strengthen the shared places that make a neighbourhood feel looked after."
+          }
+        ],
+        "ids": [
+          "714ea1b28b416575",
+          "d618be6a4ca0e4d1"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Practical upgrades to how neighbourhoods move around and store power feature in today's edition as well. Times of Malta reports that "
+          },
+          {
+            "text": "Siġġiewi has gained a 600-metre walking and cycling path",
+            "id": "0bbd74996b91b590",
+            "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822"
+          },
+          {
+            "text": " together with 74 new parking spaces, easing daily trips for residents whether they travel on foot, by bike or by car. In Australia, pv magazine Australia reports that "
+          },
+          {
+            "text": "Ausgrid has boosted its energy-storage-as-a-service program",
+            "id": "d91e676e84c81475",
+            "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs"
+          },
+          {
+            "text": " with seven community battery installs, adding shared local storage that helps everyday neighbourhood grids handle cleaner power more smoothly."
+          }
+        ],
+        "ids": [
+          "0bbd74996b91b590",
+          "d91e676e84c81475"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Culture and civic life share the spotlight in Philenews, which reports that the "
+          },
+          {
+            "text": "Paravasi theatre group and the Imagine programme",
+            "id": "1262f04168aa3605",
+            "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme"
+          },
+          {
+            "text": " have received the 2026 Cyprus Peace Award. Honouring a theatre group alongside a programme in the same year draws attention to the steady, unhurried work that happens on local stages and in shared spaces, often far from the usual news cycle yet vital to keeping communities talking to one another."
+          }
+        ],
+        "ids": [
+          "1262f04168aa3605"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, Sunday's standout sporting feat comes from The Guardian, where former England goalkeeper "
+          },
+          {
+            "text": "Mary Earps saved another penalty",
+            "id": "ec55a5568aac5aa7",
+            "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
+          },
+          {
+            "text": " as London City Lionesses secured a 1-0 win at Aston Villa. That stop was her sixth penalty save in four days, an extraordinary burst of nerve and composure that decided a tight match. Saving one spot-kick can swing an afternoon; stopping six inside a week is the kind of run players and supporters remember for years. Taken together, today's nine stories offer a calm, grounded mix of care, civic investment, community energy and sporting grit to carry into the new week."
+          }
+        ],
+        "ids": [
+          "ec55a5568aac5aa7"
+        ]
+      }
+    ],
+    "words": 463,
+    "longform": true
+  }
 }
