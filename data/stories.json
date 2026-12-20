@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T09:30:50.411181+00:00",
+  "generated_at": "2026-12-20T10:14:02.632764+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 64, held for review 297, rejected 895. Carried 176 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 63, held for review 297, rejected 895. Carried 174 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -806,32 +806,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-18T08:31:17.888989+00:00",
-      "edition": "2026-12-18"
-    },
-    {
-      "id": "6274dae645e67b6a",
-      "headline": "Brazil expands weather monitoring to support water and energy management",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Water Magazine",
-          "url": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
-          "published_at": "2026-12-17T10:10+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-17T10:10+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.waterpowermagazine.com/news/brazil-expands-weather-monitoring-to-support-water-and-energy-management",
       "impact": null,
       "no_lead": false,
       "new_today": false,
