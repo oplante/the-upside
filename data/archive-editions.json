@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-20T14:29:49.450088+00:00",
+  "generated_at": "2026-12-20T14:30:48.198926+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-20",
+      "stories": [
+        {
+          "id": "ef4a681481efd8e7",
+          "headline": "‘Survival supermarket’ in support of Big Issue opening at Tottenham Court Road this weekend",
+          "link": "https://www.bigissue.com/news/survival-supermarket-tottenham-court-road-konn-artiss",
+          "category": "Business",
+          "published_at": "2026-12-17T14:06+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Big Issue",
+              "url": "https://www.bigissue.com/news/survival-supermarket-tottenham-court-road-konn-artiss",
+              "published_at": "2026-12-17T14:06+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-18",
       "stories": [
@@ -21,6 +46,26 @@
             }
           ],
           "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "2066930d59c67ebf",
+          "headline": "This Country star takes on his first theatre role",
+          "link": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo",
+          "category": "Culture",
+          "published_at": "2026-12-17T14:26+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cm3wgg5e5zxgo",
+              "published_at": "2026-12-17T14:26+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
           "edition": "2026-12-18",
           "new_today": false,
           "archived": true
