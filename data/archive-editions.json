@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:30:49.258359+00:00",
+  "generated_at": "2026-12-21T17:11:32.212855+00:00",
   "days": 30,
   "editions": [
     {
@@ -75,6 +75,46 @@
     {
       "key": "2026-12-19",
       "stories": [
+        {
+          "id": "a5f225172831ece7",
+          "headline": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
+          "link": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
+          "category": "Health",
+          "published_at": "2026-12-18T17:00:01+00:00",
+          "summary": "The results were published in JAMA Ophthalmology.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
+              "published_at": "2026-12-18T17:00:01+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "571c95921ecacc38",
+          "headline": "Essex stalwart Westley awarded testimonial year",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno",
+          "category": "World",
+          "published_at": "2026-12-18T16:06+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno",
+              "published_at": "2026-12-18T16:06+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a0db397d3fbcd321",
           "headline": "Novo’s next-gen obesity drug Glemway gains FDA approval",

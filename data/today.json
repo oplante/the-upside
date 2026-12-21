@@ -6,153 +6,236 @@
     {
       "n": 1,
       "story_ids": [
-        "e1c97afae1ffd90d",
-        "a063698b4b8b28d9"
+        "e1c97afae1ffd90d"
       ],
       "segments": [
         {
-          "text": "Monday begins with two practical efforts that meet people where they are instead of waiting for them to ask for help. The Better India reports that "
+          "text": "The first story comes from The Better India: "
         },
         {
-          "text": "150 village women are taking mental healthcare",
-          "id": "e1c97afae1ffd90d",
+          "text": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
           "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
         },
         {
-          "text": " to 4,000+ doorsteps, busting myths around ghosts and curses along the way. Through Parivartan's Janman Swasthya programme, the work has reached 4,130 patients through doorstep mental healthcare and trained 58 lay counsellors to support rural communities, bringing steady local support into homes where stigma often keeps people silent. On the education front, University of Exeter News reports that a "
-        },
-        {
-          "text": "GCSE exam pilot helping reduce local NEET numbers",
-          "id": "a063698b4b8b28d9",
-          "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/gcse-exam-pilot-helping-reduce-local-neet-numbers-is-expanding-to-support-more-young-people"
-        },
-        {
-          "text": " is expanding to support more young people, scaling up a practical scheme that helps keep teenagers connected to learning and work."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "370fde6652b4d5fe",
-        "2f2dde550ab1193b",
-        "b3efb3cd56d0a8f4"
-      ],
-      "segments": [
-        {
-          "text": "Elsewhere, living heritage, patient archaeology and cleaner coastal water give communities plenty to hold onto. VietnamPlus writes about a "
-        },
-        {
-          "text": "young entrepreneur turning Hre cultural heritage into a tourism asset",
-          "id": "370fde6652b4d5fe",
-          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp"
-        },
-        {
-          "text": ", showing how local traditions can earn their keep when people from the community take the lead. In archaeology, BBC News reports that "
-        },
-        {
-          "text": "digs have unearthed 120,000 treasures",
-          "id": "2f2dde550ab1193b",
-          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o"
-        },
-        {
-          "text": ", noting with refreshing honesty that they are 'not all gold', since ordinary objects often reveal as much about everyday history as rare finds do. Meanwhile, IOL reports that "
-        },
-        {
-          "text": "E. coli levels have improved at Durban beaches",
-          "id": "b3efb3cd56d0a8f4",
-          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open"
-        },
-        {
-          "text": ", leaving all swimming spots open for residents and visitors heading down to the water."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "439050c6defd17a5",
-        "31f636511dab2c43"
-      ],
-      "segments": [
-        {
-          "text": "Sport delivers a lively run of wins across four very different arenas today, starting with two hard-fought team victories. Taipei Times reports that a "
-        },
-        {
-          "text": "Raphinha double helped 10-man Barca beat Sociedad",
-          "id": "439050c6defd17a5",
-          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831"
-        },
-        {
-          "text": ", a resilient result earned while playing a man down and refusing to let the match slip away. In hurling, Donegal Daily reports that a "
-        },
-        {
-          "text": "strong first half drove MacCumhaills to the U21 Hurling title",
-          "id": "31f636511dab2c43",
-          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134"
-        },
-        {
-          "text": ", setting the pace early and holding firm to lift the trophy."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "d6514b876aef8f47",
         "ebae829b51c4de34"
       ],
       "segments": [
         {
-          "text": "Individual composure and youth competition round out the sporting headlines. Otago Daily Times reports that "
+          "text": "Next comes Telangana Today: "
         },
         {
-          "text": "Jones won the inaugural Invercargill Open",
-          "id": "d6514b876aef8f47",
-          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm"
-        },
-        {
-          "text": ", putting the first name on a brand-new honours board and marking the start of a fresh tournament tradition. At the same time, Telangana Today writes that "
-        },
-        {
-          "text": "Joshitha led Telangana's gold-medal charge",
-          "id": "ebae829b51c4de34",
+          "text": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
           "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg"
         },
         {
-          "text": " on the 10th day of KIYG, capping a strong stretch of performances late in the games and giving supporters plenty to cheer."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "370fde6652b4d5fe"
+      ],
+      "segments": [
+        {
+          "text": "Then there is VietnamPlus: "
+        },
+        {
+          "text": "Young entrepreneur turns Hre cultural heritage into tourism asset",
+          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 4,
+      "story_ids": [
+        "b3efb3cd56d0a8f4"
+      ],
+      "segments": [
+        {
+          "text": "After that comes IOL: "
+        },
+        {
+          "text": "E. coli levels improve at Durban beaches as all swimming spots remain open",
+          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     },
     {
       "n": 5,
+      "story_ids": [
+        "33c9a729cf84a143"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from Hindustan Times: "
+        },
+        {
+          "text": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "439050c6defd17a5"
+      ],
+      "segments": [
+        {
+          "text": "Next up is Taipei Times: "
+        },
+        {
+          "text": "Raphinha double helps 10-man Barca beat Sociedad",
+          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 7,
+      "story_ids": [
+        "31f636511dab2c43"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Donegal Daily: "
+        },
+        {
+          "text": "Strong first half drives MacCumhaills to U21 Hurling title",
+          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 8,
+      "story_ids": [
+        "d6514b876aef8f47"
+      ],
+      "segments": [
+        {
+          "text": "The eighth story is Otago Daily Times: "
+        },
+        {
+          "text": "Jones wins inaugural Invercargill Open",
+          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 9,
+      "story_ids": [
+        "2f2dde550ab1193b"
+      ],
+      "segments": [
+        {
+          "text": "The ninth story comes from BBC News: "
+        },
+        {
+          "text": "Digs unearth 120,000 treasures but 'not all gold'",
+          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 10,
       "story_ids": [
         "177750637ef1e059"
       ],
       "segments": [
         {
-          "text": "As Christmas week gets properly under way, Monday's edition closes on one of the season's simplest and most enduring pleasures. RTÉ News captures "
+          "text": "Next comes RTÉ News: "
         },
         {
-          "text": "families reunited for Christmas at Dublin Airport",
-          "id": "177750637ef1e059",
+          "text": "Families reunited for Christmas at Dublin Airport",
           "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers"
         },
         {
-          "text": ", the familiar scene of long journeys ending with hugs in the arrivals hall and luggage rolled straight toward home. Across all ten stories, today's feed brings together doorstep care, expanded support for young people, cleaner beaches, shared heritage, hard-won sporting titles and a welcome return home for the holidays."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 11,
+      "story_ids": [
+        "c67afc96a9f7eb9d"
+      ],
+      "segments": [
+        {
+          "text": "Then there is ABC News: "
+        },
+        {
+          "text": "Husband and wife quit their jobs to build the game they wanted to play",
+          "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 12,
+      "story_ids": [
+        "184c63cedbdd1657"
+      ],
+      "segments": [
+        {
+          "text": "After that comes BBC News: "
+        },
+        {
+          "text": "Onboard sleigh with Maltby's most photographed helper",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
   "is_today": true,
-  "total": 13,
-  "shown": 13,
-  "opening": "Today's edition has 13 things.",
+  "total": 12,
+  "shown": 12,
+  "opening": "Today's edition has twelve things.",
   "themes": [
     {
       "id": "science-health",
@@ -164,19 +247,6 @@
           "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
           "source": "The Better India",
           "category": "Health"
-        }
-      ]
-    },
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "a063698b4b8b28d9",
-          "headline": "GCSE exam pilot helping reduce local NEET numbers is expanding to support more young people",
-          "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/gcse-exam-pilot-helping-reduce-local-neet-numbers-is-expanding-to-support-more-young-people",
-          "source": "University of Exeter News",
-          "category": "Community"
         }
       ]
     },
@@ -271,147 +341,5 @@
     }
   ],
   "latest_release": "2026-12-21T14:30:00.756779+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Monday begins with two practical efforts that meet people where they are instead of waiting for them to ask for help. The Better India reports that "
-          },
-          {
-            "text": "150 village women are taking mental healthcare",
-            "id": "e1c97afae1ffd90d",
-            "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
-          },
-          {
-            "text": " to 4,000+ doorsteps, busting myths around ghosts and curses along the way. Through Parivartan's Janman Swasthya programme, the work has reached 4,130 patients through doorstep mental healthcare and trained 58 lay counsellors to support rural communities, bringing steady local support into homes where stigma often keeps people silent. On the education front, University of Exeter News reports that a "
-          },
-          {
-            "text": "GCSE exam pilot helping reduce local NEET numbers",
-            "id": "a063698b4b8b28d9",
-            "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/gcse-exam-pilot-helping-reduce-local-neet-numbers-is-expanding-to-support-more-young-people"
-          },
-          {
-            "text": " is expanding to support more young people, scaling up a practical scheme that helps keep teenagers connected to learning and work."
-          }
-        ],
-        "ids": [
-          "e1c97afae1ffd90d",
-          "a063698b4b8b28d9"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Elsewhere, living heritage, patient archaeology and cleaner coastal water give communities plenty to hold onto. VietnamPlus writes about a "
-          },
-          {
-            "text": "young entrepreneur turning Hre cultural heritage into a tourism asset",
-            "id": "370fde6652b4d5fe",
-            "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp"
-          },
-          {
-            "text": ", showing how local traditions can earn their keep when people from the community take the lead. In archaeology, BBC News reports that "
-          },
-          {
-            "text": "digs have unearthed 120,000 treasures",
-            "id": "2f2dde550ab1193b",
-            "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o"
-          },
-          {
-            "text": ", noting with refreshing honesty that they are 'not all gold', since ordinary objects often reveal as much about everyday history as rare finds do. Meanwhile, IOL reports that "
-          },
-          {
-            "text": "E. coli levels have improved at Durban beaches",
-            "id": "b3efb3cd56d0a8f4",
-            "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open"
-          },
-          {
-            "text": ", leaving all swimming spots open for residents and visitors heading down to the water."
-          }
-        ],
-        "ids": [
-          "370fde6652b4d5fe",
-          "2f2dde550ab1193b",
-          "b3efb3cd56d0a8f4"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Sport delivers a lively run of wins across four very different arenas today, starting with two hard-fought team victories. Taipei Times reports that a "
-          },
-          {
-            "text": "Raphinha double helped 10-man Barca beat Sociedad",
-            "id": "439050c6defd17a5",
-            "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831"
-          },
-          {
-            "text": ", a resilient result earned while playing a man down and refusing to let the match slip away. In hurling, Donegal Daily reports that a "
-          },
-          {
-            "text": "strong first half drove MacCumhaills to the U21 Hurling title",
-            "id": "31f636511dab2c43",
-            "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134"
-          },
-          {
-            "text": ", setting the pace early and holding firm to lift the trophy."
-          }
-        ],
-        "ids": [
-          "439050c6defd17a5",
-          "31f636511dab2c43"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Individual composure and youth competition round out the sporting headlines. Otago Daily Times reports that "
-          },
-          {
-            "text": "Jones won the inaugural Invercargill Open",
-            "id": "d6514b876aef8f47",
-            "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm"
-          },
-          {
-            "text": ", putting the first name on a brand-new honours board and marking the start of a fresh tournament tradition. At the same time, Telangana Today writes that "
-          },
-          {
-            "text": "Joshitha led Telangana's gold-medal charge",
-            "id": "ebae829b51c4de34",
-            "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg"
-          },
-          {
-            "text": " on the 10th day of KIYG, capping a strong stretch of performances late in the games and giving supporters plenty to cheer."
-          }
-        ],
-        "ids": [
-          "d6514b876aef8f47",
-          "ebae829b51c4de34"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "As Christmas week gets properly under way, Monday's edition closes on one of the season's simplest and most enduring pleasures. RTÉ News captures "
-          },
-          {
-            "text": "families reunited for Christmas at Dublin Airport",
-            "id": "177750637ef1e059",
-            "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers"
-          },
-          {
-            "text": ", the familiar scene of long journeys ending with hugs in the arrivals hall and luggage rolled straight toward home. Across all ten stories, today's feed brings together doorstep care, expanded support for young people, cleaner beaches, shared heritage, hard-won sporting titles and a welcome return home for the holidays."
-          }
-        ],
-        "ids": [
-          "177750637ef1e059"
-        ]
-      }
-    ],
-    "words": 456,
-    "longform": true
-  }
+  "front_page": "https://oplante.github.io/the-upside/"
 }
