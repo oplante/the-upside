@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-21T00:00:49.599141+00:00",
+=======
+  "generated_at": "2026-12-21T06:34:34.383191+00:00",
+>>>>>>> Stashed changes
   "days": 30,
   "editions": [
     {
@@ -30,6 +34,90 @@
     {
       "key": "2026-12-18",
       "stories": [
+        {
+          "id": "5c7d07b17507c490",
+          "headline": "First stage of Waitara walkway opens",
+          "link": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
+          "category": "World",
+          "published_at": "2026-12-18T15:29+13:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RNZ News",
+              "url": "https://www.rnz.co.nz/news/regional/3267545/first-stage-of-waitara-walkway-opens",
+              "published_at": "2026-12-18T15:29+13:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "ff242bf1c2d7af17",
+          "headline": "Heath's restoration to 'cut fire and flood risk'",
+          "link": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+          "category": "Environment",
+          "published_at": "2026-12-18T06:15:31+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+              "published_at": "2026-12-18T06:15:31+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "6a1fb3c0201bdce2",
+          "headline": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+          "category": "Environment",
+          "published_at": "2026-12-18T06:00:03+00:00",
+          "summary": "A rewilding charity hopes to create one of the UK’s largest wildlife reserves in the Highlands of Scotland after being given land valued at £40m by a billionaire financier.",
+          "impact": {
+            "value": "£40m",
+            "label": "land gift paves way for vast"
+          },
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+              "published_at": "2026-12-18T06:00:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "f554f5326bcab855",
+          "headline": "Green bank doubles down on solar, wind and battery investment to “get projects built”",
+          "link": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
+          "category": "Business",
+          "published_at": "2026-12-18T01:02+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RenewEconomy",
+              "url": "https://reneweconomy.com.au/green-bank-doubles-down-on-solar-wind-and-battery-investment-to-get-projects-built",
+              "published_at": "2026-12-18T01:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "775d2bbf0945bfaf",
           "headline": "The Christmas house display with lasers so powerful they needed CAA approval",
