@@ -1,20 +1,20 @@
 {
-  "edition": "2026-12-20",
-  "edition_label": "Sunday 20 December",
+  "edition": "2026-12-21",
+  "edition_label": "Monday 21 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "f580e91844d0a29f"
+        "e1c97afae1ffd90d"
       ],
       "segments": [
         {
-          "text": "The first story comes from BBC News: "
+          "text": "The first story comes from The Better India: "
         },
         {
-          "text": "Former patient donates Christmas gifts to service",
-          "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko"
+          "text": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
+          "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
         },
         {
           "text": "."
@@ -25,15 +25,15 @@
     {
       "n": 2,
       "story_ids": [
-        "98884d6e95e208f3"
+        "a063698b4b8b28d9"
       ],
       "segments": [
         {
-          "text": "Next comes Bailiwick Express: "
+          "text": "Next comes University of Exeter News: "
         },
         {
-          "text": "Catholic school kids raise money to give 10,000 people clean water for lent",
-          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent"
+          "text": "GCSE exam pilot helping reduce local NEET numbers is expanding to support more young people",
+          "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/gcse-exam-pilot-helping-reduce-local-neet-numbers-is-expanding-to-support-more-young-people"
         },
         {
           "text": "."
@@ -44,15 +44,15 @@
     {
       "n": 3,
       "story_ids": [
-        "ec55a5568aac5aa7"
+        "bb0ed99f12be3717"
       ],
       "segments": [
         {
-          "text": "Then there is The Guardian: "
+          "text": "Then there is BBC News: "
         },
         {
-          "text": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa"
+          "text": "Santa swaps sleigh for Chinook on school visits",
+          "url": "https://www.bbc.co.uk/news/articles/c65y11ly79vwo"
         },
         {
           "text": "."
@@ -63,15 +63,15 @@
     {
       "n": 4,
       "story_ids": [
-        "1262f04168aa3605"
+        "31f636511dab2c43"
       ],
       "segments": [
         {
-          "text": "After that comes Philenews: "
+          "text": "After that comes Donegal Daily: "
         },
         {
-          "text": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
-          "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme"
+          "text": "Strong first half drives MacCumhaills to U21 Hurling title",
+          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134"
         },
         {
           "text": "."
@@ -82,15 +82,15 @@
     {
       "n": 5,
       "story_ids": [
-        "05e9b3e3fdb1c6df"
+        "2f2dde550ab1193b"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from Nile Post: "
+          "text": "The fifth story comes from BBC News: "
         },
         {
-          "text": "Over 300 Benefit from Free Dental Camp in Kayunga",
-          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga"
+          "text": "Digs unearth 120,000 treasures but 'not all gold'",
+          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o"
         },
         {
           "text": "."
@@ -101,53 +101,15 @@
     {
       "n": 6,
       "story_ids": [
-        "714ea1b28b416575"
+        "177750637ef1e059"
       ],
       "segments": [
         {
-          "text": "Next up is Nation.Cymru: "
+          "text": "Next up is RTÉ News: "
         },
         {
-          "text": "Extra £1m approved for skate park projects in Welsh city",
-          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 7,
-      "story_ids": [
-        "d618be6a4ca0e4d1"
-      ],
-      "segments": [
-        {
-          "text": "Then comes Nation.Cymru: "
-        },
-        {
-          "text": "New murals transform historic Welsh market hall",
-          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 8,
-      "story_ids": [
-        "0bbd74996b91b590"
-      ],
-      "segments": [
-        {
-          "text": "The eighth story is Times of Malta: "
-        },
-        {
-          "text": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
-          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822"
+          "text": "Families reunited for Christmas at Dublin Airport",
+          "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers"
         },
         {
           "text": "."
@@ -156,20 +118,20 @@
       "written": false
     }
   ],
-  "is_today": false,
-  "total": 8,
-  "shown": 8,
-  "opening": "The Sunday 20 December edition has eight things.",
+  "is_today": true,
+  "total": 6,
+  "shown": 6,
+  "opening": "Today's edition has six things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "f580e91844d0a29f",
-          "headline": "Former patient donates Christmas gifts to service",
-          "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
-          "source": "BBC News",
+          "id": "e1c97afae1ffd90d",
+          "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
+          "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+          "source": "The Better India",
           "category": "Health"
         }
       ]
@@ -179,31 +141,18 @@
       "title": "People and community",
       "items": [
         {
-          "id": "98884d6e95e208f3",
-          "headline": "Catholic school kids raise money to give 10,000 people clean water for lent",
-          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
-          "source": "Bailiwick Express",
+          "id": "a063698b4b8b28d9",
+          "headline": "GCSE exam pilot helping reduce local NEET numbers is expanding to support more young people",
+          "url": "https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/gcse-exam-pilot-helping-reduce-local-neet-numbers-is-expanding-to-support-more-young-people",
+          "source": "University of Exeter News",
           "category": "Community"
-        }
-      ]
-    },
-    {
-      "id": "sport-culture",
-      "title": "Sport and culture",
-      "items": [
-        {
-          "id": "ec55a5568aac5aa7",
-          "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-          "source": "The Guardian",
-          "category": "Sports"
         },
         {
-          "id": "1262f04168aa3605",
-          "headline": "Paravasi theatre group and Imagine programme receive 2026 Cyprus Peace Award",
-          "url": "https://en.philenews.com/local/cyprus-peace-award-2026-paravasi-lympia-imagine-programme",
-          "source": "Philenews",
-          "category": "Culture"
+          "id": "bb0ed99f12be3717",
+          "headline": "Santa swaps sleigh for Chinook on school visits",
+          "url": "https://www.bbc.co.uk/news/articles/c65y11ly79vwo",
+          "source": "BBC News",
+          "category": "Community"
         }
       ]
     },
@@ -212,36 +161,29 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "05e9b3e3fdb1c6df",
-          "headline": "Over 300 Benefit from Free Dental Camp in Kayunga",
-          "url": "https://nilepost.co.ug/health/395923/over-300-benefit-from-free-dental-camp-in-kayunga",
-          "source": "Nile Post",
+          "id": "31f636511dab2c43",
+          "headline": "Strong first half drives MacCumhaills to U21 Hurling title",
+          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134",
+          "source": "Donegal Daily",
           "category": "World"
         },
         {
-          "id": "714ea1b28b416575",
-          "headline": "Extra £1m approved for skate park projects in Welsh city",
-          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
-          "source": "Nation.Cymru",
+          "id": "2f2dde550ab1193b",
+          "headline": "Digs unearth 120,000 treasures but 'not all gold'",
+          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o",
+          "source": "BBC News",
           "category": "World"
         },
         {
-          "id": "d618be6a4ca0e4d1",
-          "headline": "New murals transform historic Welsh market hall",
-          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
-          "source": "Nation.Cymru",
-          "category": "Business"
-        },
-        {
-          "id": "0bbd74996b91b590",
-          "headline": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
-          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
-          "source": "Times of Malta",
+          "id": "177750637ef1e059",
+          "headline": "Families reunited for Christmas at Dublin Airport",
+          "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
+          "source": "RTÉ News",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-20T10:30:01.110308+00:00",
+  "latest_release": "2026-12-21T08:31:04.723217+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
