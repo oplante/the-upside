@@ -3,6 +3,30 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "1a384adcf4bbc348",
+      "headline": "Opioid prescribing falls after doctors are asked to justify treatment",
+      "summary": "A simple prompt in a patient's electronic health record (EHR) helped clinicians write fewer and smaller opioid prescriptions, according to a new study published in JAMA Internal Medicine and led by the USC Schaeffer Center for Health Policy & Economics.",
+      "why_good": "",
+      "source": "Medical Xpress",
+      "category": "Health",
+      "theme": "science-health",
+      "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+      "released_at": "2026-12-21T18:26:47.809009+00:00",
+      "in_list": true
+    },
+    {
+      "id": "46341c06e00171b1",
+      "headline": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
+      "summary": "",
+      "why_good": "",
+      "source": "The Press",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
+      "released_at": "2026-12-21T18:26:47.809009+00:00",
+      "in_list": true
+    },
+    {
       "id": "e1c97afae1ffd90d",
       "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
       "summary": "",
@@ -132,18 +156,6 @@
       "theme": "sport-culture",
       "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
       "released_at": "2026-12-21T11:49:50.257837+00:00",
-      "in_list": true
-    },
-    {
-      "id": "33c9a729cf84a143",
-      "headline": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
-      "summary": "",
-      "why_good": "",
-      "source": "Hindustan Times",
-      "category": "Culture",
-      "theme": "sport-culture",
-      "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
-      "released_at": "2026-12-21T14:30:00.756779+00:00",
       "in_list": true
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:11:36.288446+00:00",
+  "generated_at": "2026-12-21T18:27:34.299204+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 53, held for review 258, rejected 880. Carried 117 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 47, held for review 254, rejected 885. Carried 112 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,58 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "1a384adcf4bbc348",
+      "headline": "Opioid prescribing falls after doctors are asked to justify treatment",
+      "summary": "A simple prompt in a patient's electronic health record (EHR) helped clinicians write fewer and smaller opioid prescriptions, according to a new study published in JAMA Internal Medicine and led by the USC Schaeffer Center for Health Policy & Economics.",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+          "published_at": "2026-12-21T16:00:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-21T16:00:10+00:00",
+      "positivity_score": 53,
+      "positivity_reason": "positive cues: treatment; concrete outcome language",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-21T18:26:47.809009+00:00",
+      "edition": "2026-12-21"
+    },
+    {
+      "id": "46341c06e00171b1",
+      "headline": "New Ashburton bike park declared \u2018best in the Southern Hemisphere\u2019",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "The Press",
+          "url": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
+          "published_at": "2026-12-21T05:18+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-21T05:18+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-21T18:26:47.809009+00:00",
+      "edition": "2026-12-21"
+    },
     {
       "id": "e1c97afae1ffd90d",
       "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
@@ -555,32 +607,6 @@
       "edition": "2026-12-21"
     },
     {
-      "id": "33c9a729cf84a143",
-      "headline": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
-      "summary": "",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
-          "published_at": "2026-12-18T22:52+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-18T22:52+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-21T14:30:00.756779+00:00",
-      "edition": "2026-12-21"
-    },
-    {
       "id": "6ddd4f7ebe53985d",
       "headline": "Dominica State College restores Physics, continues Geography offering",
       "summary": "",
@@ -605,66 +631,11 @@
       "new_today": false,
       "released_at": "2026-12-19T10:32:01.596602+00:00",
       "edition": "2026-12-19"
-    },
-    {
-      "id": "2863257feebb7723",
-      "headline": "Dujardin wins record seventh London dressage title",
-      "summary": "Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse Show.",
-      "category": "Sports",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o",
-          "published_at": "2026-12-18T17:55:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-18T17:55:02+00:00",
-      "positivity_score": 61,
-      "positivity_reason": "outcome pattern: competition milestone; positive cues: world cup, record-breaking; multiple outcome cues",
-      "why_good": "Charlotte Dujardin claims a record-breaking seventh dressage World Cup Grand Prix freestyle title at the London International Horse Show.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-19T10:32:01.596602+00:00",
-      "edition": "2026-12-19"
-    },
-    {
-      "id": "c3fa50e5c7667a65",
-      "headline": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
-      "summary": "A new study from Costa Rica's \u00c1rea de Conservaci\u00f3n Guanacaste (ACG) has identified 79 species of parasitoid fly previously unknown to science, nearly doubling the number of known species worldwide in the genus Lespesia.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
-          "published_at": "2026-12-18T17:20:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-18T17:20:01+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "stated figure from the source",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-decades-fieldwork-uncover-fly-species.html",
-      "impact": {
-        "value": "79",
-        "label": "new fly species in Costa Rica's"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-19T10:32:01.596602+00:00",
-      "edition": "2026-12-19"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 192,
+    "stories": 196,
     "newest": "2026-12-21",
     "oldest": "2026-11-21"
   }
