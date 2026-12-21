@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T14:17:29.656026+00:00",
+  "generated_at": "2026-12-21T14:30:53.279257+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 65, held for review 262, rejected 874. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 31. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 53, held for review 258, rejected 893. Carried 130 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -57,9 +57,14 @@
           "name": "Taipei Times",
           "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
           "published_at": "2026-12-21T00:00+08:00"
+        },
+        {
+          "name": "Nile Post",
+          "url": "https://nilepost.co.ug/sports/395919/raphinha-double-as-10-man-barcelona-beat-real-sociedad",
+          "published_at": "2026-12-20T06:21+03:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "published_at": "2026-12-21T00:00+08:00",
       "positivity_score": 36,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
@@ -256,6 +261,32 @@
       "edition": "2026-12-21"
     },
     {
+      "id": "c67afc96a9f7eb9d",
+      "headline": "Husband and wife quit their jobs to build the game they wanted to play",
+      "summary": "",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+          "published_at": "2026-12-19T18:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T18:30+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T14:30:00.756779+00:00",
+      "edition": "2026-12-21"
+    },
+    {
       "id": "714ea1b28b416575",
       "headline": "Extra \u00a31m approved for skate park projects in Welsh city",
       "summary": "",
@@ -446,6 +477,32 @@
       "edition": "2026-12-20"
     },
     {
+      "id": "184c63cedbdd1657",
+      "headline": "Onboard sleigh with Maltby's most photographed helper",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
+          "published_at": "2026-12-19T07:16+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T07:16+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T14:30:00.756779+00:00",
+      "edition": "2026-12-21"
+    },
+    {
       "id": "3c3e9195b27dd9df",
       "headline": "In Odisha\u2019s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
       "summary": "",
@@ -495,6 +552,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-21T11:49:50.257837+00:00",
+      "edition": "2026-12-21"
+    },
+    {
+      "id": "33c9a729cf84a143",
+      "headline": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
+      "summary": "",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
+          "published_at": "2026-12-18T22:52+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-18T22:52+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T14:30:00.756779+00:00",
       "edition": "2026-12-21"
     },
     {

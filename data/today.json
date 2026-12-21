@@ -150,9 +150,9 @@
     }
   ],
   "is_today": true,
-  "total": 10,
-  "shown": 10,
-  "opening": "Today's edition has ten things.",
+  "total": 13,
+  "shown": 13,
+  "opening": "Today's edition has 13 things.",
   "themes": [
     {
       "id": "science-health",
@@ -204,6 +204,13 @@
           "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
           "source": "IOL",
           "category": "World"
+        },
+        {
+          "id": "33c9a729cf84a143",
+          "headline": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
+          "source": "Hindustan Times",
+          "category": "Culture"
         }
       ]
     },
@@ -245,11 +252,25 @@
           "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
           "source": "RTÉ News",
           "category": "World"
+        },
+        {
+          "id": "c67afc96a9f7eb9d",
+          "headline": "Husband and wife quit their jobs to build the game they wanted to play",
+          "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+          "source": "ABC News",
+          "category": "Business"
+        },
+        {
+          "id": "184c63cedbdd1657",
+          "headline": "Onboard sleigh with Maltby's most photographed helper",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
+          "source": "BBC News",
+          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-21T11:49:50.257837+00:00",
+  "latest_release": "2026-12-21T14:30:00.756779+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",
