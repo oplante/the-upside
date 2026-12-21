@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:04:36.638943+00:00",
+  "generated_at": "2026-12-21T19:30:41.647847+00:00",
   "days": 30,
   "editions": [
     {
@@ -115,6 +115,26 @@
     {
       "key": "2026-12-19",
       "stories": [
+        {
+          "id": "6ddd4f7ebe53985d",
+          "headline": "Dominica State College restores Physics, continues Geography offering",
+          "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering",
+          "category": "Science",
+          "published_at": "2026-12-18T18:58+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Dominica News Online",
+              "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/dominica-state-college-restores-physics-continues-geography-offering",
+              "published_at": "2026-12-18T18:58+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "2863257feebb7723",
           "headline": "Dujardin wins record seventh London dressage title",
