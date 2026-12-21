@@ -1,14 +1,30 @@
 {
-<<<<<<< Updated upstream
-  "generated_at": "2026-12-21T00:00:49.599141+00:00",
-=======
-  "generated_at": "2026-12-21T06:34:34.383191+00:00",
->>>>>>> Stashed changes
+  "generated_at": "2026-12-21T07:31:17.626948+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-20",
       "stories": [
+        {
+          "id": "d91e676e84c81475",
+          "headline": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
+          "link": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs",
+          "category": "Community",
+          "published_at": "2026-12-17T23:45+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "pv magazine Australia",
+              "url": "https://www.pv-magazine-australia.com/2026/12/18/ausgrid-boosts-its-energy-storage-as-a-service-program-with-seven-community-battery-installs",
+              "published_at": "2026-12-17T23:45+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ef4a681481efd8e7",
           "headline": "‘Survival supermarket’ in support of Big Issue opening at Tottenham Court Road this weekend",
@@ -26,6 +42,31 @@
           ],
           "released_at": "2026-12-20T10:30:01.110308+00:00",
           "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
+      "key": "2026-12-19",
+      "stories": [
+        {
+          "id": "18d6c6ac1ff6066b",
+          "headline": "CMAT scores her first UK No. 1 single",
+          "link": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single",
+          "category": "World",
+          "published_at": "2026-12-18T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RTÉ",
+              "url": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single",
+              "published_at": "2026-12-18T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
           "new_today": false,
           "archived": true
         }
@@ -50,6 +91,26 @@
             }
           ],
           "released_at": "2026-12-18T08:31:17.888989+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "c8223fd443d0930b",
+          "headline": "PMC clears ₹8.94-crore glass bridge to Sarasbaug temple",
+          "link": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html",
+          "category": "World",
+          "published_at": "2026-12-18T07:40+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/pune-news/pmc-clears-8-94-crore-glass-bridge-to-sarasbaug-temple-101797532808695.html",
+              "published_at": "2026-12-18T07:40+05:30"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
           "edition": "2026-12-18",
           "new_today": false,
           "archived": true
@@ -94,6 +155,46 @@
             }
           ],
           "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "8bc7d311459023e1",
+          "headline": "Bohemian Bakery opens fifth store, two more on the horizon",
+          "link": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon",
+          "category": "World",
+          "published_at": "2026-12-18T03:17+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Press",
+              "url": "https://www.thepress.co.nz/nz-news/361137785/bohemian-bakery-opens-fifth-store-two-more-horizon",
+              "published_at": "2026-12-18T03:17+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T11:30:00.614486+00:00",
+          "edition": "2026-12-18",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "714005524145ee7b",
+          "headline": "Downer to build Cambridge to Piarere Expressway extension",
+          "link": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
+          "category": "World",
+          "published_at": "2026-12-18T01:46+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Waikato Times",
+              "url": "https://www.waikatotimes.co.nz/nz-news/361137745/downer-build-cambridge-piarere-expressway-extension",
+              "published_at": "2026-12-18T01:46+00:00"
+            }
+          ],
+          "released_at": "2026-12-18T14:33:17.314506+00:00",
           "edition": "2026-12-18",
           "new_today": false,
           "archived": true
