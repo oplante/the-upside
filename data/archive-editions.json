@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-21T18:27:30.468657+00:00",
+  "generated_at": "2026-12-21T18:30:42.366851+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "33c9a729cf84a143",
+          "headline": "Day 2 of Repertwahr: Poetry, punchlines and music keep spirits high",
+          "link": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
+          "category": "Culture",
+          "published_at": "2026-12-18T22:52+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/lucknow-news/day-2-of-repertwahr-poetry-punchlines-and-music-keep-spirits-high-101797614547772.html",
+              "published_at": "2026-12-18T22:52+05:30"
+            }
+          ],
+          "released_at": "2026-12-21T14:30:00.756779+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a063698b4b8b28d9",
           "headline": "GCSE exam pilot helping reduce local NEET numbers is expanding to support more young people",
