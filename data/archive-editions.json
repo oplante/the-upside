@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:30:48.322108+00:00",
+  "generated_at": "2026-12-21T00:00:49.599141+00:00",
   "days": 30,
   "editions": [
     {
@@ -3783,85 +3783,6 @@
           ],
           "released_at": "2026-11-21T16:00:00.524430+00:00",
           "edition": "2026-11-21",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-20",
-      "stories": [
-        {
-          "id": "70a6534056e1fc14",
-          "headline": "Pill to treat pancreatic cancer hailed as ‘biggest breakthrough in decades’",
-          "link": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-          "category": "Health",
-          "published_at": "2026-11-20T09:36:10+00:00",
-          "summary": "In one in 12 of the patients given the drug, daraxonrasib, during a trial, the cancer became undetectable, and the tumours stopped growing in almost all of the 61 patients.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "The Guardian Science",
-              "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-              "published_at": "2026-11-20T09:36:10+00:00"
-            }
-          ],
-          "released_at": "2026-11-20T16:00:43.091544+00:00",
-          "edition": "2026-11-20",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "164c7a046292f0b1",
-          "headline": "CAR-T therapy helps stiff person syndrome patients walk and work again",
-          "link": "https://www.optimistdaily.com/2026/11/car-t-therapy-helps-stiff-person-syndrome-patients-walk-and-work-again/",
-          "category": "Health",
-          "published_at": "2026-11-20T00:00:07+00:00",
-          "summary": "A cell therapy built to fight cancer is helping people with stiff person syndrome get back on their feet.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Optimist Daily",
-              "url": "https://www.optimistdaily.com/2026/11/car-t-therapy-helps-stiff-person-syndrome-patients-walk-and-work-again/",
-              "published_at": "2026-11-20T00:00:07+00:00"
-            }
-          ],
-          "released_at": "2026-11-20T16:00:43.091544+00:00",
-          "edition": "2026-11-20",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "a30b668c8bdd1ddc",
-          "headline": "Every Tuesday, this private chef turns ‘random’ food bank donations into 100 meals for people in need",
-          "link": "https://www.goodgoodgood.co/articles/toronto-chef-food-bank-maddy-goldberg",
-          "category": "Community",
-          "published_at": "2026-11-19T17:56:00+00:00",
-          "summary": "Maddy Goldberg studied social work before diving into the culinary arts.",
-          "impact": {
-            "value": "100",
-            "label": "meals for people in need"
-          },
-          "source_count": 3,
-          "sources": [
-            {
-              "name": "Good Good Good",
-              "url": "https://www.goodgoodgood.co/articles/toronto-chef-food-bank-maddy-goldberg",
-              "published_at": "2026-11-19T17:56:00+00:00"
-            },
-            {
-              "name": "DailyGood",
-              "url": "https://www.dailygood.org/view.php?qid=10894",
-              "published_at": "2026-11-21T08:00:00+00:00"
-            },
-            {
-              "name": "Good News Network",
-              "url": "https://www.goodnewsnetwork.org/every-tuesday-this-chef-cooks-for-100-people-in-need-using-random-food-bank-ingredients/",
-              "published_at": "2026-11-20T12:30:29+00:00"
-            }
-          ],
-          "released_at": "2026-11-20T16:00:43.091544+00:00",
-          "edition": "2026-11-20",
           "new_today": false,
           "archived": true
         }
