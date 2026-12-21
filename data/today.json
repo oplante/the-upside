@@ -63,11 +63,87 @@
     {
       "n": 4,
       "story_ids": [
+        "ebae829b51c4de34"
+      ],
+      "segments": [
+        {
+          "text": "After that comes Telangana Today: "
+        },
+        {
+          "text": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
+          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "370fde6652b4d5fe"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from VietnamPlus: "
+        },
+        {
+          "text": "Young entrepreneur turns Hre cultural heritage into tourism asset",
+          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "b3efb3cd56d0a8f4"
+      ],
+      "segments": [
+        {
+          "text": "Next up is IOL: "
+        },
+        {
+          "text": "E. coli levels improve at Durban beaches as all swimming spots remain open",
+          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 7,
+      "story_ids": [
+        "439050c6defd17a5"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Taipei Times: "
+        },
+        {
+          "text": "Raphinha double helps 10-man Barca beat Sociedad",
+          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 8,
+      "story_ids": [
         "31f636511dab2c43"
       ],
       "segments": [
         {
-          "text": "After that comes Donegal Daily: "
+          "text": "The eighth story is Donegal Daily: "
         },
         {
           "text": "Strong first half drives MacCumhaills to U21 Hurling title",
@@ -80,13 +156,32 @@
       "written": false
     },
     {
-      "n": 5,
+      "n": 9,
+      "story_ids": [
+        "d6514b876aef8f47"
+      ],
+      "segments": [
+        {
+          "text": "The ninth story comes from Otago Daily Times: "
+        },
+        {
+          "text": "Jones wins inaugural Invercargill Open",
+          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 10,
       "story_ids": [
         "2f2dde550ab1193b"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from BBC News: "
+          "text": "Next comes BBC News: "
         },
         {
           "text": "Digs unearth 120,000 treasures but 'not all gold'",
@@ -99,13 +194,13 @@
       "written": false
     },
     {
-      "n": 6,
+      "n": 11,
       "story_ids": [
         "177750637ef1e059"
       ],
       "segments": [
         {
-          "text": "Next up is RTÉ News: "
+          "text": "Then there is RTÉ News: "
         },
         {
           "text": "Families reunited for Christmas at Dublin Airport",
@@ -119,9 +214,9 @@
     }
   ],
   "is_today": true,
-  "total": 6,
-  "shown": 6,
-  "opening": "Today's edition has six things.",
+  "total": 11,
+  "shown": 11,
+  "opening": "Today's edition has eleven things.",
   "themes": [
     {
       "id": "science-health",
@@ -157,14 +252,55 @@
       ]
     },
     {
+      "id": "sport-culture",
+      "title": "Sport and culture",
+      "items": [
+        {
+          "id": "ebae829b51c4de34",
+          "headline": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
+          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
+          "source": "Telangana Today",
+          "category": "World"
+        },
+        {
+          "id": "370fde6652b4d5fe",
+          "headline": "Young entrepreneur turns Hre cultural heritage into tourism asset",
+          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp",
+          "source": "VietnamPlus",
+          "category": "Culture"
+        },
+        {
+          "id": "b3efb3cd56d0a8f4",
+          "headline": "E. coli levels improve at Durban beaches as all swimming spots remain open",
+          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
+          "source": "IOL",
+          "category": "World"
+        }
+      ]
+    },
+    {
       "id": "world",
       "title": "Around the world",
       "items": [
+        {
+          "id": "439050c6defd17a5",
+          "headline": "Raphinha double helps 10-man Barca beat Sociedad",
+          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
+          "source": "Taipei Times",
+          "category": "World"
+        },
         {
           "id": "31f636511dab2c43",
           "headline": "Strong first half drives MacCumhaills to U21 Hurling title",
           "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134",
           "source": "Donegal Daily",
+          "category": "World"
+        },
+        {
+          "id": "d6514b876aef8f47",
+          "headline": "Jones wins inaugural Invercargill Open",
+          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
+          "source": "Otago Daily Times",
           "category": "World"
         },
         {
@@ -184,6 +320,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-21T08:31:04.723217+00:00",
+  "latest_release": "2026-12-21T11:49:50.257837+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T11:00:53.475371+00:00",
+  "generated_at": "2026-12-21T11:50:41.932605+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 59, held for review 250, rejected 886. Carried 121 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 27. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 60, held for review 249, rejected 891. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 23. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -48,6 +48,32 @@
       "edition": "2026-12-21"
     },
     {
+      "id": "439050c6defd17a5",
+      "headline": "Raphinha double helps 10-man Barca beat Sociedad",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
+          "published_at": "2026-12-21T00:00+08:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-21T00:00+08:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T11:49:50.257837+00:00",
+      "edition": "2026-12-21"
+    },
+    {
       "id": "31f636511dab2c43",
       "headline": "Strong first half drives MacCumhaills to U21 Hurling title",
       "summary": "",
@@ -71,6 +97,84 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-21T08:31:04.723217+00:00",
+      "edition": "2026-12-21"
+    },
+    {
+      "id": "d6514b876aef8f47",
+      "headline": "Jones wins inaugural Invercargill Open",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Otago Daily Times",
+          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
+          "published_at": "2026-12-20T16:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-20T16:30+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T11:49:50.257837+00:00",
+      "edition": "2026-12-21"
+    },
+    {
+      "id": "ebae829b51c4de34",
+      "headline": "Joshitha leads Telangana\u2019s gold-medal charge on 10th day of KIYG",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
+          "published_at": "2026-12-20T14:00+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-20T14:00+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T11:49:50.257837+00:00",
+      "edition": "2026-12-21"
+    },
+    {
+      "id": "370fde6652b4d5fe",
+      "headline": "Young entrepreneur turns Hre cultural heritage into tourism asset",
+      "summary": "",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp",
+          "published_at": "2026-12-20T13:30+07:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-20T13:30+07:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T11:49:50.257837+00:00",
       "edition": "2026-12-21"
     },
     {
@@ -366,6 +470,32 @@
       "new_today": false,
       "released_at": "2026-12-19T10:32:01.596602+00:00",
       "edition": "2026-12-19"
+    },
+    {
+      "id": "b3efb3cd56d0a8f4",
+      "headline": "E. coli levels improve at Durban beaches as all swimming spots remain open",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "IOL",
+          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
+          "published_at": "2026-12-19T04:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-19T04:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-21T11:49:50.257837+00:00",
+      "edition": "2026-12-21"
     },
     {
       "id": "6ddd4f7ebe53985d",
