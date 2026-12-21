@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T08:31:58.891265+00:00",
+  "generated_at": "2026-12-21T09:17:08.499933+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1072 headlines. Accepted 58, held for review 252, rejected 886. Carried 125 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 58, held for review 252, rejected 888. Carried 124 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 25. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
