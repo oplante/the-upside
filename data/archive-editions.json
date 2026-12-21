@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:32:53.966957+00:00",
+  "generated_at": "2026-12-21T10:00:47.891586+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-19",
       "stories": [
+        {
+          "id": "a0db397d3fbcd321",
+          "headline": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+          "link": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management",
+          "category": "Health",
+          "published_at": "2026-12-18T09:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Pharmaceutical Technology",
+              "url": "https://www.pharmaceutical-technology.com/news/novos-glemway-fda-chronic-weight-management",
+              "published_at": "2026-12-18T09:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "18d6c6ac1ff6066b",
           "headline": "CMAT scores her first UK No. 1 single",
