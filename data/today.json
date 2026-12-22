@@ -211,31 +211,12 @@
         }
       ],
       "written": false
-    },
-    {
-      "n": 12,
-      "story_ids": [
-        "184c63cedbdd1657"
-      ],
-      "segments": [
-        {
-          "text": "After that comes BBC News: "
-        },
-        {
-          "text": "Onboard sleigh with Maltby's most photographed helper",
-          "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
     }
   ],
   "is_today": false,
-  "total": 12,
-  "shown": 12,
-  "opening": "The Monday 21 December edition has twelve things.",
+  "total": 11,
+  "shown": 11,
+  "opening": "The Monday 21 December edition has eleven things.",
   "themes": [
     {
       "id": "science-health",
@@ -329,13 +310,6 @@
           "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
           "source": "ABC News",
           "category": "Business"
-        },
-        {
-          "id": "184c63cedbdd1657",
-          "headline": "Onboard sleigh with Maltby's most photographed helper",
-          "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
-          "source": "BBC News",
-          "category": "World"
         }
       ]
     }
