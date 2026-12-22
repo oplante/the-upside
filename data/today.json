@@ -1,20 +1,20 @@
 {
-  "edition": "2026-12-21",
-  "edition_label": "Monday 21 December",
+  "edition": "2026-12-22",
+  "edition_label": "Tuesday 22 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "1a384adcf4bbc348"
+        "d9853e56f185a4cb"
       ],
       "segments": [
         {
-          "text": "The first story comes from Medical Xpress: "
+          "text": "The first story comes from Pharmaceutical Technology: "
         },
         {
-          "text": "Opioid prescribing falls after doctors are asked to justify treatment",
-          "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html"
+          "text": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+          "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle"
         },
         {
           "text": "."
@@ -25,15 +25,15 @@
     {
       "n": 2,
       "story_ids": [
-        "e1c97afae1ffd90d"
+        "c869e29aaabed1c3"
       ],
       "segments": [
         {
-          "text": "Next comes The Better India: "
+          "text": "Next comes MedPage Today: "
         },
         {
-          "text": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
-          "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451"
+          "text": "FDA Approves New Blood Pressure Drug",
+          "url": "https://www.medpagetoday.com/cardiology/hypertension/124374"
         },
         {
           "text": "."
@@ -44,15 +44,15 @@
     {
       "n": 3,
       "story_ids": [
-        "ebae829b51c4de34"
+        "4eebc4200056a408"
       ],
       "segments": [
         {
-          "text": "Then there is Telangana Today: "
+          "text": "Then there is ABC News: "
         },
         {
-          "text": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
-          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg"
+          "text": "Endangered seahorses find new home beneath Sydney Harbour's boats",
+          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"
         },
         {
           "text": "."
@@ -63,15 +63,15 @@
     {
       "n": 4,
       "story_ids": [
-        "370fde6652b4d5fe"
+        "c031ddaf812dc6c8"
       ],
       "segments": [
         {
-          "text": "After that comes VietnamPlus: "
+          "text": "After that comes BBC News: "
         },
         {
-          "text": "Young entrepreneur turns Hre cultural heritage into tourism asset",
-          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp"
+          "text": "Donated Christmas jumpers spread some festive cheer",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro"
         },
         {
           "text": "."
@@ -82,15 +82,15 @@
     {
       "n": 5,
       "story_ids": [
-        "46341c06e00171b1"
+        "50d8cec348e1a7ad"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from The Press: "
+          "text": "The fifth story comes from RNZ: "
         },
         {
-          "text": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
-          "url": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says"
+          "text": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
+          "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park"
         },
         {
           "text": "."
@@ -101,15 +101,15 @@
     {
       "n": 6,
       "story_ids": [
-        "439050c6defd17a5"
+        "f459a5ea17c5cc07"
       ],
       "segments": [
         {
-          "text": "Next up is Taipei Times: "
+          "text": "Next up is Nation.Cymru: "
         },
         {
-          "text": "Raphinha double helps 10-man Barca beat Sociedad",
-          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831"
+          "text": "Hardworking goat rewarded for helping to care for Wales' historic sites",
+          "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites"
         },
         {
           "text": "."
@@ -120,15 +120,15 @@
     {
       "n": 7,
       "story_ids": [
-        "31f636511dab2c43"
+        "acde5d8289e7c9a8"
       ],
       "segments": [
         {
           "text": "Then comes Donegal Daily: "
         },
         {
-          "text": "Strong first half drives MacCumhaills to U21 Hurling title",
-          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134"
+          "text": "Letterkenny water upgrade wrapped up for Christmas",
+          "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175"
         },
         {
           "text": "."
@@ -139,72 +139,15 @@
     {
       "n": 8,
       "story_ids": [
-        "d6514b876aef8f47"
+        "bb1883eefb6756cd"
       ],
       "segments": [
         {
-          "text": "The eighth story is Otago Daily Times: "
+          "text": "The eighth story is MedPage Today: "
         },
         {
-          "text": "Jones wins inaugural Invercargill Open",
-          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 9,
-      "story_ids": [
-        "2f2dde550ab1193b"
-      ],
-      "segments": [
-        {
-          "text": "The ninth story comes from BBC News: "
-        },
-        {
-          "text": "Digs unearth 120,000 treasures but 'not all gold'",
-          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 10,
-      "story_ids": [
-        "177750637ef1e059"
-      ],
-      "segments": [
-        {
-          "text": "Next comes RTÉ News: "
-        },
-        {
-          "text": "Families reunited for Christmas at Dublin Airport",
-          "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 11,
-      "story_ids": [
-        "c67afc96a9f7eb9d"
-      ],
-      "segments": [
-        {
-          "text": "Then there is ABC News: "
-        },
-        {
-          "text": "Husband and wife quit their jobs to build the game they wanted to play",
-          "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"
+          "text": "Esketamine Generic Approved for Depression",
+          "url": "https://www.medpagetoday.com/psychiatry/depression/124383"
         },
         {
           "text": "."
@@ -213,48 +156,41 @@
       "written": false
     }
   ],
-  "is_today": false,
-  "total": 11,
-  "shown": 11,
-  "opening": "The Monday 21 December edition has eleven things.",
+  "is_today": true,
+  "total": 8,
+  "shown": 8,
+  "opening": "Today's edition has eight things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "1a384adcf4bbc348",
-          "headline": "Opioid prescribing falls after doctors are asked to justify treatment",
-          "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
-          "source": "Medical Xpress",
+          "id": "d9853e56f185a4cb",
+          "headline": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+          "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle",
+          "source": "Pharmaceutical Technology",
           "category": "Health"
         },
         {
-          "id": "e1c97afae1ffd90d",
-          "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
-          "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
-          "source": "The Better India",
+          "id": "c869e29aaabed1c3",
+          "headline": "FDA Approves New Blood Pressure Drug",
+          "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
+          "source": "MedPage Today",
           "category": "Health"
         }
       ]
     },
     {
-      "id": "sport-culture",
-      "title": "Sport and culture",
+      "id": "nature-climate",
+      "title": "Nature and climate",
       "items": [
         {
-          "id": "ebae829b51c4de34",
-          "headline": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
-          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
-          "source": "Telangana Today",
-          "category": "World"
-        },
-        {
-          "id": "370fde6652b4d5fe",
-          "headline": "Young entrepreneur turns Hre cultural heritage into tourism asset",
-          "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp",
-          "source": "VietnamPlus",
-          "category": "Culture"
+          "id": "4eebc4200056a408",
+          "headline": "Endangered seahorses find new home beneath Sydney Harbour's boats",
+          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
+          "source": "ABC News",
+          "category": "Environment"
         }
       ]
     },
@@ -263,57 +199,43 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "46341c06e00171b1",
-          "headline": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
-          "url": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
-          "source": "The Press",
-          "category": "World"
-        },
-        {
-          "id": "439050c6defd17a5",
-          "headline": "Raphinha double helps 10-man Barca beat Sociedad",
-          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
-          "source": "Taipei Times",
-          "category": "World"
-        },
-        {
-          "id": "31f636511dab2c43",
-          "headline": "Strong first half drives MacCumhaills to U21 Hurling title",
-          "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134",
-          "source": "Donegal Daily",
-          "category": "World"
-        },
-        {
-          "id": "d6514b876aef8f47",
-          "headline": "Jones wins inaugural Invercargill Open",
-          "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
-          "source": "Otago Daily Times",
-          "category": "World"
-        },
-        {
-          "id": "2f2dde550ab1193b",
-          "headline": "Digs unearth 120,000 treasures but 'not all gold'",
-          "url": "https://www.bbc.co.uk/news/articles/cq622rrlewn7o",
+          "id": "c031ddaf812dc6c8",
+          "headline": "Donated Christmas jumpers spread some festive cheer",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
           "source": "BBC News",
           "category": "World"
         },
         {
-          "id": "177750637ef1e059",
-          "headline": "Families reunited for Christmas at Dublin Airport",
-          "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
-          "source": "RTÉ News",
+          "id": "50d8cec348e1a7ad",
+          "headline": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
+          "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park",
+          "source": "RNZ",
           "category": "World"
         },
         {
-          "id": "c67afc96a9f7eb9d",
-          "headline": "Husband and wife quit their jobs to build the game they wanted to play",
-          "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
-          "source": "ABC News",
-          "category": "Business"
+          "id": "f459a5ea17c5cc07",
+          "headline": "Hardworking goat rewarded for helping to care for Wales' historic sites",
+          "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
+          "source": "Nation.Cymru",
+          "category": "World"
+        },
+        {
+          "id": "acde5d8289e7c9a8",
+          "headline": "Letterkenny water upgrade wrapped up for Christmas",
+          "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175",
+          "source": "Donegal Daily",
+          "category": "World"
+        },
+        {
+          "id": "bb1883eefb6756cd",
+          "headline": "Esketamine Generic Approved for Depression",
+          "url": "https://www.medpagetoday.com/psychiatry/depression/124383",
+          "source": "MedPage Today",
+          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-21T18:26:47.809009+00:00",
+  "latest_release": "2026-12-22T08:28:19.252217+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

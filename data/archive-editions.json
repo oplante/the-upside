@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-22T07:30:38.041448+00:00",
+  "generated_at": "2026-12-22T08:28:58.878076+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "184c63cedbdd1657",
+          "headline": "Onboard sleigh with Maltby's most photographed helper",
+          "link": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
+          "category": "World",
+          "published_at": "2026-12-19T07:16+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6qx5n9yxz01o",
+              "published_at": "2026-12-19T07:16+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T14:30:00.756779+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "b3efb3cd56d0a8f4",
           "headline": "E. coli levels improve at Durban beaches as all swimming spots remain open",
@@ -90,6 +110,26 @@
     {
       "key": "2026-12-20",
       "stories": [
+        {
+          "id": "f580e91844d0a29f",
+          "headline": "Former patient donates Christmas gifts to service",
+          "link": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
+          "category": "Health",
+          "published_at": "2026-12-19T07:19+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6y0xx0pe09ko",
+              "published_at": "2026-12-19T07:19+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d91e676e84c81475",
           "headline": "Ausgrid boosts its energy-storage- as-a-service program with seven community battery installs",
