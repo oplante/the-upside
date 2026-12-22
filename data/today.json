@@ -63,11 +63,30 @@
     {
       "n": 4,
       "story_ids": [
+        "698ea07fd0f3efdf"
+      ],
+      "segments": [
+        {
+          "text": "After that comes Otago Daily Times: "
+        },
+        {
+          "text": "Donated bears bring holiday cheer",
+          "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
         "c031ddaf812dc6c8"
       ],
       "segments": [
         {
-          "text": "After that comes BBC News: "
+          "text": "The fifth story comes from BBC News: "
         },
         {
           "text": "Donated Christmas jumpers spread some festive cheer",
@@ -80,13 +99,13 @@
       "written": false
     },
     {
-      "n": 5,
+      "n": 6,
       "story_ids": [
         "50d8cec348e1a7ad"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from RNZ: "
+          "text": "Next up is RNZ: "
         },
         {
           "text": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
@@ -99,13 +118,32 @@
       "written": false
     },
     {
-      "n": 6,
+      "n": 7,
+      "story_ids": [
+        "25fc98b8f247ee6f"
+      ],
+      "segments": [
+        {
+          "text": "Then comes Nation.Cymru: "
+        },
+        {
+          "text": "Remote Welsh communities benefit from improved 4G coverage as 61 upgraded masts go live",
+          "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 8,
       "story_ids": [
         "f459a5ea17c5cc07"
       ],
       "segments": [
         {
-          "text": "Next up is Nation.Cymru: "
+          "text": "The eighth story is Nation.Cymru: "
         },
         {
           "text": "Hardworking goat rewarded for helping to care for Wales' historic sites",
@@ -118,13 +156,13 @@
       "written": false
     },
     {
-      "n": 7,
+      "n": 9,
       "story_ids": [
         "acde5d8289e7c9a8"
       ],
       "segments": [
         {
-          "text": "Then comes Donegal Daily: "
+          "text": "The ninth story comes from Donegal Daily: "
         },
         {
           "text": "Letterkenny water upgrade wrapped up for Christmas",
@@ -137,13 +175,13 @@
       "written": false
     },
     {
-      "n": 8,
+      "n": 10,
       "story_ids": [
         "bb1883eefb6756cd"
       ],
       "segments": [
         {
-          "text": "The eighth story is MedPage Today: "
+          "text": "Next comes MedPage Today: "
         },
         {
           "text": "Esketamine Generic Approved for Depression",
@@ -157,9 +195,9 @@
     }
   ],
   "is_today": true,
-  "total": 8,
-  "shown": 8,
-  "opening": "Today's edition has eight things.",
+  "total": 10,
+  "shown": 10,
+  "opening": "Today's edition has ten things.",
   "themes": [
     {
       "id": "science-health",
@@ -191,6 +229,13 @@
           "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
           "source": "ABC News",
           "category": "Environment"
+        },
+        {
+          "id": "698ea07fd0f3efdf",
+          "headline": "Donated bears bring holiday cheer",
+          "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs",
+          "source": "Otago Daily Times",
+          "category": "Environment"
         }
       ]
     },
@@ -210,6 +255,13 @@
           "headline": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
           "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park",
           "source": "RNZ",
+          "category": "World"
+        },
+        {
+          "id": "25fc98b8f247ee6f",
+          "headline": "Remote Welsh communities benefit from improved 4G coverage as 61 upgraded masts go live",
+          "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
+          "source": "Nation.Cymru",
           "category": "World"
         },
         {
@@ -236,6 +288,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-22T08:28:19.252217+00:00",
+  "latest_release": "2026-12-22T11:30:00.838375+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
