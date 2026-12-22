@@ -251,10 +251,10 @@
       "written": false
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 13,
   "shown": 13,
-  "opening": "Today's edition has 13 things.",
+  "opening": "The Monday 21 December edition has 13 things.",
   "themes": [
     {
       "id": "science-health",

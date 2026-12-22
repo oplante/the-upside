@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T23:30:43.739711+00:00",
+  "generated_at": "2026-12-22T00:00:43.490207+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 52, held for review 256, rejected 879. Carried 110 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 19. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 51, held for review 257, rejected 877. Carried 108 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-21T18:26:47.809009+00:00",
       "edition": "2026-12-21"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-21T18:26:47.809009+00:00",
       "edition": "2026-12-21"
     },
@@ -95,7 +95,7 @@
       "link": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-21T08:31:04.723217+00:00",
       "edition": "2026-12-21"
     },
@@ -608,9 +608,9 @@
     }
   ],
   "archive": {
-    "editions": 27,
-    "stories": 198,
+    "editions": 26,
+    "stories": 196,
     "newest": "2026-12-21",
-    "oldest": "2026-11-21"
+    "oldest": "2026-11-22"
   }
 }
