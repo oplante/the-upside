@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:38:31.401185+00:00",
+  "generated_at": "2026-12-22T06:27:09.979603+00:00",
   "days": 30,
   "editions": [
     {
@@ -115,6 +115,26 @@
     {
       "key": "2026-12-19",
       "stories": [
+        {
+          "id": "3c3e9195b27dd9df",
+          "headline": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+          "link": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+          "category": "Environment",
+          "published_at": "2026-12-19T04:30:37+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+              "published_at": "2026-12-19T04:30:37+00:00"
+            }
+          ],
+          "released_at": "2026-12-19T10:32:01.596602+00:00",
+          "edition": "2026-12-19",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6ddd4f7ebe53985d",
           "headline": "Dominica State College restores Physics, continues Geography offering",

@@ -82,30 +82,11 @@
     {
       "n": 5,
       "story_ids": [
-        "b3efb3cd56d0a8f4"
-      ],
-      "segments": [
-        {
-          "text": "The fifth story comes from IOL: "
-        },
-        {
-          "text": "E. coli levels improve at Durban beaches as all swimming spots remain open",
-          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 6,
-      "story_ids": [
         "46341c06e00171b1"
       ],
       "segments": [
         {
-          "text": "Next up is The Press: "
+          "text": "The fifth story comes from The Press: "
         },
         {
           "text": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
@@ -118,13 +99,13 @@
       "written": false
     },
     {
-      "n": 7,
+      "n": 6,
       "story_ids": [
         "439050c6defd17a5"
       ],
       "segments": [
         {
-          "text": "Then comes Taipei Times: "
+          "text": "Next up is Taipei Times: "
         },
         {
           "text": "Raphinha double helps 10-man Barca beat Sociedad",
@@ -137,13 +118,13 @@
       "written": false
     },
     {
-      "n": 8,
+      "n": 7,
       "story_ids": [
         "31f636511dab2c43"
       ],
       "segments": [
         {
-          "text": "The eighth story is Donegal Daily: "
+          "text": "Then comes Donegal Daily: "
         },
         {
           "text": "Strong first half drives MacCumhaills to U21 Hurling title",
@@ -156,13 +137,13 @@
       "written": false
     },
     {
-      "n": 9,
+      "n": 8,
       "story_ids": [
         "d6514b876aef8f47"
       ],
       "segments": [
         {
-          "text": "The ninth story comes from Otago Daily Times: "
+          "text": "The eighth story is Otago Daily Times: "
         },
         {
           "text": "Jones wins inaugural Invercargill Open",
@@ -175,13 +156,13 @@
       "written": false
     },
     {
-      "n": 10,
+      "n": 9,
       "story_ids": [
         "2f2dde550ab1193b"
       ],
       "segments": [
         {
-          "text": "Next comes BBC News: "
+          "text": "The ninth story comes from BBC News: "
         },
         {
           "text": "Digs unearth 120,000 treasures but 'not all gold'",
@@ -194,13 +175,13 @@
       "written": false
     },
     {
-      "n": 11,
+      "n": 10,
       "story_ids": [
         "177750637ef1e059"
       ],
       "segments": [
         {
-          "text": "Then there is RTÉ News: "
+          "text": "Next comes RTÉ News: "
         },
         {
           "text": "Families reunited for Christmas at Dublin Airport",
@@ -213,13 +194,13 @@
       "written": false
     },
     {
-      "n": 12,
+      "n": 11,
       "story_ids": [
         "c67afc96a9f7eb9d"
       ],
       "segments": [
         {
-          "text": "After that comes ABC News: "
+          "text": "Then there is ABC News: "
         },
         {
           "text": "Husband and wife quit their jobs to build the game they wanted to play",
@@ -232,13 +213,13 @@
       "written": false
     },
     {
-      "n": 13,
+      "n": 12,
       "story_ids": [
         "184c63cedbdd1657"
       ],
       "segments": [
         {
-          "text": "The thirteenth story comes from BBC News: "
+          "text": "After that comes BBC News: "
         },
         {
           "text": "Onboard sleigh with Maltby's most photographed helper",
@@ -252,9 +233,9 @@
     }
   ],
   "is_today": false,
-  "total": 13,
-  "shown": 13,
-  "opening": "The Monday 21 December edition has 13 things.",
+  "total": 12,
+  "shown": 12,
+  "opening": "The Monday 21 December edition has twelve things.",
   "themes": [
     {
       "id": "science-health",
@@ -293,13 +274,6 @@
           "url": "https://en.vietnamplus.vn/young-entrepreneur-turns-hre-cultural-heritage-into-tourism-asset-post357415.vnp",
           "source": "VietnamPlus",
           "category": "Culture"
-        },
-        {
-          "id": "b3efb3cd56d0a8f4",
-          "headline": "E. coli levels improve at Durban beaches as all swimming spots remain open",
-          "url": "https://iol.co.za/dailynews/news/2026-12-19-e-coli-levels-improve-at-durban-beaches-as-all-swimming-spots-remain-open",
-          "source": "IOL",
-          "category": "World"
         }
       ]
     },
