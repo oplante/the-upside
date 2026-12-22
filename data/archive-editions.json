@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:28:30.207905+00:00",
+  "generated_at": "2026-12-22T18:30:39.112340+00:00",
   "days": 30,
   "editions": [
     {
@@ -110,6 +110,31 @@
     {
       "key": "2026-12-20",
       "stories": [
+        {
+          "id": "714ea1b28b416575",
+          "headline": "Extra £1m approved for skate park projects in Welsh city",
+          "link": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+          "category": "World",
+          "published_at": "2026-12-19T17:13+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+              "published_at": "2026-12-19T17:13+00:00"
+            },
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/index.php/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
+              "published_at": "2026-12-19T17:13+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ec55a5568aac5aa7",
           "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
