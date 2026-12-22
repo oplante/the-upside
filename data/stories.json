@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T14:30:45.121054+00:00",
+  "generated_at": "2026-12-22T15:50:25.680053+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 33, held for review 267, rejected 904. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1075 headlines. Accepted 38, held for review 265, rejected 893. Carried 123 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -680,37 +680,11 @@
       "new_today": false,
       "released_at": "2026-12-20T10:30:01.110308+00:00",
       "edition": "2026-12-20"
-    },
-    {
-      "id": "ec55a5568aac5aa7",
-      "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa.",
-      "category": "Sports",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-          "published_at": "2026-12-19T15:36:58+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-19T15:36:58+00:00",
-      "positivity_score": 52,
-      "positivity_reason": "positive cues: saved, saves; multiple outcome cues",
-      "why_good": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-20T10:30:01.110308+00:00",
-      "edition": "2026-12-20"
     }
   ],
   "archive": {
     "editions": 26,
-    "stories": 203,
+    "stories": 205,
     "newest": "2026-12-21",
     "oldest": "2026-11-22"
   }

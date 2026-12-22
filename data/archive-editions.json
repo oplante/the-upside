@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:30:41.182482+00:00",
+  "generated_at": "2026-12-22T15:50:21.860079+00:00",
   "days": 30,
   "editions": [
     {
@@ -110,6 +110,46 @@
     {
       "key": "2026-12-20",
       "stories": [
+        {
+          "id": "ec55a5568aac5aa7",
+          "headline": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+          "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+          "category": "Sports",
+          "published_at": "2026-12-19T15:36:58+00:00",
+          "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+              "published_at": "2026-12-19T15:36:58+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "d618be6a4ca0e4d1",
+          "headline": "New murals transform historic Welsh market hall",
+          "link": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
+          "category": "Business",
+          "published_at": "2026-12-19T14:04+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
+              "published_at": "2026-12-19T14:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-20T10:30:01.110308+00:00",
+          "edition": "2026-12-20",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "0bbd74996b91b590",
           "headline": "Siġġiewi gets 600-metre walking and cycling path, 74 new parking spaces",
