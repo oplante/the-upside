@@ -3,6 +3,18 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "6b33630192ea735d",
+      "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "summary": "",
+      "why_good": "",
+      "source": "Phys.org",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "released_at": "2026-12-22T14:30:01.544816+00:00",
+      "in_list": true
+    },
+    {
       "id": "c031ddaf812dc6c8",
       "headline": "Donated Christmas jumpers spread some festive cheer",
       "summary": "",

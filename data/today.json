@@ -139,14 +139,21 @@
     }
   ],
   "is_today": true,
-  "total": 10,
-  "shown": 10,
-  "opening": "Today's edition has ten things.",
+  "total": 11,
+  "shown": 11,
+  "opening": "Today's edition has eleven things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
+        {
+          "id": "6b33630192ea735d",
+          "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+          "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+          "source": "Phys.org",
+          "category": "Science"
+        },
         {
           "id": "d9853e56f185a4cb",
           "headline": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
@@ -232,7 +239,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-22T11:30:00.838375+00:00",
+  "latest_release": "2026-12-22T14:30:01.544816+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T14:00:43.447319+00:00",
+  "generated_at": "2026-12-22T14:30:45.121054+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 277, rejected 888. Carried 125 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 33, held for review 267, rejected 904. Carried 126 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -45,6 +45,37 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-22T11:30:00.838375+00:00",
+      "edition": "2026-12-22"
+    },
+    {
+      "id": "6b33630192ea735d",
+      "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+          "published_at": "2026-12-22T07:23:27+00:00"
+        },
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
+          "published_at": "2026-12-20T00:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "published_at": "2026-12-22T07:23:27+00:00",
+      "positivity_score": 51,
+      "positivity_reason": "positive cues: returns to, first time; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-22T14:30:01.544816+00:00",
       "edition": "2026-12-22"
     },
     {
@@ -343,14 +374,9 @@
           "name": "Taipei Times",
           "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
           "published_at": "2026-12-21T00:00+08:00"
-        },
-        {
-          "name": "Nile Post",
-          "url": "https://nilepost.co.ug/sports/395919/raphinha-double-as-10-man-barcelona-beat-real-sociedad",
-          "published_at": "2026-12-20T06:21+03:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "published_at": "2026-12-21T00:00+08:00",
       "positivity_score": 36,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
@@ -675,32 +701,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-20T10:30:01.110308+00:00",
-      "edition": "2026-12-20"
-    },
-    {
-      "id": "d618be6a4ca0e4d1",
-      "headline": "New murals transform historic Welsh market hall",
-      "summary": "",
-      "category": "Business",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
-          "published_at": "2026-12-19T14:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-19T14:04+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
       "impact": null,
       "no_lead": false,
       "new_today": false,
