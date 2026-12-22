@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T17:09:49.603599+00:00",
+  "generated_at": "2026-12-22T18:28:34.021490+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 40, held for review 271, rejected 886. Carried 125 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 10. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 31, held for review 270, rejected 897. Carried 123 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "bb585a62afe89bda",
+      "headline": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
+      "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct aurochs and straight-tusked elephant.",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+          "published_at": "2026-12-22T16:00:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T16:00:04+00:00",
+      "positivity_score": 60,
+      "positivity_reason": "positive cues: recovered; improvement framing of a grim topic",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-22T18:27:50.813111+00:00",
+      "edition": "2026-12-22"
+    },
     {
       "id": "d2dac1eb08f7202e",
       "headline": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 \u2013 in pictures",
@@ -649,37 +675,6 @@
       "new_today": false,
       "released_at": "2026-12-21T14:30:00.756779+00:00",
       "edition": "2026-12-21"
-    },
-    {
-      "id": "714ea1b28b416575",
-      "headline": "Extra \u00a31m approved for skate park projects in Welsh city",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
-          "published_at": "2026-12-19T17:13+00:00"
-        },
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/index.php/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
-          "published_at": "2026-12-19T17:13+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-19T17:13+00:00",
-      "positivity_score": 47,
-      "positivity_reason": "positive cues: approved; stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/news/extra-ps1m-approved-for-skate-park-projects-in-welsh-city",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-20T10:30:01.110308+00:00",
-      "edition": "2026-12-20"
     }
   ],
   "archive": {
