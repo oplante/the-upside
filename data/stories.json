@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T09:30:43.258937+00:00",
+  "generated_at": "2026-12-22T10:30:45.367057+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 33, held for review 265, rejected 889. Carried 110 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 32, held for review 269, rejected 890. Carried 114 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -654,40 +654,11 @@
       "new_today": false,
       "released_at": "2026-12-20T10:30:01.110308+00:00",
       "edition": "2026-12-20"
-    },
-    {
-      "id": "98884d6e95e208f3",
-      "headline": "Catholic school kids raise money to give 10,000 people clean water for lent",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Bailiwick Express",
-          "url": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
-          "published_at": "2026-12-19T09:46+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-19T09:46+00:00",
-      "positivity_score": 51,
-      "positivity_reason": "positive cues: clean water; stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bailiwickexpress.com/news-ge/catholic-school-kids-raise-money-to-give-10000-people-clean-water-for-lent",
-      "impact": {
-        "value": "10,000",
-        "label": "people clean water for lent"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-20T10:30:01.110308+00:00",
-      "edition": "2026-12-20"
     }
   ],
   "archive": {
     "editions": 26,
-    "stories": 201,
+    "stories": 202,
     "newest": "2026-12-21",
     "oldest": "2026-11-22"
   }
