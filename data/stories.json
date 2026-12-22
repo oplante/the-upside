@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T12:30:41.815337+00:00",
+  "generated_at": "2026-12-22T13:00:42.825311+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 36, held for review 271, rejected 887. Carried 117 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 35, held for review 273, rejected 887. Carried 117 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -701,32 +701,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://nation.cymru/news/new-murals-transform-historic-welsh-market-hall",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-20T10:30:01.110308+00:00",
-      "edition": "2026-12-20"
-    },
-    {
-      "id": "0bbd74996b91b590",
-      "headline": "Si\u0121\u0121iewi gets 600-metre walking and cycling path, 74 new parking spaces",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Times of Malta",
-          "url": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
-          "published_at": "2026-12-19T14:00+01:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-19T14:00+01:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://timesofmalta.com/article/siggiewi-gets-600metre-walking-cycling-path-74-new-parking-spaces.1138822",
       "impact": null,
       "no_lead": false,
       "new_today": false,
