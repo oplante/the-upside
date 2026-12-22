@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-22T18:30:39.112340+00:00",
+  "generated_at": "2026-12-22T20:27:46.617372+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "c67afc96a9f7eb9d",
+          "headline": "Husband and wife quit their jobs to build the game they wanted to play",
+          "link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+          "category": "Business",
+          "published_at": "2026-12-19T18:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+              "published_at": "2026-12-19T18:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T14:30:00.756779+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "184c63cedbdd1657",
           "headline": "Onboard sleigh with Maltby's most photographed helper",
