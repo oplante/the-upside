@@ -15,6 +15,42 @@
       "in_list": true
     },
     {
+      "id": "559153b1b7ae44aa",
+      "headline": "Postie makes sure boy, 7, gets reply from Santa",
+      "summary": "",
+      "why_good": "",
+      "source": "BBC News",
+      "category": "World",
+      "theme": "world",
+      "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "in_list": true
+    },
+    {
+      "id": "b7f8e7934fea46fa",
+      "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
+      "summary": "",
+      "why_good": "",
+      "source": "Donegal Daily",
+      "category": "Community",
+      "theme": "people-community",
+      "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "in_list": true
+    },
+    {
+      "id": "4b72ed102ec3884e",
+      "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
+      "summary": "",
+      "why_good": "",
+      "source": "Tech Xplore",
+      "category": "Environment",
+      "theme": "nature-climate",
+      "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "in_list": true
+    },
+    {
       "id": "c57e1f7ceff07626",
       "headline": "Hospital's new theatre facility opens to patients",
       "summary": "",
@@ -24,6 +60,18 @@
       "theme": "science-health",
       "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
       "released_at": "2026-12-23T08:33:25.347099+00:00",
+      "in_list": true
+    },
+    {
+      "id": "421f0cea7c85425d",
+      "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
+      "summary": "",
+      "why_good": "",
+      "source": "Philenews",
+      "category": "World",
+      "theme": "world",
+      "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
       "in_list": true
     }
   ]

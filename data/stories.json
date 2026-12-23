@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T11:00:52.036880+00:00",
+  "generated_at": "2026-12-23T11:32:22.469511+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 48, held for review 303, rejected 885. Carried 155 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 23. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 40, held for review 307, rejected 891. Carried 161 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 1. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -48,6 +48,124 @@
       "edition": "2026-12-23"
     },
     {
+      "id": "6fdc090aad4efe3c",
+      "headline": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "published_at": "2026-12-22T20:30:12+00:00"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+          "published_at": "2026-12-23T01:19:18+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+          "published_at": "2026-12-22T23:26:03+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+          "published_at": "2026-12-22T21:31:11+00:00"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+          "published_at": "2026-12-22T21:20:01+00:00"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+          "published_at": "2026-12-22T20:13:34+00:00"
+        },
+        {
+          "name": "RT\u00c9",
+          "url": "https://www.rte.ie/news/2026/1222/1603850-spacex-double-catch",
+          "published_at": "2026-12-22T00:00+00:00"
+        },
+        {
+          "name": "Interesting Engineering",
+          "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
+          "published_at": "2026-12-21T00:00+00:00"
+        },
+        {
+          "name": "New Atlas",
+          "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery",
+          "published_at": "2026-12-21T00:00+00:00"
+        }
+      ],
+      "source_count": 7,
+      "published_at": "2026-12-22T20:30:12+00:00",
+      "positivity_score": 69,
+      "positivity_reason": "positive cues: recovered, first time; improvement framing of a grim topic",
+      "why_good": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "edition": "2026-12-23"
+    },
+    {
+      "id": "559153b1b7ae44aa",
+      "headline": "Postie makes sure boy, 7, gets reply from Santa",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+          "published_at": "2026-12-22T18:19+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T18:19+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "edition": "2026-12-23"
+    },
+    {
+      "id": "b7f8e7934fea46fa",
+      "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Donegal Daily",
+          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+          "published_at": "2026-12-22T16:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T16:30+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "edition": "2026-12-23"
+    },
+    {
       "id": "bb585a62afe89bda",
       "headline": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
       "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct aurochs and straight-tusked elephant.",
@@ -74,6 +192,32 @@
       "edition": "2026-12-22"
     },
     {
+      "id": "4b72ed102ec3884e",
+      "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+          "published_at": "2026-12-22T15:20-05:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T15:20-05:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
+      "edition": "2026-12-23"
+    },
+    {
       "id": "c57e1f7ceff07626",
       "headline": "Hospital's new theatre facility opens to patients",
       "summary": "",
@@ -97,6 +241,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-23T08:33:25.347099+00:00",
+      "edition": "2026-12-23"
+    },
+    {
+      "id": "421f0cea7c85425d",
+      "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Philenews",
+          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+          "published_at": "2026-12-22T11:22+02:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T11:22+02:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T11:31:31.595525+00:00",
       "edition": "2026-12-23"
     },
     {

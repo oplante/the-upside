@@ -25,11 +25,49 @@
     {
       "n": 2,
       "story_ids": [
+        "4b72ed102ec3884e"
+      ],
+      "segments": [
+        {
+          "text": "Next comes Tech Xplore: "
+        },
+        {
+          "text": "New process turns 100% waste plastic into construction blocks at industrial scale",
+          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "b7f8e7934fea46fa"
+      ],
+      "segments": [
+        {
+          "text": "Then there is Donegal Daily: "
+        },
+        {
+          "text": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
+          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 4,
+      "story_ids": [
         "87ef548a00ac0db3"
       ],
       "segments": [
         {
-          "text": "Next comes ABC News: "
+          "text": "After that comes ABC News: "
         },
         {
           "text": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
@@ -40,12 +78,50 @@
         }
       ],
       "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "559153b1b7ae44aa"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from BBC News: "
+        },
+        {
+          "text": "Postie makes sure boy, 7, gets reply from Santa",
+          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "421f0cea7c85425d"
+      ],
+      "segments": [
+        {
+          "text": "Next up is Philenews: "
+        },
+        {
+          "text": "Smart bench in Larnaca offers Braille, audio and sign language",
+          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
   "is_today": true,
-  "total": 2,
-  "shown": 2,
-  "opening": "Today's edition has two things.",
+  "total": 6,
+  "shown": 6,
+  "opening": "Today's edition has six things.",
   "themes": [
     {
       "id": "science-health",
@@ -61,6 +137,32 @@
       ]
     },
     {
+      "id": "nature-climate",
+      "title": "Nature and climate",
+      "items": [
+        {
+          "id": "4b72ed102ec3884e",
+          "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
+          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+          "source": "Tech Xplore",
+          "category": "Environment"
+        }
+      ]
+    },
+    {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "b7f8e7934fea46fa",
+          "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
+          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+          "source": "Donegal Daily",
+          "category": "Community"
+        }
+      ]
+    },
+    {
       "id": "world",
       "title": "Around the world",
       "items": [
@@ -70,10 +172,24 @@
           "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
           "source": "ABC News",
           "category": "World"
+        },
+        {
+          "id": "559153b1b7ae44aa",
+          "headline": "Postie makes sure boy, 7, gets reply from Santa",
+          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+          "source": "BBC News",
+          "category": "World"
+        },
+        {
+          "id": "421f0cea7c85425d",
+          "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
+          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+          "source": "Philenews",
+          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-23T08:33:25.347099+00:00",
+  "latest_release": "2026-12-23T11:31:31.595525+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
