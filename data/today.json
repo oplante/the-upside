@@ -92,14 +92,21 @@
     }
   ],
   "is_today": true,
-  "total": 6,
-  "shown": 6,
-  "opening": "Today's edition has six things.",
+  "total": 7,
+  "shown": 7,
+  "opening": "Today's edition has seven things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
+        {
+          "id": "7ebf563fda94e9a4",
+          "headline": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+          "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+          "source": "CleanTechnica",
+          "category": "Tech"
+        },
         {
           "id": "c57e1f7ceff07626",
           "headline": "Hospital's new theatre facility opens to patients",
@@ -163,7 +170,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-23T11:31:31.595525+00:00",
+  "latest_release": "2026-12-23T14:30:01.703821+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",
