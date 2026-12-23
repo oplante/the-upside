@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:31:21.488614+00:00",
+  "generated_at": "2026-12-23T17:18:20.507478+00:00",
   "days": 30,
   "editions": [
     {
@@ -18,6 +18,26 @@
               "name": "Taipei Times",
               "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
               "published_at": "2026-12-21T00:00+08:00"
+            }
+          ],
+          "released_at": "2026-12-21T11:49:50.257837+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "d6514b876aef8f47",
+          "headline": "Jones wins inaugural Invercargill Open",
+          "link": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
+          "category": "World",
+          "published_at": "2026-12-20T16:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Otago Daily Times",
+              "url": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
+              "published_at": "2026-12-20T16:30+00:00"
             }
           ],
           "released_at": "2026-12-21T11:49:50.257837+00:00",
