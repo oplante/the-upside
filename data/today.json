@@ -6,116 +6,89 @@
     {
       "n": 1,
       "story_ids": [
+        "87ef548a00ac0db3",
         "c57e1f7ceff07626"
       ],
       "segments": [
         {
-          "text": "The first story comes from BBC News: "
+          "text": "Wednesday begins in the operating room, looking at medicine from both ends of a lifetime. ABC News reports that a "
         },
         {
-          "text": "Hospital's new theatre facility opens to patients",
+          "text": "man flown to Australia as a baby for a transplant",
+          "id": "87ef548a00ac0db3",
+          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
+        },
+        {
+          "text": " has reconnected with his lifesaving surgeon, a rare full-circle meeting that shows how far the effects of a single skilled intervention can reach over the years. Closer to the everyday work of keeping local health services moving, BBC News notes that a "
+        },
+        {
+          "text": "hospital's new theatre facility has opened to patients",
+          "id": "c57e1f7ceff07626",
           "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko"
         },
         {
-          "text": "."
+          "text": ". New surgical space rarely draws much fanfare outside the clinical teams and families who rely on it, yet opening modern theatres quietly adds steady capacity for the procedures people wait on all year round."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
       "story_ids": [
-        "4b72ed102ec3884e"
-      ],
-      "segments": [
-        {
-          "text": "Next comes Tech Xplore: "
-        },
-        {
-          "text": "New process turns 100% waste plastic into construction blocks at industrial scale",
-          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "b7f8e7934fea46fa"
-      ],
-      "segments": [
-        {
-          "text": "Then there is Donegal Daily: "
-        },
-        {
-          "text": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
-          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "87ef548a00ac0db3"
-      ],
-      "segments": [
-        {
-          "text": "After that comes ABC News: "
-        },
-        {
-          "text": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
-          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 5,
-      "story_ids": [
-        "559153b1b7ae44aa"
-      ],
-      "segments": [
-        {
-          "text": "The fifth story comes from BBC News: "
-        },
-        {
-          "text": "Postie makes sure boy, 7, gets reply from Santa",
-          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 6,
-      "story_ids": [
+        "4b72ed102ec3884e",
         "421f0cea7c85425d"
       ],
       "segments": [
         {
-          "text": "Next up is Philenews: "
+          "text": "Two engineering and design stories show practical problem-solving taking shape in very different settings. Tech Xplore reports on a "
         },
         {
-          "text": "Smart bench in Larnaca offers Braille, audio and sign language",
+          "text": "new process that turns 100% waste plastic",
+          "id": "4b72ed102ec3884e",
+          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
+        },
+        {
+          "text": " into construction blocks at industrial scale, tackling discarded plastic and building materials in the same stroke. Moving a recycling idea out of a laboratory and onto an industrial footing is usually the hardest step in materials science, which makes a process designed to run at scale genuinely worth watching. Meanwhile, Philenews writes about a "
+        },
+        {
+          "text": "smart bench in Larnaca",
+          "id": "421f0cea7c85425d",
           "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language"
         },
         {
-          "text": "."
+          "text": " that offers Braille, audio and sign language, showing how an ordinary piece of street furniture can be built from the start so more people can use and enjoy public space on equal terms."
         }
       ],
-      "written": false
+      "written": true
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "b7f8e7934fea46fa",
+        "559153b1b7ae44aa"
+      ],
+      "segments": [
+        {
+          "text": "With Christmas almost here, the final two stories in Wednesday's edition are small, human reminders of how people look out for their neighbours. Donegal Daily reports that "
+        },
+        {
+          "text": "generous Scoil Mhuire students have filled 40 Christmas hampers",
+          "id": "b7f8e7934fea46fa",
+          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
+        },
+        {
+          "text": " for St Vincent de Paul, putting practical seasonal support together for households that could use an extra hand this week. And BBC News brings a lovely bit of festive care straight from the letterbox: a "
+        },
+        {
+          "text": "postie made sure a boy aged 7 got a reply from Santa",
+          "id": "559153b1b7ae44aa",
+          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
+        },
+        {
+          "text": ", turning an ordinary delivery round into a moment a young child will not forget quickly. Across all six stories, today's feed pairs long-lasting medical care and thoughtful public design with the kind of neighbourly warmth that belongs at this time of year."
+        }
+      ],
+      "written": true
     }
   ],
   "is_today": true,
@@ -191,5 +164,93 @@
     }
   ],
   "latest_release": "2026-12-23T11:31:31.595525+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Wednesday begins in the operating room, looking at medicine from both ends of a lifetime. ABC News reports that a "
+          },
+          {
+            "text": "man flown to Australia as a baby for a transplant",
+            "id": "87ef548a00ac0db3",
+            "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
+          },
+          {
+            "text": " has reconnected with his lifesaving surgeon, a rare full-circle meeting that shows how far the effects of a single skilled intervention can reach over the years. Closer to the everyday work of keeping local health services moving, BBC News notes that a "
+          },
+          {
+            "text": "hospital's new theatre facility has opened to patients",
+            "id": "c57e1f7ceff07626",
+            "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko"
+          },
+          {
+            "text": ". New surgical space rarely draws much fanfare outside the clinical teams and families who rely on it, yet opening modern theatres quietly adds steady capacity for the procedures people wait on all year round."
+          }
+        ],
+        "ids": [
+          "87ef548a00ac0db3",
+          "c57e1f7ceff07626"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Two engineering and design stories show practical problem-solving taking shape in very different settings. Tech Xplore reports on a "
+          },
+          {
+            "text": "new process that turns 100% waste plastic",
+            "id": "4b72ed102ec3884e",
+            "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
+          },
+          {
+            "text": " into construction blocks at industrial scale, tackling discarded plastic and building materials in the same stroke. Moving a recycling idea out of a laboratory and onto an industrial footing is usually the hardest step in materials science, which makes a process designed to run at scale genuinely worth watching. Meanwhile, Philenews writes about a "
+          },
+          {
+            "text": "smart bench in Larnaca",
+            "id": "421f0cea7c85425d",
+            "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language"
+          },
+          {
+            "text": " that offers Braille, audio and sign language, showing how an ordinary piece of street furniture can be built from the start so more people can use and enjoy public space on equal terms."
+          }
+        ],
+        "ids": [
+          "4b72ed102ec3884e",
+          "421f0cea7c85425d"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "With Christmas almost here, the final two stories in Wednesday's edition are small, human reminders of how people look out for their neighbours. Donegal Daily reports that "
+          },
+          {
+            "text": "generous Scoil Mhuire students have filled 40 Christmas hampers",
+            "id": "b7f8e7934fea46fa",
+            "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
+          },
+          {
+            "text": " for St Vincent de Paul, putting practical seasonal support together for households that could use an extra hand this week. And BBC News brings a lovely bit of festive care straight from the letterbox: a "
+          },
+          {
+            "text": "postie made sure a boy aged 7 got a reply from Santa",
+            "id": "559153b1b7ae44aa",
+            "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
+          },
+          {
+            "text": ", turning an ordinary delivery round into a moment a young child will not forget quickly. Across all six stories, today's feed pairs long-lasting medical care and thoughtful public design with the kind of neighbourly warmth that belongs at this time of year."
+          }
+        ],
+        "ids": [
+          "b7f8e7934fea46fa",
+          "559153b1b7ae44aa"
+        ]
+      }
+    ],
+    "words": 356,
+    "longform": true
+  }
 }
