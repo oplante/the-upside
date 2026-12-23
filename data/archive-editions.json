@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:30:40.193318+00:00",
+  "generated_at": "2026-12-23T19:01:08.960075+00:00",
   "days": 30,
   "editions": [
     {
@@ -21,6 +21,26 @@
             }
           ],
           "released_at": "2026-12-21T11:49:50.257837+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "31f636511dab2c43",
+          "headline": "Strong first half drives MacCumhaills to U21 Hurling title",
+          "link": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134",
+          "category": "World",
+          "published_at": "2026-12-20T17:23+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Donegal Daily",
+              "url": "https://www.donegaldaily.com/gaa/strong-first-half-drives-maccumhaills-to-u21-hurling-title-668134",
+              "published_at": "2026-12-20T17:23+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T08:31:04.723217+00:00",
           "edition": "2026-12-21",
           "new_today": false,
           "archived": true
