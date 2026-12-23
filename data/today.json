@@ -1,192 +1,62 @@
 {
-  "edition": "2026-12-22",
-  "edition_label": "Tuesday 22 December",
+  "edition": "2026-12-23",
+  "edition_label": "Wednesday 23 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "4eebc4200056a408",
-        "50d8cec348e1a7ad",
-        "f459a5ea17c5cc07"
+        "c57e1f7ceff07626"
       ],
       "segments": [
         {
-          "text": "Tuesday's edition starts outdoors, where wildlife, public parks and even a helpful grazer share the frame. ABC News reports that "
+          "text": "The first story comes from BBC News: "
         },
         {
-          "text": "endangered seahorses have found a new home",
-          "id": "4eebc4200056a408",
-          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"
+          "text": "Hospital's new theatre facility opens to patients",
+          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko"
         },
         {
-          "text": " beneath Sydney Harbour's boats, an encouraging sign that marine life can settle in unexpected corners of a busy working waterway. Further south, RNZ writes that "
-        },
-        {
-          "text": "nearly 2000 Wellingtonians have flocked",
-          "id": "50d8cec348e1a7ad",
-          "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park"
-        },
-        {
-          "text": " to the newly reopened Gollans Valley regional park, eager to walk familiar tracks and enjoy the open space again as soon as the gates reopened. Meanwhile, Nation.Cymru notes that a "
-        },
-        {
-          "text": "hardworking goat has been rewarded",
-          "id": "f459a5ea17c5cc07",
-          "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites"
-        },
-        {
-          "text": " for helping to care for Wales' historic sites, showing that patient, low-tech land management still earns its keep alongside modern conservation work."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "d9853e56f185a4cb",
-        "bb1883eefb6756cd",
-        "c869e29aaabed1c3"
+        "87ef548a00ac0db3"
       ],
       "segments": [
         {
-          "text": "In medicine, three regulatory approvals widen the treatment options available to patients and clinicians across very different conditions. Pharmaceutical Technology reports that "
+          "text": "Next comes ABC News: "
         },
         {
-          "text": "Roche has received EC approval for Gazyvaro",
-          "id": "d9853e56f185a4cb",
-          "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle"
+          "text": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
         },
         {
-          "text": " as an add-on therapy for SLE, adding a fresh clinical choice for people managing the condition. Alongside that decision, MedPage Today carries two approvals of its own: an "
-        },
-        {
-          "text": "esketamine generic has been approved for depression",
-          "id": "bb1883eefb6756cd",
-          "url": "https://www.medpagetoday.com/psychiatry/depression/124383"
-        },
-        {
-          "text": ", a step that typically helps broaden access to an established therapy, and the "
-        },
-        {
-          "text": "FDA has approved a new blood pressure drug",
-          "id": "c869e29aaabed1c3",
-          "url": "https://www.medpagetoday.com/cardiology/hypertension/124374"
-        },
-        {
-          "text": ", giving doctors another option for a common everyday health concern."
+          "text": "."
         }
       ],
-      "written": true
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "25fc98b8f247ee6f",
-        "acde5d8289e7c9a8"
-      ],
-      "segments": [
-        {
-          "text": "Practical infrastructure upgrades rarely make a fuss, yet they improve daily routines the moment they switch on. Nation.Cymru reports that "
-        },
-        {
-          "text": "remote Welsh communities are benefiting from improved 4G coverage",
-          "id": "25fc98b8f247ee6f",
-          "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live"
-        },
-        {
-          "text": " as 61 upgraded masts go live, closing stubborn mobile signal gaps for people living and working outside larger towns. Donegal Daily writes that a "
-        },
-        {
-          "text": "Letterkenny water upgrade has been wrapped up",
-          "id": "acde5d8289e7c9a8",
-          "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175"
-        },
-        {
-          "text": " for Christmas, bringing essential local works to a clean finish just before the holiday break so residents can head into the festive week without lingering disruption."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "c031ddaf812dc6c8",
-        "698ea07fd0f3efdf"
-      ],
-      "segments": [
-        {
-          "text": "Rounding off Tuesday's ten stories are two simple gestures of seasonal generosity that brighten the week for people close to home. BBC News reports that "
-        },
-        {
-          "text": "donated Christmas jumpers are spreading some festive cheer",
-          "id": "c031ddaf812dc6c8",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro"
-        },
-        {
-          "text": ", giving unworn knits a welcome second outing, while Otago Daily Times notes that "
-        },
-        {
-          "text": "donated bears are bringing holiday cheer",
-          "id": "698ea07fd0f3efdf",
-          "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs"
-        },
-        {
-          "text": " to people who need a lift. Together with new marine habitats, reopened parkland, stronger rural mobile signals, finished water works and three fresh medical approvals, today's feed offers calm, grounded reading in the final run-up to Christmas."
-        }
-      ],
-      "written": true
+      "written": false
     }
   ],
-  "is_today": false,
-  "total": 11,
-  "shown": 11,
-  "opening": "The Tuesday 22 December edition has eleven things.",
+  "is_today": true,
+  "total": 2,
+  "shown": 2,
+  "opening": "Today's edition has two things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "6b33630192ea735d",
-          "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
-          "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "d9853e56f185a4cb",
-          "headline": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
-          "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle",
-          "source": "Pharmaceutical Technology",
+          "id": "c57e1f7ceff07626",
+          "headline": "Hospital's new theatre facility opens to patients",
+          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
+          "source": "BBC News",
           "category": "Health"
-        },
-        {
-          "id": "c869e29aaabed1c3",
-          "headline": "FDA Approves New Blood Pressure Drug",
-          "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
-          "source": "MedPage Today",
-          "category": "Health"
-        }
-      ]
-    },
-    {
-      "id": "nature-climate",
-      "title": "Nature and climate",
-      "items": [
-        {
-          "id": "4eebc4200056a408",
-          "headline": "Endangered seahorses find new home beneath Sydney Harbour's boats",
-          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
-          "source": "ABC News",
-          "category": "Environment"
-        },
-        {
-          "id": "698ea07fd0f3efdf",
-          "headline": "Donated bears bring holiday cheer",
-          "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs",
-          "source": "Otago Daily Times",
-          "category": "Environment"
         }
       ]
     },
@@ -195,183 +65,15 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "c031ddaf812dc6c8",
-          "headline": "Donated Christmas jumpers spread some festive cheer",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
-          "source": "BBC News",
-          "category": "World"
-        },
-        {
-          "id": "50d8cec348e1a7ad",
-          "headline": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
-          "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park",
-          "source": "RNZ",
-          "category": "World"
-        },
-        {
-          "id": "25fc98b8f247ee6f",
-          "headline": "Remote Welsh communities benefit from improved 4G coverage as 61 upgraded masts go live",
-          "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
-          "source": "Nation.Cymru",
-          "category": "World"
-        },
-        {
-          "id": "f459a5ea17c5cc07",
-          "headline": "Hardworking goat rewarded for helping to care for Wales' historic sites",
-          "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
-          "source": "Nation.Cymru",
-          "category": "World"
-        },
-        {
-          "id": "acde5d8289e7c9a8",
-          "headline": "Letterkenny water upgrade wrapped up for Christmas",
-          "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175",
-          "source": "Donegal Daily",
-          "category": "World"
-        },
-        {
-          "id": "bb1883eefb6756cd",
-          "headline": "Esketamine Generic Approved for Depression",
-          "url": "https://www.medpagetoday.com/psychiatry/depression/124383",
-          "source": "MedPage Today",
+          "id": "87ef548a00ac0db3",
+          "headline": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+          "source": "ABC News",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-22T14:30:01.544816+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Tuesday's edition starts outdoors, where wildlife, public parks and even a helpful grazer share the frame. ABC News reports that "
-          },
-          {
-            "text": "endangered seahorses have found a new home",
-            "id": "4eebc4200056a408",
-            "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430"
-          },
-          {
-            "text": " beneath Sydney Harbour's boats, an encouraging sign that marine life can settle in unexpected corners of a busy working waterway. Further south, RNZ writes that "
-          },
-          {
-            "text": "nearly 2000 Wellingtonians have flocked",
-            "id": "50d8cec348e1a7ad",
-            "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park"
-          },
-          {
-            "text": " to the newly reopened Gollans Valley regional park, eager to walk familiar tracks and enjoy the open space again as soon as the gates reopened. Meanwhile, Nation.Cymru notes that a "
-          },
-          {
-            "text": "hardworking goat has been rewarded",
-            "id": "f459a5ea17c5cc07",
-            "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites"
-          },
-          {
-            "text": " for helping to care for Wales' historic sites, showing that patient, low-tech land management still earns its keep alongside modern conservation work."
-          }
-        ],
-        "ids": [
-          "4eebc4200056a408",
-          "50d8cec348e1a7ad",
-          "f459a5ea17c5cc07"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "In medicine, three regulatory approvals widen the treatment options available to patients and clinicians across very different conditions. Pharmaceutical Technology reports that "
-          },
-          {
-            "text": "Roche has received EC approval for Gazyvaro",
-            "id": "d9853e56f185a4cb",
-            "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle"
-          },
-          {
-            "text": " as an add-on therapy for SLE, adding a fresh clinical choice for people managing the condition. Alongside that decision, MedPage Today carries two approvals of its own: an "
-          },
-          {
-            "text": "esketamine generic has been approved for depression",
-            "id": "bb1883eefb6756cd",
-            "url": "https://www.medpagetoday.com/psychiatry/depression/124383"
-          },
-          {
-            "text": ", a step that typically helps broaden access to an established therapy, and the "
-          },
-          {
-            "text": "FDA has approved a new blood pressure drug",
-            "id": "c869e29aaabed1c3",
-            "url": "https://www.medpagetoday.com/cardiology/hypertension/124374"
-          },
-          {
-            "text": ", giving doctors another option for a common everyday health concern."
-          }
-        ],
-        "ids": [
-          "d9853e56f185a4cb",
-          "bb1883eefb6756cd",
-          "c869e29aaabed1c3"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Practical infrastructure upgrades rarely make a fuss, yet they improve daily routines the moment they switch on. Nation.Cymru reports that "
-          },
-          {
-            "text": "remote Welsh communities are benefiting from improved 4G coverage",
-            "id": "25fc98b8f247ee6f",
-            "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live"
-          },
-          {
-            "text": " as 61 upgraded masts go live, closing stubborn mobile signal gaps for people living and working outside larger towns. Donegal Daily writes that a "
-          },
-          {
-            "text": "Letterkenny water upgrade has been wrapped up",
-            "id": "acde5d8289e7c9a8",
-            "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175"
-          },
-          {
-            "text": " for Christmas, bringing essential local works to a clean finish just before the holiday break so residents can head into the festive week without lingering disruption."
-          }
-        ],
-        "ids": [
-          "25fc98b8f247ee6f",
-          "acde5d8289e7c9a8"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Rounding off Tuesday's ten stories are two simple gestures of seasonal generosity that brighten the week for people close to home. BBC News reports that "
-          },
-          {
-            "text": "donated Christmas jumpers are spreading some festive cheer",
-            "id": "c031ddaf812dc6c8",
-            "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro"
-          },
-          {
-            "text": ", giving unworn knits a welcome second outing, while Otago Daily Times notes that "
-          },
-          {
-            "text": "donated bears are bringing holiday cheer",
-            "id": "698ea07fd0f3efdf",
-            "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs"
-          },
-          {
-            "text": " to people who need a lift. Together with new marine habitats, reopened parkland, stronger rural mobile signals, finished water works and three fresh medical approvals, today's feed offers calm, grounded reading in the final run-up to Christmas."
-          }
-        ],
-        "ids": [
-          "c031ddaf812dc6c8",
-          "698ea07fd0f3efdf"
-        ]
-      }
-    ],
-    "words": 384,
-    "longform": true
-  }
+  "latest_release": "2026-12-23T08:33:25.347099+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }

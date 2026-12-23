@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T08:01:14.112931+00:00",
+  "generated_at": "2026-12-23T08:34:17.767336+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 45, held for review 289, rejected 887. Carried 141 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 21. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 46, held for review 289, rejected 889. Carried 145 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 20. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,32 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "87ef548a00ac0db3",
+      "headline": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+          "published_at": "2026-12-23T04:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-23T04:02+00:00",
+      "positivity_score": 44,
+      "positivity_reason": "positive cues: lifesaving; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-23T08:33:25.347099+00:00",
+      "edition": "2026-12-23"
+    },
     {
       "id": "bb585a62afe89bda",
       "headline": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
@@ -46,6 +72,32 @@
       "new_today": false,
       "released_at": "2026-12-22T18:27:50.813111+00:00",
       "edition": "2026-12-22"
+    },
+    {
+      "id": "c57e1f7ceff07626",
+      "headline": "Hospital's new theatre facility opens to patients",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
+          "published_at": "2026-12-22T12:17+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-22T12:17+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T08:33:25.347099+00:00",
+      "edition": "2026-12-23"
     },
     {
       "id": "d2dac1eb08f7202e",
@@ -150,6 +202,37 @@
       "new_today": false,
       "released_at": "2026-12-22T08:28:19.252217+00:00",
       "edition": "2026-12-22"
+    },
+    {
+      "id": "787955e871b7f877",
+      "headline": "FDA Approves Next-Gen CAR-T Drug for Relapsed or Refractory Multiple Myeloma",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "url": "https://www.medpagetoday.com/hematologyoncology/myeloma/124391",
+          "published_at": "2026-12-22T00:00+00:00"
+        },
+        {
+          "name": "STAT",
+          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya",
+          "published_at": "2026-12-22T12:20+00:00"
+        }
+      ],
+      "source_count": 2,
+      "published_at": "2026-12-22T00:00+00:00",
+      "positivity_score": 39,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.medpagetoday.com/hematologyoncology/myeloma/124391",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-23T08:33:25.347099+00:00",
+      "edition": "2026-12-23"
     },
     {
       "id": "4eebc4200056a408",
@@ -509,32 +592,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.odt.co.nz/sport/golf/jones-wins-inaugural-invercargill-open-e487zspm",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-21T11:49:50.257837+00:00",
-      "edition": "2026-12-21"
-    },
-    {
-      "id": "ebae829b51c4de34",
-      "headline": "Joshitha leads Telangana\u2019s gold-medal charge on 10th day of KIYG",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
-          "published_at": "2026-12-20T14:00+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-20T14:00+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
       "impact": null,
       "no_lead": false,
       "new_today": false,
