@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-23T16:25:07.923457+00:00",
+  "generated_at": "2026-12-23T16:31:21.488614+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "439050c6defd17a5",
+          "headline": "Raphinha double helps 10-man Barca beat Sociedad",
+          "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
+          "category": "World",
+          "published_at": "2026-12-21T00:00+08:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Taipei Times",
+              "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
+              "published_at": "2026-12-21T00:00+08:00"
+            }
+          ],
+          "released_at": "2026-12-21T11:49:50.257837+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ebae829b51c4de34",
           "headline": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
