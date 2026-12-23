@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-23T00:39:08.407454+00:00",
+  "generated_at": "2026-12-23T06:29:42.362328+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "177750637ef1e059",
+          "headline": "Families reunited for Christmas at Dublin Airport",
+          "link": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
+          "category": "World",
+          "published_at": "2026-12-20T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RTÉ News",
+              "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
+              "published_at": "2026-12-20T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T08:31:04.723217+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c67afc96a9f7eb9d",
           "headline": "Husband and wife quit their jobs to build the game they wanted to play",
