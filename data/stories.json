@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T15:52:54.308162+00:00",
+  "generated_at": "2026-12-23T16:25:12.159012+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 43, held for review 309, rejected 889. Carried 164 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 42, held for review 312, rejected 889. Carried 166 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -688,32 +688,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-21T08:31:04.723217+00:00",
-      "edition": "2026-12-21"
-    },
-    {
-      "id": "439050c6defd17a5",
-      "headline": "Raphinha double helps 10-man Barca beat Sociedad",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
-          "published_at": "2026-12-21T00:00+08:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T00:00+08:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/21/2003869831",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-21T11:49:50.257837+00:00",
       "edition": "2026-12-21"
     },
     {
