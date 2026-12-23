@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-23T08:34:13.786403+00:00",
+  "generated_at": "2026-12-23T09:22:12.127065+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "ebae829b51c4de34",
+          "headline": "Joshitha leads Telangana’s gold-medal charge on 10th day of KIYG",
+          "link": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
+          "category": "World",
+          "published_at": "2026-12-20T14:00+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/joshitha-leads-telanganas-gold-medal-charge-on-10th-day-of-kiyg",
+              "published_at": "2026-12-20T14:00+05:30"
+            }
+          ],
+          "released_at": "2026-12-21T11:49:50.257837+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "370fde6652b4d5fe",
           "headline": "Young entrepreneur turns Hre cultural heritage into tourism asset",
