@@ -138,10 +138,10 @@
       "written": true
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 11,
   "shown": 11,
-  "opening": "Today's edition has eleven things.",
+  "opening": "The Tuesday 22 December edition has eleven things.",
   "themes": [
     {
       "id": "science-health",

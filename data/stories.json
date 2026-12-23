@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T23:01:16.107105+00:00",
+  "generated_at": "2026-12-23T00:39:12.324544+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 41, held for review 285, rejected 884. Carried 135 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 14. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1076 headlines. Accepted 42, held for review 290, rejected 886. Carried 142 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-22T18:27:50.813111+00:00",
       "edition": "2026-12-22"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-22T11:30:00.838375+00:00",
       "edition": "2026-12-22"
     },
@@ -83,14 +83,9 @@
           "name": "Phys.org",
           "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
           "published_at": "2026-12-22T07:23:27+00:00"
-        },
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/article71842846.ece",
-          "published_at": "2026-12-20T00:00+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "published_at": "2026-12-22T07:23:27+00:00",
       "positivity_score": 51,
       "positivity_reason": "positive cues: returns to, first time; fact-check pass; headline-only card",
@@ -100,7 +95,7 @@
       "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-22T14:30:01.544816+00:00",
       "edition": "2026-12-22"
     },
@@ -126,7 +121,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-22T08:28:19.252217+00:00",
       "edition": "2026-12-22"
     },
@@ -623,38 +618,12 @@
       "new_today": false,
       "released_at": "2026-12-20T10:30:01.110308+00:00",
       "edition": "2026-12-20"
-    },
-    {
-      "id": "177750637ef1e059",
-      "headline": "Families reunited for Christmas at Dublin Airport",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "RT\u00c9 News",
-          "url": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
-          "published_at": "2026-12-20T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-20T00:00+00:00",
-      "positivity_score": 42,
-      "positivity_reason": "positive cues: reunited; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-21T08:31:04.723217+00:00",
-      "edition": "2026-12-21"
     }
   ],
   "archive": {
-    "editions": 26,
-    "stories": 207,
+    "editions": 25,
+    "stories": 202,
     "newest": "2026-12-21",
-    "oldest": "2026-11-22"
+    "oldest": "2026-11-25"
   }
 }

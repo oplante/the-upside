@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:01:12.299283+00:00",
+  "generated_at": "2026-12-23T00:39:08.407454+00:00",
   "days": 30,
   "editions": [
     {
@@ -4252,115 +4252,6 @@
           ],
           "released_at": "2026-11-25T09:30:00.851488+00:00",
           "edition": "2026-11-25",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-22",
-      "stories": [
-        {
-          "id": "e6b45600c6ae9d98",
-          "headline": "‘I Left a US Tech Career To Turn My Father’s Surplus Amla Into 25+ Products for 4000 Customers’",
-          "link": "https://thebetterindia.com/farming/kalaiselvi-aruvi-eco-organics-surplus-amla-natural-products-12827171",
-          "category": "Community",
-          "published_at": "2026-11-22T05:10:08+00:00",
-          "summary": "By the time the amla ripened at her father's farm in Iduvai, Tamil Nadu, there was more fruit than the family could consume or sell fresh.",
-          "impact": {
-            "value": "25+",
-            "label": "Products for 4000 Customers"
-          },
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "The Better India",
-              "url": "https://thebetterindia.com/farming/kalaiselvi-aruvi-eco-organics-surplus-amla-natural-products-12827171",
-              "published_at": "2026-11-22T05:10:08+00:00"
-            }
-          ],
-          "released_at": "2026-11-22T09:21:44.100386+00:00",
-          "edition": "2026-11-22",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "239c21f87f25aa43",
-          "headline": "The British island that made a deal with nature",
-          "link": "https://news.mongabay.com/video/2026/11/the-british-island-that-made-a-deal-with-nature/",
-          "category": "Environment",
-          "published_at": "2026-11-21T09:10:37+00:00",
-          "summary": "Out in the Bristol Channel, nestled between Wales and England, the rugged island of Lundy is one of the UK’s most pioneering conservation stories.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Mongabay",
-              "url": "https://news.mongabay.com/video/2026/11/the-british-island-that-made-a-deal-with-nature/",
-              "published_at": "2026-11-21T09:10:37+00:00"
-            }
-          ],
-          "released_at": "2026-11-22T10:00:01.091455+00:00",
-          "edition": "2026-11-22",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "5306fc9d0f181470",
-          "headline": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-          "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-          "category": "Science",
-          "published_at": "2026-11-21T02:11:14+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "ScienceDaily Technology",
-              "url": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-              "published_at": "2026-11-21T02:11:14+00:00"
-            }
-          ],
-          "released_at": "2026-11-22T10:00:01.091455+00:00",
-          "edition": "2026-11-22",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "770bf221a9872723",
-          "headline": "‘I Became Six Characters at Once’: A 10-YO Gives the Panchatantra and Mahabharata His Own Voice Through a Free Audio Library",
-          "link": "https://thebetterindia.com/changemakers/reading-habit-children-free-audio-library-vyasa-project-12825584",
-          "category": "Community",
-          "published_at": "2026-11-20T09:14:56+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "The Better India",
-              "url": "https://thebetterindia.com/changemakers/reading-habit-children-free-audio-library-vyasa-project-12825584",
-              "published_at": "2026-11-20T09:14:56+00:00"
-            }
-          ],
-          "released_at": "2026-11-22T10:00:01.091455+00:00",
-          "edition": "2026-11-22",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "fb117f5a682743cc",
-          "headline": "Zookeepers save endangered peacock-pheasant chicks, thanks to foster ‘mom’ and rubber glove hack",
-          "link": "https://www.goodgoodgood.co/articles/endangered-species-peacock-pheasant-chicks",
-          "category": "Environment",
-          "published_at": "2026-11-19T14:33:00+00:00",
-          "summary": "With just 15 Malay peacock-pheasants being raised in captivity, every chick is vital to the survival of the endangered species.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Good Good Good",
-              "url": "https://www.goodgoodgood.co/articles/endangered-species-peacock-pheasant-chicks",
-              "published_at": "2026-11-19T14:33:00+00:00"
-            }
-          ],
-          "released_at": "2026-11-22T09:26:39.323181+00:00",
-          "edition": "2026-11-22",
           "new_today": false,
           "archived": true
         }
