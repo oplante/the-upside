@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T23:14:47.595602+00:00",
+  "generated_at": "2026-12-24T00:47:52.873451+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 46, held for review 314, rejected 888. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1082 headlines. Accepted 44, held for review 317, rejected 889. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-23T17:30:32.063335+00:00",
       "edition": "2026-12-23"
     },
@@ -69,7 +69,7 @@
       "link": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-23T17:30:32.063335+00:00",
       "edition": "2026-12-23"
     },
@@ -95,7 +95,7 @@
       "link": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-23T17:30:32.063335+00:00",
       "edition": "2026-12-23"
     },
@@ -121,7 +121,7 @@
       "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-23T08:33:25.347099+00:00",
       "edition": "2026-12-23"
     },
@@ -147,7 +147,7 @@
       "link": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-23T14:30:01.703821+00:00",
       "edition": "2026-12-23"
     },
@@ -217,19 +217,9 @@
           "name": "RT\u00c9",
           "url": "https://www.rte.ie/news/2026/1222/1603850-spacex-double-catch",
           "published_at": "2026-12-22T00:00+00:00"
-        },
-        {
-          "name": "Interesting Engineering",
-          "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
-          "published_at": "2026-12-21T00:00+00:00"
-        },
-        {
-          "name": "New Atlas",
-          "url": "https://newatlas.com/space-systems/spacex-starship-historic-full-orbital-recovery",
-          "published_at": "2026-12-21T00:00+00:00"
         }
       ],
-      "source_count": 7,
+      "source_count": 5,
       "published_at": "2026-12-22T20:30:12+00:00",
       "positivity_score": 69,
       "positivity_reason": "positive cues: recovered, first time; improvement framing of a grim topic",
@@ -793,58 +783,6 @@
       "new_today": false,
       "released_at": "2026-12-21T08:31:04.723217+00:00",
       "edition": "2026-12-21"
-    },
-    {
-      "id": "bb1883eefb6756cd",
-      "headline": "Esketamine Generic Approved for Depression",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "url": "https://www.medpagetoday.com/psychiatry/depression/124383",
-          "published_at": "2026-12-21T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T00:00+00:00",
-      "positivity_score": 39,
-      "positivity_reason": "positive cues: approved; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.medpagetoday.com/psychiatry/depression/124383",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T08:28:19.252217+00:00",
-      "edition": "2026-12-22"
-    },
-    {
-      "id": "c869e29aaabed1c3",
-      "headline": "FDA Approves New Blood Pressure Drug",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
-          "published_at": "2026-12-21T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.medpagetoday.com/cardiology/hypertension/124374",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T08:28:19.252217+00:00",
-      "edition": "2026-12-22"
     }
   ],
   "archive": {
