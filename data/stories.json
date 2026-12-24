@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T18:30:52.478913+00:00",
+  "generated_at": "2026-12-24T20:30:14.369664+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 39, held for review 295, rejected 904. Carried 165 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 38, held for review 290, rejected 905. Carried 160 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -782,32 +782,6 @@
       "new_today": false,
       "released_at": "2026-12-23T08:33:25.347099+00:00",
       "edition": "2026-12-23"
-    },
-    {
-      "id": "4eebc4200056a408",
-      "headline": "Endangered seahorses find new home beneath Sydney Harbour's boats",
-      "summary": "",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
-          "published_at": "2026-12-21T20:30+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T20:30+00:00",
-      "positivity_score": 38,
-      "positivity_reason": "positive cues: endangered; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.abc.net.au/news/2026-12-22/nsw-endangered-seahorse-discovery-sydney-harbour/107523430",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T08:28:19.252217+00:00",
-      "edition": "2026-12-22"
     }
   ],
   "archive": {

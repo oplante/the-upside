@@ -44,12 +44,41 @@
     {
       "n": 2,
       "story_ids": [
+        "d7504e9cbf426484",
+        "0a7ae9c494208e72"
+      ],
+      "segments": [
+        {
+          "text": "Two updates from Dominica News Online show local businesses putting practical backing behind shared community spaces and young people. First, "
+        },
+        {
+          "text": "Harris Paints has brought Christmas cheer to two Kalinago community spaces",
+          "id": "d7504e9cbf426484",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces"
+        },
+        {
+          "text": ", adding fresh seasonal care to gathering places that residents rely on throughout the year. Alongside that effort, "
+        },
+        {
+          "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
+          "id": "0a7ae9c494208e72",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+        },
+        {
+          "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young swimmers together around the water. Both gestures are straightforward, practical and built to outlast a single holiday afternoon."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 3,
+      "story_ids": [
         "1bdc1bacca9be251",
         "ad510161adf98a32"
       ],
       "segments": [
         {
-          "text": "Away from the holiday gatherings, two stories highlight ambition in science and steady work in wildlife conservation. The South China Morning Post reports that "
+          "text": "Away from the holiday gatherings, two stories highlight ambition in science and patient work in wildlife conservation. The South China Morning Post reports that "
         },
         {
           "text": "China has launched one of Earth's brightest lights",
@@ -71,22 +100,22 @@
       "written": true
     },
     {
-      "n": 3,
+      "n": 4,
       "story_ids": [
-        "0a7ae9c494208e72",
+        "9026225e6a925251",
         "68ead015eaa12c3e"
       ],
       "segments": [
         {
-          "text": "Finally, today's last two stories celebrate practical backing for young swimmers and a rapid rise in the kitchen. Dominica News Online reports that "
+          "text": "Finally, today's closing pair of stories celebrates local makers finding wider audiences and kitchen craft earning early recognition. Tuoi Tre reports that a "
         },
         {
-          "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
-          "id": "0a7ae9c494208e72",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+          "text": "Vietnamese OCOP product exhibition space has opened in RoK",
+          "id": "9026225e6a925251",
+          "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm"
         },
         {
-          "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young people together around the water. Closer to the dining table, Nation.Cymru notes that a "
+          "text": ", giving regional producers a dedicated showcase abroad where visitors can discover and sample their goods in person. Closer to the dining table, Nation.Cymru notes that a "
         },
         {
           "text": "Welsh restaurant open for just six months has been added to the Michelin Guide",
@@ -94,7 +123,7 @@
           "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide"
         },
         {
-          "text": ", earning early recognition for hard work, consistency and craft in a famously demanding trade. Taken together, Thursday's seven stories offer a calm, grounded mix of hospitality, scientific curiosity, wildlife recovery and local support to carry into the holiday break."
+          "text": ", earning swift acclaim for hard work, consistency and skill in a famously demanding trade. Taken together, Thursday's nine stories offer a calm, grounded mix of hospitality, community backing, scientific curiosity, wildlife recovery and craft to carry into the holiday break."
         }
       ],
       "written": true
@@ -243,7 +272,34 @@
       {
         "segments": [
           {
-            "text": "Away from the holiday gatherings, two stories highlight ambition in science and steady work in wildlife conservation. The South China Morning Post reports that "
+            "text": "Two updates from Dominica News Online show local businesses putting practical backing behind shared community spaces and young people. First, "
+          },
+          {
+            "text": "Harris Paints has brought Christmas cheer to two Kalinago community spaces",
+            "id": "d7504e9cbf426484",
+            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces"
+          },
+          {
+            "text": ", adding fresh seasonal care to gathering places that residents rely on throughout the year. Alongside that effort, "
+          },
+          {
+            "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
+            "id": "0a7ae9c494208e72",
+            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+          },
+          {
+            "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young swimmers together around the water. Both gestures are straightforward, practical and built to outlast a single holiday afternoon."
+          }
+        ],
+        "ids": [
+          "d7504e9cbf426484",
+          "0a7ae9c494208e72"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Away from the holiday gatherings, two stories highlight ambition in science and patient work in wildlife conservation. The South China Morning Post reports that "
           },
           {
             "text": "China has launched one of Earth's brightest lights",
@@ -270,15 +326,15 @@
       {
         "segments": [
           {
-            "text": "Finally, today's last two stories celebrate practical backing for young swimmers and a rapid rise in the kitchen. Dominica News Online reports that "
+            "text": "Finally, today's closing pair of stories celebrates local makers finding wider audiences and kitchen craft earning early recognition. Tuoi Tre reports that a "
           },
           {
-            "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
-            "id": "0a7ae9c494208e72",
-            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+            "text": "Vietnamese OCOP product exhibition space has opened in RoK",
+            "id": "9026225e6a925251",
+            "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm"
           },
           {
-            "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young people together around the water. Closer to the dining table, Nation.Cymru notes that a "
+            "text": ", giving regional producers a dedicated showcase abroad where visitors can discover and sample their goods in person. Closer to the dining table, Nation.Cymru notes that a "
           },
           {
             "text": "Welsh restaurant open for just six months has been added to the Michelin Guide",
@@ -286,16 +342,16 @@
             "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide"
           },
           {
-            "text": ", earning early recognition for hard work, consistency and craft in a famously demanding trade. Taken together, Thursday's seven stories offer a calm, grounded mix of hospitality, scientific curiosity, wildlife recovery and local support to carry into the holiday break."
+            "text": ", earning swift acclaim for hard work, consistency and skill in a famously demanding trade. Taken together, Thursday's nine stories offer a calm, grounded mix of hospitality, community backing, scientific curiosity, wildlife recovery and craft to carry into the holiday break."
           }
         ],
         "ids": [
-          "0a7ae9c494208e72",
+          "9026225e6a925251",
           "68ead015eaa12c3e"
         ]
       }
     ],
-    "words": 360,
+    "words": 448,
     "longform": true
   }
 }
