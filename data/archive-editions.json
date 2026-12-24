@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:31:00.519681+00:00",
+  "generated_at": "2026-12-24T07:33:33.179343+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "46341c06e00171b1",
+          "headline": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
+          "link": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
+          "category": "World",
+          "published_at": "2026-12-21T05:18+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Press",
+              "url": "https://www.thepress.co.nz/nz-news/361138903/ashburtons-new-bike-park-best-southern-hemisphere-mayor-says",
+              "published_at": "2026-12-21T05:18+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T18:26:47.809009+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "e1c97afae1ffd90d",
           "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
