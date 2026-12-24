@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-24T00:47:48.879480+00:00",
+  "generated_at": "2026-12-24T06:31:00.519681+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-22",
+      "stories": [
+        {
+          "id": "bb1883eefb6756cd",
+          "headline": "Esketamine Generic Approved for Depression",
+          "link": "https://www.medpagetoday.com/psychiatry/depression/124383",
+          "category": "World",
+          "published_at": "2026-12-21T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "MedPage Today",
+              "url": "https://www.medpagetoday.com/psychiatry/depression/124383",
+              "published_at": "2026-12-21T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "c869e29aaabed1c3",
+          "headline": "FDA Approves New Blood Pressure Drug",
+          "link": "https://www.medpagetoday.com/cardiology/hypertension/124374",
+          "category": "Health",
+          "published_at": "2026-12-21T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "MedPage Today",
+              "url": "https://www.medpagetoday.com/cardiology/hypertension/124374",
+              "published_at": "2026-12-21T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "e1c97afae1ffd90d",
+          "headline": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
+          "link": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+          "category": "Health",
+          "published_at": "2026-12-21T02:30:37+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Better India",
+              "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+              "published_at": "2026-12-21T02:30:37+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T08:31:04.723217+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "439050c6defd17a5",
           "headline": "Raphinha double helps 10-man Barca beat Sociedad",
