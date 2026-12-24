@@ -6,135 +6,98 @@
     {
       "n": 1,
       "story_ids": [
-        "f1e915b688cfe90d"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from Daily Advertiser: "
-        },
-        {
-          "text": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
-          "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
-        "ad510161adf98a32"
-      ],
-      "segments": [
-        {
-          "text": "Next comes Phnom Penh Post: "
-        },
-        {
-          "text": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
-          "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "890f476f1b551538"
-      ],
-      "segments": [
-        {
-          "text": "Then there is ABC News: "
-        },
-        {
-          "text": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "0a7ae9c494208e72"
-      ],
-      "segments": [
-        {
-          "text": "After that comes Dominica News Online: "
-        },
-        {
-          "text": "RUBIS donates $4,000 to support swimming development in Dominica",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 5,
-      "story_ids": [
+        "890f476f1b551538",
+        "f1e915b688cfe90d",
         "6685c7827203b735"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from BBC News: "
+          "text": "Thursday's edition opens with three gestures of Christmas generosity that centre on home, welcome and children. ABC News reports a "
         },
         {
-          "text": "Romanian family opens home for Christmas carols",
+          "text": "'Beautiful' Christmas gift for tenants on the Sydney social housing wait list",
+          "id": "890f476f1b551538",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
+        },
+        {
+          "text": ", bringing welcome relief to households that have been waiting for a stable place of their own at the close of the year. Elsewhere, the Daily Advertiser notes that "
+        },
+        {
+          "text": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+          "id": "f1e915b688cfe90d",
+          "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss"
+        },
+        {
+          "text": ", showing how a local seasonal tradition keeps growing in scale for young patients spending the holiday away from home. And BBC News reports that a "
+        },
+        {
+          "text": "Romanian family has opened its home for Christmas carols",
+          "id": "6685c7827203b735",
           "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o"
         },
         {
-          "text": "."
+          "text": ", offering the kind of open-door hospitality that turns an ordinary winter evening into a warm, shared occasion for neighbours and guests alike."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 6,
+      "n": 2,
       "story_ids": [
-        "1bdc1bacca9be251"
+        "1bdc1bacca9be251",
+        "ad510161adf98a32"
       ],
       "segments": [
         {
-          "text": "Next up is South China Morning Post: "
+          "text": "Away from the holiday gatherings, two stories highlight ambition in science and steady work in wildlife conservation. The South China Morning Post reports that "
         },
         {
-          "text": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+          "text": "China has launched one of Earth's brightest lights",
+          "id": "1bdc1bacca9be251",
           "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun"
         },
         {
-          "text": "."
+          "text": ", described as a trillion times brighter than the sun, giving researchers a striking new scientific facility to put to work on future discoveries in the years ahead. On the ecological front, the Phnom Penh Post writes that "
+        },
+        {
+          "text": "critically endangered Siamese crocodiles have been released into the Cardamoms",
+          "id": "ad510161adf98a32",
+          "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms"
+        },
+        {
+          "text": ". Returning threatened animals to wild habitat takes patience and years of careful groundwork, which makes every single release a meaningful step forward for a species that has spent so long on the brink of disappearing."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 7,
+      "n": 3,
       "story_ids": [
+        "0a7ae9c494208e72",
         "68ead015eaa12c3e"
       ],
       "segments": [
         {
-          "text": "Then comes Nation.Cymru: "
+          "text": "Finally, today's last two stories celebrate practical backing for young swimmers and a rapid rise in the kitchen. Dominica News Online reports that "
         },
         {
-          "text": "Welsh restaurant open for just six months added to Michelin Guide",
+          "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
+          "id": "0a7ae9c494208e72",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+        },
+        {
+          "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young people together around the water. Closer to the dining table, Nation.Cymru notes that a "
+        },
+        {
+          "text": "Welsh restaurant open for just six months has been added to the Michelin Guide",
+          "id": "68ead015eaa12c3e",
           "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide"
         },
         {
-          "text": "."
+          "text": ", earning early recognition for hard work, consistency and craft in a famously demanding trade. Taken together, Thursday's seven stories offer a calm, grounded mix of hospitality, scientific curiosity, wildlife recovery and local support to carry into the holiday break."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -223,5 +186,102 @@
     }
   ],
   "latest_release": "2026-12-24T11:56:31.019462+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Thursday's edition opens with three gestures of Christmas generosity that centre on home, welcome and children. ABC News reports a "
+          },
+          {
+            "text": "'Beautiful' Christmas gift for tenants on the Sydney social housing wait list",
+            "id": "890f476f1b551538",
+            "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
+          },
+          {
+            "text": ", bringing welcome relief to households that have been waiting for a stable place of their own at the close of the year. Elsewhere, the Daily Advertiser notes that "
+          },
+          {
+            "text": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+            "id": "f1e915b688cfe90d",
+            "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss"
+          },
+          {
+            "text": ", showing how a local seasonal tradition keeps growing in scale for young patients spending the holiday away from home. And BBC News reports that a "
+          },
+          {
+            "text": "Romanian family has opened its home for Christmas carols",
+            "id": "6685c7827203b735",
+            "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o"
+          },
+          {
+            "text": ", offering the kind of open-door hospitality that turns an ordinary winter evening into a warm, shared occasion for neighbours and guests alike."
+          }
+        ],
+        "ids": [
+          "890f476f1b551538",
+          "f1e915b688cfe90d",
+          "6685c7827203b735"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Away from the holiday gatherings, two stories highlight ambition in science and steady work in wildlife conservation. The South China Morning Post reports that "
+          },
+          {
+            "text": "China has launched one of Earth's brightest lights",
+            "id": "1bdc1bacca9be251",
+            "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun"
+          },
+          {
+            "text": ", described as a trillion times brighter than the sun, giving researchers a striking new scientific facility to put to work on future discoveries in the years ahead. On the ecological front, the Phnom Penh Post writes that "
+          },
+          {
+            "text": "critically endangered Siamese crocodiles have been released into the Cardamoms",
+            "id": "ad510161adf98a32",
+            "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms"
+          },
+          {
+            "text": ". Returning threatened animals to wild habitat takes patience and years of careful groundwork, which makes every single release a meaningful step forward for a species that has spent so long on the brink of disappearing."
+          }
+        ],
+        "ids": [
+          "1bdc1bacca9be251",
+          "ad510161adf98a32"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, today's last two stories celebrate practical backing for young swimmers and a rapid rise in the kitchen. Dominica News Online reports that "
+          },
+          {
+            "text": "RUBIS has donated $4,000 to support swimming development in Dominica",
+            "id": "0a7ae9c494208e72",
+            "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+          },
+          {
+            "text": ", putting direct local funding behind an essential life skill as well as a community sport that brings young people together around the water. Closer to the dining table, Nation.Cymru notes that a "
+          },
+          {
+            "text": "Welsh restaurant open for just six months has been added to the Michelin Guide",
+            "id": "68ead015eaa12c3e",
+            "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide"
+          },
+          {
+            "text": ", earning early recognition for hard work, consistency and craft in a famously demanding trade. Taken together, Thursday's seven stories offer a calm, grounded mix of hospitality, scientific curiosity, wildlife recovery and local support to carry into the holiday break."
+          }
+        ],
+        "ids": [
+          "0a7ae9c494208e72",
+          "68ead015eaa12c3e"
+        ]
+      }
+    ],
+    "words": 360,
+    "longform": true
+  }
 }
