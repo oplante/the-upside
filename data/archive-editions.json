@@ -1,10 +1,75 @@
 {
-  "generated_at": "2026-12-24T16:31:21.276332+00:00",
+  "generated_at": "2026-12-24T17:00:50.190678+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-23",
+      "stories": [
+        {
+          "id": "3b02a6cf3ba4e504",
+          "headline": "PET tracer unmasks tumor cells that stop dividing but stay alive after treatment",
+          "link": "https://medicalxpress.com/news/2026-12-pet-tracer-unmasks-tumor-cells.html",
+          "category": "Health",
+          "published_at": "2026-12-21T17:00:04+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-pet-tracer-unmasks-tumor-cells.html",
+              "published_at": "2026-12-21T17:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T14:30:01.703821+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "50d8cec348e1a7ad",
+          "headline": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
+          "link": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park",
+          "category": "World",
+          "published_at": "2026-12-22T04:41+13:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "RNZ",
+              "url": "https://www.rnz.co.nz/news/regions_wellington/3307817/nearly-2000-wellingtonians-flock-to-newly-reopened-gollans-valley-regional-park",
+              "published_at": "2026-12-22T04:41+13:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "698ea07fd0f3efdf",
+          "headline": "Donated bears bring holiday cheer",
+          "link": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs",
+          "category": "Environment",
+          "published_at": "2026-12-21T16:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Otago Daily Times",
+              "url": "https://www.odt.co.nz/news/southland/donated-bears-bring-holiday-cheer-ox5wwhjs",
+              "published_at": "2026-12-21T16:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T11:30:00.838375+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "f459a5ea17c5cc07",
           "headline": "Hardworking goat rewarded for helping to care for Wales' historic sites",

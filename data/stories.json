@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T16:31:25.688174+00:00",
+  "generated_at": "2026-12-24T17:00:54.216632+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 42, held for review 299, rejected 903. Carried 171 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 42, held for review 301, rejected 900. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -834,38 +834,12 @@
       "new_today": false,
       "released_at": "2026-12-22T11:30:00.838375+00:00",
       "edition": "2026-12-22"
-    },
-    {
-      "id": "3b02a6cf3ba4e504",
-      "headline": "PET tracer unmasks tumor cells that stop dividing but stay alive after treatment",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-pet-tracer-unmasks-tumor-cells.html",
-          "published_at": "2026-12-21T17:00:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T17:00:04+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "positive cues: treatment, therapy; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-pet-tracer-unmasks-tumor-cells.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T14:30:01.703821+00:00",
-      "edition": "2026-12-23"
     }
   ],
   "archive": {
-    "editions": 26,
-    "stories": 218,
-    "newest": "2026-12-22",
+    "editions": 27,
+    "stories": 221,
+    "newest": "2026-12-23",
     "oldest": "2026-11-25"
   }
 }
