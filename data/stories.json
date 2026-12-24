@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T14:33:46.006121+00:00",
+  "generated_at": "2026-12-24T15:39:44.187123+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 43, held for review 309, rejected 896. Carried 175 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 44, held for review 303, rejected 898. Carried 172 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -937,32 +937,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-22T11:30:00.838375+00:00",
-      "edition": "2026-12-22"
-    },
-    {
-      "id": "f459a5ea17c5cc07",
-      "headline": "Hardworking goat rewarded for helping to care for Wales' historic sites",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
-          "published_at": "2026-12-21T14:45+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T14:45+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T08:28:19.252217+00:00",
       "edition": "2026-12-22"
     }
   ],
