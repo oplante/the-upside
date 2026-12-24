@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T14:14:17.349941+00:00",
+  "generated_at": "2026-12-24T14:33:46.006121+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 44, held for review 312, rejected 890. Carried 173 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 43, held for review 309, rejected 896. Carried 175 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -123,6 +123,32 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "d7504e9cbf426484",
+      "headline": "Harris Paints brings Christmas cheer to two Kalinago community spaces",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Dominica News Online",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces",
+          "published_at": "2026-12-23T23:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-23T23:22+00:00",
+      "positivity_score": 38,
+      "positivity_reason": "positive cues: community; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-24T14:30:00.647360+00:00",
       "edition": "2026-12-24"
     },
     {
@@ -368,6 +394,37 @@
       "new_today": false,
       "released_at": "2026-12-23T14:30:01.703821+00:00",
       "edition": "2026-12-23"
+    },
+    {
+      "id": "9026225e6a925251",
+      "headline": "Vietnamese OCOP product exhibition space opens in RoK",
+      "summary": "",
+      "category": "Culture",
+      "sources": [
+        {
+          "name": "Tuoi Tre",
+          "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
+          "published_at": "2026-12-23T00:00+00:00"
+        },
+        {
+          "name": "VietnamPlus",
+          "url": "https://en.vietnamplus.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-post357785.vnp",
+          "published_at": "2026-12-24T00:00:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "published_at": "2026-12-23T00:00+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-24T14:30:00.647360+00:00",
+      "edition": "2026-12-24"
     },
     {
       "id": "cc92766ed1b95d65",

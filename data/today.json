@@ -101,9 +101,9 @@
     }
   ],
   "is_today": true,
-  "total": 7,
-  "shown": 7,
-  "opening": "Today's edition has seven things.",
+  "total": 9,
+  "shown": 9,
+  "opening": "Today's edition has nine things.",
   "themes": [
     {
       "id": "science-health",
@@ -136,6 +136,13 @@
       "title": "People and community",
       "items": [
         {
+          "id": "d7504e9cbf426484",
+          "headline": "Harris Paints brings Christmas cheer to two Kalinago community spaces",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces",
+          "source": "Dominica News Online",
+          "category": "Community"
+        },
+        {
           "id": "890f476f1b551538",
           "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
           "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
@@ -154,6 +161,13 @@
           "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
           "source": "Dominica News Online",
           "category": "World"
+        },
+        {
+          "id": "9026225e6a925251",
+          "headline": "Vietnamese OCOP product exhibition space opens in RoK",
+          "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
+          "source": "Tuoi Tre",
+          "category": "Culture"
         }
       ]
     },
@@ -185,7 +199,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-24T11:56:31.019462+00:00",
+  "latest_release": "2026-12-24T14:30:00.647360+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",
