@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T08:06:51.419987+00:00",
+  "generated_at": "2026-12-24T08:34:46.476876+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1085 headlines. Accepted 43, held for review 326, rejected 884. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1085 headlines. Accepted 44, held for review 327, rejected 887. Carried 179 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 1. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,198 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "6685c7827203b735",
+      "headline": "Romanian family opens home for Christmas carols",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
+          "published_at": "2026-12-24T06:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T06:02+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "1bdc1bacca9be251",
+      "headline": "China launches one of Earth\u2019s brightest lights, a trillion times brighter than the sun",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+          "published_at": "2026-12-24T04:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T04:00+00:00",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: launches; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "ad510161adf98a32",
+      "headline": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "Phnom Penh Post",
+          "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
+          "published_at": "2026-12-24T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T00:00+00:00",
+      "positivity_score": 38,
+      "positivity_reason": "positive cues: endangered; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "f1e915b688cfe90d",
+      "headline": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Daily Advertiser",
+          "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
+          "published_at": "2026-12-24T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T00:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "b422e86ef6ac26e5",
+      "headline": "National trial finds free mobile app improves teen recovery after spine surgery",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+          "published_at": "2026-12-23T20:40:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-23T20:40:03+00:00",
+      "positivity_score": 75,
+      "positivity_reason": "positive cues: recovery, improves; multiple outcome cues; improvement framing of a grim topic; concrete outcome language; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "68ead015eaa12c3e",
+      "headline": "Welsh restaurant open for just six months added to Michelin Guide",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
+          "published_at": "2026-12-23T20:00+00:00"
+        },
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nationcymru.dev/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
+          "published_at": "2026-12-23T20:00+00:00"
+        },
+        {
+          "name": "Nation.Cymru",
+          "url": "https://nation.cymru/index.php/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
+          "published_at": "2026-12-23T20:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-23T20:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
+    {
+      "id": "890f476f1b551538",
+      "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+          "published_at": "2026-12-23T18:57+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-23T18:57+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-24T08:33:56.016087+00:00",
+      "edition": "2026-12-24"
+    },
     {
       "id": "b9db31e45e014efd",
       "headline": "NASA\u2019s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
@@ -189,6 +381,11 @@
           "published_at": "2026-12-22T20:30:12+00:00"
         },
         {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
+          "published_at": "2026-12-24T00:00+08:00"
+        },
+        {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
           "published_at": "2026-12-23T01:19:18+00:00"
@@ -219,7 +416,7 @@
           "published_at": "2026-12-22T00:00+00:00"
         }
       ],
-      "source_count": 5,
+      "source_count": 6,
       "published_at": "2026-12-22T20:30:12+00:00",
       "positivity_score": 69,
       "positivity_reason": "positive cues: recovered, first time; improvement framing of a grim topic",
@@ -505,12 +702,17 @@
           "published_at": "2026-12-22T00:00+00:00"
         },
         {
+          "name": "Pharmaceutical Technology",
+          "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval",
+          "published_at": "2026-12-23T09:52+00:00"
+        },
+        {
           "name": "STAT",
           "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya",
           "published_at": "2026-12-22T12:20+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "published_at": "2026-12-22T00:00+00:00",
       "positivity_score": 39,
       "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",

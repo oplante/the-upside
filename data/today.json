@@ -1,212 +1,137 @@
 {
-  "edition": "2026-12-23",
-  "edition_label": "Wednesday 23 December",
+  "edition": "2026-12-24",
+  "edition_label": "Thursday 24 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "b9db31e45e014efd",
-        "92487ece1aefaf28",
-        "cc92766ed1b95d65"
+        "f1e915b688cfe90d"
       ],
       "segments": [
         {
-          "text": "Wednesday's edition looks upward first, with three quiet milestones in space exploration and astronomy. NASA reports that its "
+          "text": "The first story comes from Daily Advertiser: "
         },
         {
-          "text": "Curiosity Mars Rover has become the longest-operating surface mission",
-          "id": "b9db31e45e014efd",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+          "text": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+          "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss"
         },
         {
-          "text": ", a reminder of how much extra science durable engineering can deliver years past its opening chapter. Alongside that mark, Phys.org writes that "
-        },
-        {
-          "text": "NASA's Roman Coronagraph has achieved a key goal",
-          "id": "92487ece1aefaf28",
-          "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html"
-        },
-        {
-          "text": ", suppressing stellar glare more than 10 millionfold, a vital technical step for spotting faint worlds beside bright stars. Closer to home, Phys.org also notes that a "
-        },
-        {
-          "text": "radio instrument originally designed for Arecibo",
-          "id": "cc92766ed1b95d65",
-          "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html"
-        },
-        {
-          "text": " has found a new home at Hat Creek observatory, giving carefully built research hardware a fresh lease of life instead of letting it sit idle."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "b6c74e9299e4f87a"
+        "ad510161adf98a32"
       ],
       "segments": [
         {
-          "text": "Science even supplies a seasonal record today. Phys.org reports that "
+          "text": "Next comes Phnom Penh Post: "
         },
         {
-          "text": "European mistletoe (Viscum album) has claimed a Guinness World Records title",
-          "id": "b6c74e9299e4f87a",
-          "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html"
+          "text": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
+          "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms"
         },
         {
-          "text": " for possessing the largest genome ever sequenced and assembled at chromosome scale. It is a cheerful reminder that even the most familiar festive plant still holds plenty of biological complexity once researchers take a closer look."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 3,
       "story_ids": [
-        "87ef548a00ac0db3",
-        "c57e1f7ceff07626"
+        "890f476f1b551538"
       ],
       "segments": [
         {
-          "text": "In medicine, two stories capture clinical care from opposite ends of a lifetime. ABC News reports that a "
+          "text": "Then there is ABC News: "
         },
         {
-          "text": "man flown to Australia as a baby for a transplant",
-          "id": "87ef548a00ac0db3",
-          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
+          "text": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
         },
         {
-          "text": " has reconnected with his lifesaving surgeon, a rare reunion that underlines how far a single skilled operation can reach across decades. Closer to the daily routine of keeping local care moving, BBC News notes that a "
-        },
-        {
-          "text": "hospital's new theatre facility has opened to patients",
-          "id": "c57e1f7ceff07626",
-          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko"
-        },
-        {
-          "text": ", quietly adding surgical capacity for the procedures families wait on throughout the year."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 4,
       "story_ids": [
-        "4b72ed102ec3884e",
-        "7ebf563fda94e9a4",
-        "421f0cea7c85425d"
+        "6685c7827203b735"
       ],
       "segments": [
         {
-          "text": "Three practical engineering and civic stories round out the middle of today's feed. Tech Xplore reports on a "
+          "text": "After that comes BBC News: "
         },
         {
-          "text": "new process that turns 100% waste plastic",
-          "id": "4b72ed102ec3884e",
-          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
+          "text": "Romanian family opens home for Christmas carols",
+          "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o"
         },
         {
-          "text": " into construction blocks at industrial scale, tackling discarded plastic and building materials in the same stroke. In urban transport, CleanTechnica writes that "
-        },
-        {
-          "text": "XPENG has opened its YOYO Robotaxi service",
-          "id": "7ebf563fda94e9a4",
-          "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/"
-        },
-        {
-          "text": " to the public in Guangzhou, moving autonomous rides from closed trials onto everyday city streets. Meanwhile, Philenews reports that a "
-        },
-        {
-          "text": "smart bench in Larnaca offers Braille, audio and sign language",
-          "id": "421f0cea7c85425d",
-          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language"
-        },
-        {
-          "text": ", showing how ordinary street furniture can be designed so more residents and visitors share public space on equal terms."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 5,
       "story_ids": [
-        "b7f8e7934fea46fa",
-        "559153b1b7ae44aa"
+        "1bdc1bacca9be251"
       ],
       "segments": [
         {
-          "text": "With Christmas almost here, the final two stories bring Wednesday's edition home with simple neighbourly warmth. Donegal Daily reports that "
+          "text": "The fifth story comes from South China Morning Post: "
         },
         {
-          "text": "generous Scoil Mhuire students have filled 40 Christmas hampers",
-          "id": "b7f8e7934fea46fa",
-          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
+          "text": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+          "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun"
         },
         {
-          "text": " for St Vincent de Paul, assembling practical seasonal help for local households. And BBC News shares a welcome touch of care from the letterbox: a "
-        },
-        {
-          "text": "postie made sure a boy aged 7 got a reply from Santa",
-          "id": "559153b1b7ae44aa",
-          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
-        },
-        {
-          "text": ". Across all eleven stories, today's feed stretches from distant planets and record-breaking genomes to clean building blocks, open hospital theatres and kindness close to home."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 6,
+      "story_ids": [
+        "68ead015eaa12c3e"
+      ],
+      "segments": [
+        {
+          "text": "Next up is Nation.Cymru: "
+        },
+        {
+          "text": "Welsh restaurant open for just six months added to Michelin Guide",
+          "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
-  "is_today": false,
-  "total": 11,
-  "shown": 11,
-  "opening": "The Wednesday 23 December edition has eleven things.",
+  "is_today": true,
+  "total": 6,
+  "shown": 6,
+  "opening": "Today's edition has six things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "b9db31e45e014efd",
-          "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "source": "NASA",
-          "category": "Science"
-        },
-        {
-          "id": "92487ece1aefaf28",
-          "headline": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-          "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "b6c74e9299e4f87a",
-          "headline": "Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title",
-          "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "7ebf563fda94e9a4",
-          "headline": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
-          "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
-          "source": "CleanTechnica",
-          "category": "Tech"
-        },
-        {
-          "id": "cc92766ed1b95d65",
-          "headline": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
-          "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
-          "source": "Phys.org",
-          "category": "Science"
-        },
-        {
-          "id": "c57e1f7ceff07626",
-          "headline": "Hospital's new theatre facility opens to patients",
-          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
-          "source": "BBC News",
+          "id": "f1e915b688cfe90d",
+          "headline": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+          "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
+          "source": "Daily Advertiser",
           "category": "Health"
         }
       ]
@@ -216,10 +141,10 @@
       "title": "Nature and climate",
       "items": [
         {
-          "id": "4b72ed102ec3884e",
-          "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
-          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
-          "source": "Tech Xplore",
+          "id": "ad510161adf98a32",
+          "headline": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
+          "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
+          "source": "Phnom Penh Post",
           "category": "Environment"
         }
       ]
@@ -229,10 +154,10 @@
       "title": "People and community",
       "items": [
         {
-          "id": "b7f8e7934fea46fa",
-          "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
-          "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
-          "source": "Donegal Daily",
+          "id": "890f476f1b551538",
+          "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+          "source": "ABC News",
           "category": "Community"
         }
       ]
@@ -242,180 +167,29 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "87ef548a00ac0db3",
-          "headline": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
-          "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
-          "source": "ABC News",
-          "category": "World"
-        },
-        {
-          "id": "559153b1b7ae44aa",
-          "headline": "Postie makes sure boy, 7, gets reply from Santa",
-          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+          "id": "6685c7827203b735",
+          "headline": "Romanian family opens home for Christmas carols",
+          "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
           "source": "BBC News",
           "category": "World"
         },
         {
-          "id": "421f0cea7c85425d",
-          "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
-          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
-          "source": "Philenews",
+          "id": "1bdc1bacca9be251",
+          "headline": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+          "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+          "source": "South China Morning Post",
+          "category": "World"
+        },
+        {
+          "id": "68ead015eaa12c3e",
+          "headline": "Welsh restaurant open for just six months added to Michelin Guide",
+          "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
+          "source": "Nation.Cymru",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-23T17:30:32.063335+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Wednesday's edition looks upward first, with three quiet milestones in space exploration and astronomy. NASA reports that its "
-          },
-          {
-            "text": "Curiosity Mars Rover has become the longest-operating surface mission",
-            "id": "b9db31e45e014efd",
-            "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-          },
-          {
-            "text": ", a reminder of how much extra science durable engineering can deliver years past its opening chapter. Alongside that mark, Phys.org writes that "
-          },
-          {
-            "text": "NASA's Roman Coronagraph has achieved a key goal",
-            "id": "92487ece1aefaf28",
-            "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html"
-          },
-          {
-            "text": ", suppressing stellar glare more than 10 millionfold, a vital technical step for spotting faint worlds beside bright stars. Closer to home, Phys.org also notes that a "
-          },
-          {
-            "text": "radio instrument originally designed for Arecibo",
-            "id": "cc92766ed1b95d65",
-            "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html"
-          },
-          {
-            "text": " has found a new home at Hat Creek observatory, giving carefully built research hardware a fresh lease of life instead of letting it sit idle."
-          }
-        ],
-        "ids": [
-          "b9db31e45e014efd",
-          "92487ece1aefaf28",
-          "cc92766ed1b95d65"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Science even supplies a seasonal record today. Phys.org reports that "
-          },
-          {
-            "text": "European mistletoe (Viscum album) has claimed a Guinness World Records title",
-            "id": "b6c74e9299e4f87a",
-            "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html"
-          },
-          {
-            "text": " for possessing the largest genome ever sequenced and assembled at chromosome scale. It is a cheerful reminder that even the most familiar festive plant still holds plenty of biological complexity once researchers take a closer look."
-          }
-        ],
-        "ids": [
-          "b6c74e9299e4f87a"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "In medicine, two stories capture clinical care from opposite ends of a lifetime. ABC News reports that a "
-          },
-          {
-            "text": "man flown to Australia as a baby for a transplant",
-            "id": "87ef548a00ac0db3",
-            "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"
-          },
-          {
-            "text": " has reconnected with his lifesaving surgeon, a rare reunion that underlines how far a single skilled operation can reach across decades. Closer to the daily routine of keeping local care moving, BBC News notes that a "
-          },
-          {
-            "text": "hospital's new theatre facility has opened to patients",
-            "id": "c57e1f7ceff07626",
-            "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko"
-          },
-          {
-            "text": ", quietly adding surgical capacity for the procedures families wait on throughout the year."
-          }
-        ],
-        "ids": [
-          "87ef548a00ac0db3",
-          "c57e1f7ceff07626"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Three practical engineering and civic stories round out the middle of today's feed. Tech Xplore reports on a "
-          },
-          {
-            "text": "new process that turns 100% waste plastic",
-            "id": "4b72ed102ec3884e",
-            "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html"
-          },
-          {
-            "text": " into construction blocks at industrial scale, tackling discarded plastic and building materials in the same stroke. In urban transport, CleanTechnica writes that "
-          },
-          {
-            "text": "XPENG has opened its YOYO Robotaxi service",
-            "id": "7ebf563fda94e9a4",
-            "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/"
-          },
-          {
-            "text": " to the public in Guangzhou, moving autonomous rides from closed trials onto everyday city streets. Meanwhile, Philenews reports that a "
-          },
-          {
-            "text": "smart bench in Larnaca offers Braille, audio and sign language",
-            "id": "421f0cea7c85425d",
-            "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language"
-          },
-          {
-            "text": ", showing how ordinary street furniture can be designed so more residents and visitors share public space on equal terms."
-          }
-        ],
-        "ids": [
-          "4b72ed102ec3884e",
-          "7ebf563fda94e9a4",
-          "421f0cea7c85425d"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "With Christmas almost here, the final two stories bring Wednesday's edition home with simple neighbourly warmth. Donegal Daily reports that "
-          },
-          {
-            "text": "generous Scoil Mhuire students have filled 40 Christmas hampers",
-            "id": "b7f8e7934fea46fa",
-            "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352"
-          },
-          {
-            "text": " for St Vincent de Paul, assembling practical seasonal help for local households. And BBC News shares a welcome touch of care from the letterbox: a "
-          },
-          {
-            "text": "postie made sure a boy aged 7 got a reply from Santa",
-            "id": "559153b1b7ae44aa",
-            "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o"
-          },
-          {
-            "text": ". Across all eleven stories, today's feed stretches from distant planets and record-breaking genomes to clean building blocks, open hospital theatres and kindness close to home."
-          }
-        ],
-        "ids": [
-          "b7f8e7934fea46fa",
-          "559153b1b7ae44aa"
-        ]
-      }
-    ],
-    "words": 450,
-    "longform": true
-  }
+  "latest_release": "2026-12-24T08:33:56.016087+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }
