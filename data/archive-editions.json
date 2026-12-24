@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-24T15:39:40.158049+00:00",
+  "generated_at": "2026-12-24T16:31:21.276332+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "f459a5ea17c5cc07",
+          "headline": "Hardworking goat rewarded for helping to care for Wales' historic sites",
+          "link": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
+          "category": "World",
+          "published_at": "2026-12-21T14:45+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/news/hardworking-goat-rewarded-for-helping-to-care-for-wales-historic-sites",
+              "published_at": "2026-12-21T14:45+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d9853e56f185a4cb",
           "headline": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
@@ -90,6 +110,26 @@
     {
       "key": "2026-12-21",
       "stories": [
+        {
+          "id": "1a384adcf4bbc348",
+          "headline": "Opioid prescribing falls after doctors are asked to justify treatment",
+          "link": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+          "category": "Health",
+          "published_at": "2026-12-21T16:00:10+00:00",
+          "summary": "A simple prompt in a patient's electronic health record (EHR) helped clinicians write fewer and smaller opioid prescriptions, according to a new study published in JAMA Internal Medicine and led by the USC Schaeffer Center for Health Policy & Economics.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Medical Xpress",
+              "url": "https://medicalxpress.com/news/2026-12-opioid-falls-doctors-treatment.html",
+              "published_at": "2026-12-21T16:00:10+00:00"
+            }
+          ],
+          "released_at": "2026-12-21T18:26:47.809009+00:00",
+          "edition": "2026-12-21",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "46341c06e00171b1",
           "headline": "New Ashburton bike park declared ‘best in the Southern Hemisphere’",
