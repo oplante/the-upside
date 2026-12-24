@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:11:32.567774+00:00",
+  "generated_at": "2026-12-24T18:30:48.338451+00:00",
   "days": 30,
   "editions": [
     {
@@ -46,6 +46,26 @@
             }
           ],
           "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "25fc98b8f247ee6f",
+          "headline": "Remote Welsh communities benefit from improved 4G coverage as 61 upgraded masts go live",
+          "link": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
+          "category": "World",
+          "published_at": "2026-12-21T17:25+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nation.Cymru",
+              "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
+              "published_at": "2026-12-21T17:25+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T11:30:00.838375+00:00",
           "edition": "2026-12-22",
           "new_today": false,
           "archived": true
