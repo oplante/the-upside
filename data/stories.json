@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:00:54.216632+00:00",
+  "generated_at": "2026-12-24T18:11:36.507483+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 42, held for review 301, rejected 900. Carried 170 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 39, held for review 298, rejected 903. Carried 167 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -807,32 +807,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-22T08:28:19.252217+00:00",
-      "edition": "2026-12-22"
-    },
-    {
-      "id": "25fc98b8f247ee6f",
-      "headline": "Remote Welsh communities benefit from improved 4G coverage as 61 upgraded masts go live",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
-          "published_at": "2026-12-21T17:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-21T17:25+00:00",
-      "positivity_score": 42,
-      "positivity_reason": "positive cues: improved; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/news/remote-welsh-communities-benefit-from-improved-4g-coverage-as-61-upgraded-masts-go-live",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T11:30:00.838375+00:00",
       "edition": "2026-12-22"
     }
   ],
