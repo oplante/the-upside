@@ -63,11 +63,30 @@
     {
       "n": 4,
       "story_ids": [
+        "0a7ae9c494208e72"
+      ],
+      "segments": [
+        {
+          "text": "After that comes Dominica News Online: "
+        },
+        {
+          "text": "RUBIS donates $4,000 to support swimming development in Dominica",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
         "6685c7827203b735"
       ],
       "segments": [
         {
-          "text": "After that comes BBC News: "
+          "text": "The fifth story comes from BBC News: "
         },
         {
           "text": "Romanian family opens home for Christmas carols",
@@ -80,13 +99,13 @@
       "written": false
     },
     {
-      "n": 5,
+      "n": 6,
       "story_ids": [
         "1bdc1bacca9be251"
       ],
       "segments": [
         {
-          "text": "The fifth story comes from South China Morning Post: "
+          "text": "Next up is South China Morning Post: "
         },
         {
           "text": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
@@ -99,13 +118,13 @@
       "written": false
     },
     {
-      "n": 6,
+      "n": 7,
       "story_ids": [
         "68ead015eaa12c3e"
       ],
       "segments": [
         {
-          "text": "Next up is Nation.Cymru: "
+          "text": "Then comes Nation.Cymru: "
         },
         {
           "text": "Welsh restaurant open for just six months added to Michelin Guide",
@@ -119,9 +138,9 @@
     }
   ],
   "is_today": true,
-  "total": 6,
-  "shown": 6,
-  "opening": "Today's edition has six things.",
+  "total": 7,
+  "shown": 7,
+  "opening": "Today's edition has seven things.",
   "themes": [
     {
       "id": "science-health",
@@ -163,6 +182,19 @@
       ]
     },
     {
+      "id": "sport-culture",
+      "title": "Sport and culture",
+      "items": [
+        {
+          "id": "0a7ae9c494208e72",
+          "headline": "RUBIS donates $4,000 to support swimming development in Dominica",
+          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
+          "source": "Dominica News Online",
+          "category": "World"
+        }
+      ]
+    },
+    {
       "id": "world",
       "title": "Around the world",
       "items": [
@@ -190,6 +222,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-24T08:33:56.016087+00:00",
+  "latest_release": "2026-12-24T11:56:31.019462+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-24T11:00:48.648135+00:00",
+  "generated_at": "2026-12-24T11:57:18.615660+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "d9853e56f185a4cb",
+          "headline": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+          "link": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle",
+          "category": "Health",
+          "published_at": "2026-12-21T10:36+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Pharmaceutical Technology",
+              "url": "https://www.pharmaceutical-technology.com/news/roche-ec-approval-gazyva-sle",
+              "published_at": "2026-12-21T10:36+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "acde5d8289e7c9a8",
+          "headline": "Letterkenny water upgrade wrapped up for Christmas",
+          "link": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175",
+          "category": "World",
+          "published_at": "2026-12-21T10:36+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Donegal Daily",
+              "url": "https://www.donegaldaily.com/news/letterkenny-water-upgrade-wrapped-up-for-christmas-668175",
+              "published_at": "2026-12-21T10:36+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "bb1883eefb6756cd",
           "headline": "Esketamine Generic Approved for Depression",
