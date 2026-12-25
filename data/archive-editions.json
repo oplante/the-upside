@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-25T16:38:03.985233+00:00",
+  "generated_at": "2026-12-25T17:16:44.025529+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "b7f8e7934fea46fa",
+          "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
+          "link": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+          "category": "Community",
+          "published_at": "2026-12-22T16:30+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Donegal Daily",
+              "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
+              "published_at": "2026-12-22T16:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T11:31:31.595525+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c57e1f7ceff07626",
           "headline": "Hospital's new theatre facility opens to patients",
