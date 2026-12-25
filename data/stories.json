@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T15:44:44.297310+00:00",
+  "generated_at": "2026-12-25T16:06:58.414892+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 240, rejected 926. Carried 127 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 36, held for review 238, rejected 927. Carried 125 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -717,32 +717,6 @@
       "edition": "2026-12-23"
     },
     {
-      "id": "bb585a62afe89bda",
-      "headline": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
-      "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct aurochs and straight-tusked elephant.",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
-          "published_at": "2026-12-22T16:00:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T16:00:04+00:00",
-      "positivity_score": 60,
-      "positivity_reason": "positive cues: recovered; improvement framing of a grim topic",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T18:27:50.813111+00:00",
-      "edition": "2026-12-22"
-    },
-    {
       "id": "4b72ed102ec3884e",
       "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
       "summary": "",
@@ -771,7 +745,7 @@
   ],
   "archive": {
     "editions": 27,
-    "stories": 228,
+    "stories": 229,
     "newest": "2026-12-23",
     "oldest": "2026-11-25"
   }

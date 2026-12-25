@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:44:40.246073+00:00",
+  "generated_at": "2026-12-25T16:06:54.596698+00:00",
   "days": 30,
   "editions": [
     {
@@ -70,6 +70,26 @@
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "bb585a62afe89bda",
+          "headline": "300,000-year-old DNA expands evolutionary history of four mammal lineages",
+          "link": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+          "category": "Science",
+          "published_at": "2026-12-22T16:00:04+00:00",
+          "summary": "Genetic material dating back approximately 300,000 years and recovered from a site in northern Germany has revealed details of the evolutionary history of four mammal species: the red deer, the roe deer, and the extinct aurochs and straight-tusked elephant.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-year-dna-evolutionary-history-mammal.html",
+              "published_at": "2026-12-22T16:00:04+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T18:27:50.813111+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "d2dac1eb08f7202e",
           "headline": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
