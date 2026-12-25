@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T20:01:13.156463+00:00",
+  "generated_at": "2026-12-25T20:31:45.253258+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 35, held for review 208, rejected 939. Carried 104 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 34, held for review 205, rejected 939. Carried 101 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -607,93 +607,11 @@
       "new_today": false,
       "released_at": "2026-12-23T17:30:32.063335+00:00",
       "edition": "2026-12-23"
-    },
-    {
-      "id": "6fdc090aad4efe3c",
-      "headline": "SpaceX recovered Starship and its booster together for the first time",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "category": "Business",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "published_at": "2026-12-22T20:30:12+00:00"
-        },
-        {
-          "name": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
-          "published_at": "2026-12-24T00:00+08:00"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
-          "published_at": "2026-12-23T01:19:18+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
-          "published_at": "2026-12-22T23:26:03+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-          "published_at": "2026-12-22T21:31:11+00:00"
-        },
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
-          "published_at": "2026-12-22T21:20:01+00:00"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
-          "published_at": "2026-12-22T20:13:34+00:00"
-        }
-      ],
-      "source_count": 5,
-      "published_at": "2026-12-22T20:30:12+00:00",
-      "positivity_score": 69,
-      "positivity_reason": "positive cues: recovered, first time; improvement framing of a grim topic",
-      "why_good": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T11:31:31.595525+00:00",
-      "edition": "2026-12-23"
-    },
-    {
-      "id": "4b72ed102ec3884e",
-      "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
-      "summary": "",
-      "category": "Environment",
-      "sources": [
-        {
-          "name": "Tech Xplore",
-          "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
-          "published_at": "2026-12-22T15:20-05:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T15:20-05:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T11:31:31.595525+00:00",
-      "edition": "2026-12-23"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 231,
+    "stories": 232,
     "newest": "2026-12-23",
     "oldest": "2026-11-25"
   }

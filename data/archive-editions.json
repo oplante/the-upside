@@ -1,10 +1,60 @@
 {
-  "generated_at": "2026-12-25T20:01:09.227053+00:00",
+  "generated_at": "2026-12-25T20:31:41.648946+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "6fdc090aad4efe3c",
+          "headline": "SpaceX recovered Starship and its booster together for the first time",
+          "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "category": "Business",
+          "published_at": "2026-12-22T20:30:12+00:00",
+          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "source_count": 5,
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+              "published_at": "2026-12-22T20:30:12+00:00"
+            },
+            {
+              "name": "Taipei Times",
+              "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870037",
+              "published_at": "2026-12-24T00:00+08:00"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+              "published_at": "2026-12-23T01:19:18+00:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+              "published_at": "2026-12-22T23:26:03+00:00"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+              "published_at": "2026-12-22T21:31:11+00:00"
+            },
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+              "published_at": "2026-12-22T21:20:01+00:00"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+              "published_at": "2026-12-22T20:13:34+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T11:31:31.595525+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "559153b1b7ae44aa",
           "headline": "Postie makes sure boy, 7, gets reply from Santa",
