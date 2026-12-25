@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T09:17:22.653581+00:00",
+  "generated_at": "2026-12-25T09:30:50.598233+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 268, rejected 919. Carried 148 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 52 feeds, 1053 headlines. Accepted 36, held for review 263, rejected 908. Carried 157 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -688,32 +688,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-23T08:33:25.347099+00:00",
-      "edition": "2026-12-23"
-    },
-    {
-      "id": "421f0cea7c85425d",
-      "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Philenews",
-          "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
-          "published_at": "2026-12-22T11:22+02:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T11:22+02:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T11:31:31.595525+00:00",
       "edition": "2026-12-23"
     }
   ],
