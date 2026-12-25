@@ -6,40 +6,42 @@
     {
       "n": 1,
       "story_ids": [
-        "87de9819a6d24549"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from Nigerian Tribune: "
-        },
-        {
-          "text": "Christmas: Foundation holds outreach for hospitalised children in Abuja",
-          "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
         "ad5fda1b5ef5cb4e"
       ],
       "segments": [
         {
-          "text": "Next comes Good News Network: "
+          "text": "Christmas brings a quieter edition than most weekdays, with four stories that capture patience, generosity and good humour in equal measure. The first comes from Good News Network, which reports that "
         },
         {
-          "text": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "text": "twins born at 23 weeks are spending their first Christmas together",
+          "id": "ad5fda1b5ef5cb4e",
           "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
         },
         {
-          "text": "."
+          "text": " after 509 days in the NICU. Any family that has waited through weeks of hospital care knows how slowly the calendar moves beside an incubator, let alone across 509 days of watching, hoping and measuring progress in small daily steps. Reaching a first Christmas together after such a long beginning puts ordinary holiday worries firmly into perspective and reminds readers how much steady clinical skill and quiet family endurance can achieve over time."
         }
       ],
-      "written": false
+      "written": true
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "87de9819a6d24549"
+      ],
+      "segments": [
+        {
+          "text": "For children who are still spending the season on hospital wards, small acts of presence matter enormously. Nigerian Tribune reports that a "
+        },
+        {
+          "text": "foundation has held a Christmas outreach for hospitalised children in Abuja",
+          "id": "87de9819a6d24549",
+          "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja"
+        },
+        {
+          "text": ", bringing festive care straight to young patients who cannot simply pack up and head home for the day. Organising an outreach on the wards takes practical planning, generosity and people willing to give up part of their own holiday so sick children do not feel left behind while everyone else celebrates. Alongside the news of twins finally marking Christmas together, it is a grounding reminder that care takes many shapes, from months of specialist medicine to a single afternoon of warmth shared in person."
+        }
+      ],
+      "written": true
     },
     {
       "n": 3,
@@ -48,17 +50,18 @@
       ],
       "segments": [
         {
-          "text": "Then there is Bangkok Post: "
+          "text": "Generosity on a very different scale appears in the Bangkok Post, which reports that "
         },
         {
-          "text": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
+          "text": "Thailand has donated the world's rare and tallest flying birds to Vietnam",
+          "id": "c439809d642baf14",
           "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam"
         },
         {
-          "text": "."
+          "text": ". Wildlife conservation rarely respects lines on a map, and transferring rare birds from one country to another requires years of trust, careful preparation and a shared commitment to keeping fragile populations viable in the wild. News between neighbouring nations often focuses on trade disputes or politics, so seeing two countries cooperate around a rare species offers a welcome change of pace and a practical investment in the living landscape they share for decades to come."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 4,
@@ -67,17 +70,18 @@
       ],
       "segments": [
         {
-          "text": "After that comes BBC News: "
+          "text": "Finally, Friday's edition finishes with a lighter seasonal scene from BBC News, which reports that "
         },
         {
-          "text": "Not just for kids... old goats get into the Christmas spirit",
+          "text": "old goats are getting into the Christmas spirit",
+          "id": "54c6bfaeb7555ac2",
           "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo"
         },
         {
-          "text": "."
+          "text": " too, proving the holiday is not just for kids. There is something reassuring about ending Christmas on a bit of plain, unhurried cheer for older animals alongside stories of medical endurance, hospital outreach and cross-border wildlife care. Even on a quiet Friday with just four headlines on the page, there is plenty here to appreciate: families finally reunited, children remembered on the wards, rare birds given a wider future and a touch of seasonal fun. Taken together, these four stories make for calm, encouraging reading wherever and however you are spending the day."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -133,5 +137,84 @@
     }
   ],
   "latest_release": "2026-12-25T12:27:00.201453+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Christmas brings a quieter edition than most weekdays, with four stories that capture patience, generosity and good humour in equal measure. The first comes from Good News Network, which reports that "
+          },
+          {
+            "text": "twins born at 23 weeks are spending their first Christmas together",
+            "id": "ad5fda1b5ef5cb4e",
+            "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
+          },
+          {
+            "text": " after 509 days in the NICU. Any family that has waited through weeks of hospital care knows how slowly the calendar moves beside an incubator, let alone across 509 days of watching, hoping and measuring progress in small daily steps. Reaching a first Christmas together after such a long beginning puts ordinary holiday worries firmly into perspective and reminds readers how much steady clinical skill and quiet family endurance can achieve over time."
+          }
+        ],
+        "ids": [
+          "ad5fda1b5ef5cb4e"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "For children who are still spending the season on hospital wards, small acts of presence matter enormously. Nigerian Tribune reports that a "
+          },
+          {
+            "text": "foundation has held a Christmas outreach for hospitalised children in Abuja",
+            "id": "87de9819a6d24549",
+            "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja"
+          },
+          {
+            "text": ", bringing festive care straight to young patients who cannot simply pack up and head home for the day. Organising an outreach on the wards takes practical planning, generosity and people willing to give up part of their own holiday so sick children do not feel left behind while everyone else celebrates. Alongside the news of twins finally marking Christmas together, it is a grounding reminder that care takes many shapes, from months of specialist medicine to a single afternoon of warmth shared in person."
+          }
+        ],
+        "ids": [
+          "87de9819a6d24549"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Generosity on a very different scale appears in the Bangkok Post, which reports that "
+          },
+          {
+            "text": "Thailand has donated the world's rare and tallest flying birds to Vietnam",
+            "id": "c439809d642baf14",
+            "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam"
+          },
+          {
+            "text": ". Wildlife conservation rarely respects lines on a map, and transferring rare birds from one country to another requires years of trust, careful preparation and a shared commitment to keeping fragile populations viable in the wild. News between neighbouring nations often focuses on trade disputes or politics, so seeing two countries cooperate around a rare species offers a welcome change of pace and a practical investment in the living landscape they share for decades to come."
+          }
+        ],
+        "ids": [
+          "c439809d642baf14"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, Friday's edition finishes with a lighter seasonal scene from BBC News, which reports that "
+          },
+          {
+            "text": "old goats are getting into the Christmas spirit",
+            "id": "54c6bfaeb7555ac2",
+            "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo"
+          },
+          {
+            "text": " too, proving the holiday is not just for kids. There is something reassuring about ending Christmas on a bit of plain, unhurried cheer for older animals alongside stories of medical endurance, hospital outreach and cross-border wildlife care. Even on a quiet Friday with just four headlines on the page, there is plenty here to appreciate: families finally reunited, children remembered on the wards, rare birds given a wider future and a touch of seasonal fun. Taken together, these four stories make for calm, encouraging reading wherever and however you are spending the day."
+          }
+        ],
+        "ids": [
+          "54c6bfaeb7555ac2"
+        ]
+      }
+    ],
+    "words": 449,
+    "longform": true
+  }
 }
