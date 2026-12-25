@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T11:00:59.253764+00:00",
+  "generated_at": "2026-12-25T12:27:49.918367+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 265, rejected 916. Carried 142 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 257, rejected 924. Carried 142 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -71,6 +71,58 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-25T08:30:00.741380+00:00",
+      "edition": "2026-12-25"
+    },
+    {
+      "id": "54c6bfaeb7555ac2",
+      "headline": "Not just for kids... old goats get into the Christmas spirit",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
+          "published_at": "2026-12-24T16:12+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T16:12+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-25T12:27:00.201453+00:00",
+      "edition": "2026-12-25"
+    },
+    {
+      "id": "ad5fda1b5ef5cb4e",
+      "headline": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+          "published_at": "2026-12-24T13:00:09+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-24T13:00:09+00:00",
+      "positivity_score": 48,
+      "positivity_reason": "solutions-focused source; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-25T12:27:00.201453+00:00",
       "edition": "2026-12-25"
     },
     {
@@ -662,32 +714,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-23T11:31:31.595525+00:00",
-      "edition": "2026-12-23"
-    },
-    {
-      "id": "c57e1f7ceff07626",
-      "headline": "Hospital's new theatre facility opens to patients",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
-          "published_at": "2026-12-22T12:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T12:17+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/crd998lnxqzko",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T08:33:25.347099+00:00",
       "edition": "2026-12-23"
     }
   ],

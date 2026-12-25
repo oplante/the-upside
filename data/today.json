@@ -25,11 +25,30 @@
     {
       "n": 2,
       "story_ids": [
+        "ad5fda1b5ef5cb4e"
+      ],
+      "segments": [
+        {
+          "text": "Next comes Good News Network: "
+        },
+        {
+          "text": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 3,
+      "story_ids": [
         "c439809d642baf14"
       ],
       "segments": [
         {
-          "text": "Next comes Bangkok Post: "
+          "text": "Then there is Bangkok Post: "
         },
         {
           "text": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
@@ -40,12 +59,31 @@
         }
       ],
       "written": false
+    },
+    {
+      "n": 4,
+      "story_ids": [
+        "54c6bfaeb7555ac2"
+      ],
+      "segments": [
+        {
+          "text": "After that comes BBC News: "
+        },
+        {
+          "text": "Not just for kids... old goats get into the Christmas spirit",
+          "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
   "is_today": true,
-  "total": 2,
-  "shown": 2,
-  "opening": "Today's edition has two things.",
+  "total": 4,
+  "shown": 4,
+  "opening": "Today's edition has four things.",
   "themes": [
     {
       "id": "science-health",
@@ -61,6 +99,19 @@
       ]
     },
     {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "ad5fda1b5ef5cb4e",
+          "headline": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+          "source": "Good News Network",
+          "category": "Community"
+        }
+      ]
+    },
+    {
       "id": "world",
       "title": "Around the world",
       "items": [
@@ -70,10 +121,17 @@
           "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam",
           "source": "Bangkok Post",
           "category": "World"
+        },
+        {
+          "id": "54c6bfaeb7555ac2",
+          "headline": "Not just for kids... old goats get into the Christmas spirit",
+          "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
+          "source": "BBC News",
+          "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-25T08:30:00.741380+00:00",
+  "latest_release": "2026-12-25T12:27:00.201453+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
