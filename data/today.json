@@ -85,9 +85,9 @@
     }
   ],
   "is_today": true,
-  "total": 4,
-  "shown": 4,
-  "opening": "Today's edition has four things.",
+  "total": 6,
+  "shown": 6,
+  "opening": "Today's edition has six things.",
   "themes": [
     {
       "id": "science-health",
@@ -120,6 +120,20 @@
       "title": "Around the world",
       "items": [
         {
+          "id": "46d147792e9620e0",
+          "headline": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+          "source": "BBC News",
+          "category": "World"
+        },
+        {
+          "id": "882f75ce1e6985dd",
+          "headline": "Rahul Williams, Shruthi win billiards titles",
+          "url": "https://telanganatoday.com/williams-shruthi-emerge-champions",
+          "source": "Telangana Today",
+          "category": "World"
+        },
+        {
           "id": "c439809d642baf14",
           "headline": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
           "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam",
@@ -136,7 +150,7 @@
       ]
     }
   ],
-  "latest_release": "2026-12-25T12:27:00.201453+00:00",
+  "latest_release": "2026-12-25T14:35:17.467804+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",
