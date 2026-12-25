@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:05:08.802862+00:00",
+  "generated_at": "2026-12-25T06:36:18.137603+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "c031ddaf812dc6c8",
+          "headline": "Donated Christmas jumpers spread some festive cheer",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
+          "category": "World",
+          "published_at": "2026-12-22T06:02+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
+              "published_at": "2026-12-22T06:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T08:28:19.252217+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "50d8cec348e1a7ad",
           "headline": "Nearly 2000 Wellingtonians flock to newly reopened Gollans Valley regional park",
