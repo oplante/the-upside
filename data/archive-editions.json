@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-25T09:30:46.779332+00:00",
+  "generated_at": "2026-12-25T10:27:29.704511+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "421f0cea7c85425d",
+          "headline": "Smart bench in Larnaca offers Braille, audio and sign language",
+          "link": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+          "category": "World",
+          "published_at": "2026-12-22T11:22+02:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Philenews",
+              "url": "https://en.philenews.com/local/larnaca-accessible-bench-medieval-castle-braille-sign-language",
+              "published_at": "2026-12-22T11:22+02:00"
+            }
+          ],
+          "released_at": "2026-12-23T11:31:31.595525+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "3b02a6cf3ba4e504",
           "headline": "PET tracer unmasks tumor cells that stop dividing but stay alive after treatment",
