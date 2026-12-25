@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:36:18.137603+00:00",
+  "generated_at": "2026-12-25T07:33:04.132121+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "6b33630192ea735d",
+          "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+          "link": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+          "category": "Science",
+          "published_at": "2026-12-22T07:23:27+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+              "published_at": "2026-12-22T07:23:27+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T14:30:01.544816+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c031ddaf812dc6c8",
           "headline": "Donated Christmas jumpers spread some festive cheer",
