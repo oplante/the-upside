@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T00:43:38.560803+00:00",
+  "generated_at": "2026-12-25T06:05:12.590079+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 38, held for review 276, rejected 910. Carried 150 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 39, held for review 276, rejected 908. Carried 149 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -714,32 +714,6 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-22T14:30:01.544816+00:00",
-      "edition": "2026-12-22"
-    },
-    {
-      "id": "c031ddaf812dc6c8",
-      "headline": "Donated Christmas jumpers spread some festive cheer",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
-          "published_at": "2026-12-22T06:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T06:02+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: donated; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2kz2nj2ro",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-22T08:28:19.252217+00:00",
       "edition": "2026-12-22"
     }
   ],
