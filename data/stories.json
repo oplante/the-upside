@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T14:36:07.936065+00:00",
+  "generated_at": "2026-12-25T15:20:26.369278+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 244, rejected 928. Carried 134 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 37, held for review 241, rejected 927. Carried 129 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -431,14 +431,9 @@
           "name": "NASA",
           "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
           "published_at": "2026-12-23T16:02:41+00:00"
-        },
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
-          "published_at": "2026-12-23T18:30:01+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "published_at": "2026-12-23T16:02:41+00:00",
       "positivity_score": 50,
       "positivity_reason": "positive cues: milestone; fact-check pass; headline-only card",
