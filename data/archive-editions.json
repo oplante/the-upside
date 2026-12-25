@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-25T18:28:10.676445+00:00",
+  "generated_at": "2026-12-25T18:34:07.651036+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "559153b1b7ae44aa",
+          "headline": "Postie makes sure boy, 7, gets reply from Santa",
+          "link": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+          "category": "World",
+          "published_at": "2026-12-22T18:19+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
+              "published_at": "2026-12-22T18:19+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T11:31:31.595525+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "b7f8e7934fea46fa",
           "headline": "Generous Scoil Mhuire students fill 40 Christmas hampers for St Vincent de Paul",
