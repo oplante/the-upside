@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:16:48.053131+00:00",
+  "generated_at": "2026-12-25T18:28:14.432383+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 35, held for review 236, rejected 927. Carried 121 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 35, held for review 215, rejected 939. Carried 113 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -658,32 +658,6 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T11:31:31.595525+00:00",
-      "edition": "2026-12-23"
-    },
-    {
-      "id": "559153b1b7ae44aa",
-      "headline": "Postie makes sure boy, 7, gets reply from Santa",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
-          "published_at": "2026-12-22T18:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T18:19+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cx300lz94nl3o",
       "impact": null,
       "no_lead": false,
       "new_today": false,
