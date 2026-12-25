@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:30:47.378349+00:00",
+  "generated_at": "2026-12-25T09:17:18.174614+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,26 @@
     {
       "key": "2026-12-22",
       "stories": [
+        {
+          "id": "d2dac1eb08f7202e",
+          "headline": "Scuba-diving spiders and a circus of puffins: hopeful sea sightings in the UK in 2026 – in pictures",
+          "link": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+          "category": "Environment",
+          "published_at": "2026-12-22T09:00:03+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/gallery/2026/dec/22/scuba-diving-spiders-puffins-sea-sightings-uk-2026-wildlife-trusts-marine-review",
+              "published_at": "2026-12-22T09:00:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-22T11:30:00.838375+00:00",
+          "edition": "2026-12-22",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6b33630192ea735d",
           "headline": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
