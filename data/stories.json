@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T23:03:53.061353+00:00",
+  "generated_at": "2026-12-25T00:43:38.560803+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 39, held for review 281, rejected 906. Carried 153 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1079 headlines. Accepted 38, held for review 276, rejected 910. Carried 150 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
     },
@@ -95,7 +95,7 @@
       "link": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
     },
@@ -121,7 +121,7 @@
       "link": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
     },
@@ -492,14 +492,9 @@
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
           "published_at": "2026-12-22T20:13:34+00:00"
-        },
-        {
-          "name": "RT\u00c9",
-          "url": "https://www.rte.ie/news/2026/1222/1603850-spacex-double-catch",
-          "published_at": "2026-12-22T00:00+00:00"
         }
       ],
-      "source_count": 6,
+      "source_count": 5,
       "published_at": "2026-12-22T20:30:12+00:00",
       "positivity_score": 69,
       "positivity_reason": "positive cues: recovered, first time; improvement framing of a grim topic",
@@ -746,42 +741,6 @@
       "new_today": false,
       "released_at": "2026-12-22T08:28:19.252217+00:00",
       "edition": "2026-12-22"
-    },
-    {
-      "id": "787955e871b7f877",
-      "headline": "FDA Approves Next-Gen CAR-T Drug for Relapsed or Refractory Multiple Myeloma",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "url": "https://www.medpagetoday.com/hematologyoncology/myeloma/124391",
-          "published_at": "2026-12-22T00:00+00:00"
-        },
-        {
-          "name": "Pharmaceutical Technology",
-          "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval",
-          "published_at": "2026-12-23T09:52+00:00"
-        },
-        {
-          "name": "STAT",
-          "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya",
-          "published_at": "2026-12-22T12:20+00:00"
-        }
-      ],
-      "source_count": 3,
-      "published_at": "2026-12-22T00:00+00:00",
-      "positivity_score": 39,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.medpagetoday.com/hematologyoncology/myeloma/124391",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T08:33:25.347099+00:00",
-      "edition": "2026-12-23"
     }
   ],
   "archive": {
