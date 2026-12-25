@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-25T21:40:37.486531+00:00",
+  "generated_at": "2026-12-25T22:00:55.415896+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "cc92766ed1b95d65",
+          "headline": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
+          "link": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
+          "category": "Science",
+          "published_at": "2026-12-22T21:50:03+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
+              "published_at": "2026-12-22T21:50:03+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T17:30:32.063335+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6fdc090aad4efe3c",
           "headline": "SpaceX recovered Starship and its booster together for the first time",

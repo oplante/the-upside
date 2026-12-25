@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T21:40:41.182625+00:00",
+  "generated_at": "2026-12-25T22:00:59.047909+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 34, held for review 202, rejected 938. Carried 97 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 52 feeds, 1055 headlines. Accepted 33, held for review 202, rejected 917. Carried 100 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -581,37 +581,11 @@
       "new_today": false,
       "released_at": "2026-12-24T14:30:00.647360+00:00",
       "edition": "2026-12-24"
-    },
-    {
-      "id": "cc92766ed1b95d65",
-      "headline": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
-          "published_at": "2026-12-22T21:50:03+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-22T21:50:03+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "concrete outcome language; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T17:30:32.063335+00:00",
-      "edition": "2026-12-23"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 233,
+    "stories": 234,
     "newest": "2026-12-23",
     "oldest": "2026-11-25"
   }
