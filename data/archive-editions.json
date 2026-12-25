@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:31:41.648946+00:00",
+  "generated_at": "2026-12-25T21:12:39.722501+00:00",
   "days": 30,
   "editions": [
     {
@@ -88,6 +88,26 @@
               "name": "Donegal Daily",
               "url": "https://www.donegaldaily.com/news/generous-scoil-mhuire-students-fill-40-christmas-hampers-for-st-vincent-de-paul-668352",
               "published_at": "2026-12-22T16:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T11:31:31.595525+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "4b72ed102ec3884e",
+          "headline": "New process turns 100% waste plastic into construction blocks at industrial scale",
+          "link": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+          "category": "Environment",
+          "published_at": "2026-12-22T15:20-05:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Tech Xplore",
+              "url": "https://techxplore.com/news/2026-12-plastic-blocks-industrial-scale.html",
+              "published_at": "2026-12-22T15:20-05:00"
             }
           ],
           "released_at": "2026-12-23T11:31:31.595525+00:00",
