@@ -6,59 +6,71 @@
     {
       "n": 1,
       "story_ids": [
-        "aa59482d41aff21a"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from BBC News: "
-        },
-        {
-          "text": "Patients in hospital over Christmas gifted pyjamas",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
         "18248571431a5f81"
       ],
       "segments": [
         {
-          "text": "Next comes The Straits Times: "
+          "text": "Saturday starts with the kind of civic milestone commuters wait years to see finished. The Straits Times reports "
         },
         {
-          "text": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+          "text": "cheers as three new MRT stations open in the east",
+          "id": "18248571431a5f81",
           "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel"
         },
         {
-          "text": "."
+          "text": ", marking completion of TEL. Large transit lines take years of careful planning, heavy engineering and inevitable disruption while tunnelling and fitting out are under way, which is why the moment the final stations welcome passengers feels genuinely worth celebrating. Once trains begin running along the full length of a completed line, thousands of ordinary daily journeys become quicker, simpler and far easier to rely on, quietly reshaping how neighbourhoods connect with the rest of the city for decades ahead."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 3,
+      "n": 2,
       "story_ids": [
+        "c7bbe01e8f0c2403",
         "4f40ee64ca61421b"
       ],
       "segments": [
         {
-          "text": "Then there is Nile Post: "
+          "text": "Elsewhere, two seasonal stories show how much a shared meal can mean when local organisations pull together at a busy time of year. Times of Malta reports that a "
         },
         {
-          "text": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
+          "text": "record number have attended the Caritas Christmas lunch",
+          "id": "c7bbe01e8f0c2403",
+          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069"
+        },
+        {
+          "text": ", bringing more people than ever around the table for warm food, conversation and company. Meanwhile, Nile Post writes that "
+        },
+        {
+          "text": "KCCA and partners have treated former street children to a Christmas luncheon",
+          "id": "4f40ee64ca61421b",
           "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon"
         },
         {
-          "text": "."
+          "text": ", giving young people who have known real hardship a proper festive gathering of their own. Hosting large community meals takes quiet coordination, willing hands and genuine hospitality, and both occasions are straightforward reminders that generosity works best when it is immediate, welcoming and built around sitting down together."
         }
       ],
-      "written": false
+      "written": true
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "aa59482d41aff21a"
+      ],
+      "segments": [
+        {
+          "text": "Quiet kindness also reached people who could not leave their beds for the holiday. BBC News reports that "
+        },
+        {
+          "text": "patients in hospital over Christmas have been gifted pyjamas",
+          "id": "aa59482d41aff21a",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o"
+        },
+        {
+          "text": ", a thoughtful, practical gesture for anyone spending the festive period on a ward instead of at home. Small comforts count for a great deal in a clinical setting, where bright lights and long nights can quickly wear people down, and receiving something warm and new can soften a stay away from family and familiar routines. Alongside the community lunches, it rounds out a run of holiday stories grounded in everyday human care."
+        }
+      ],
+      "written": true
     },
     {
       "n": 4,
@@ -67,36 +79,18 @@
       ],
       "segments": [
         {
-          "text": "After that comes Tuoi Tre News: "
+          "text": "Finally, Saturday's edition finishes on the water with a welcome invitation to look more closely at local heritage. Tuoi Tre News reports that "
         },
         {
-          "text": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
+          "text": "free boat tours are offering a new way to explore a 120-year-old tiled-roof bridge",
+          "id": "54efabb0b5747809",
           "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm"
         },
         {
-          "text": "."
+          "text": " in northern Vietnam. Opening up free public access to a historic landmark lets residents and visitors alike appreciate craftsmanship that has stood for more than a century from a fresh angle, turning a quiet stretch of water into a shared outdoor classroom. Taken together, today's five stories pair finished public transport and accessible heritage with warm meals and practical care for people who needed a lift."
         }
       ],
-      "written": false
-    },
-    {
-      "n": 5,
-      "story_ids": [
-        "c7bbe01e8f0c2403"
-      ],
-      "segments": [
-        {
-          "text": "The fifth story comes from Times of Malta: "
-        },
-        {
-          "text": "Record number attend Caritas Christmas lunch",
-          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -153,5 +147,93 @@
     }
   ],
   "latest_release": "2026-12-26T10:30:00.765762+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Saturday starts with the kind of civic milestone commuters wait years to see finished. The Straits Times reports "
+          },
+          {
+            "text": "cheers as three new MRT stations open in the east",
+            "id": "18248571431a5f81",
+            "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel"
+          },
+          {
+            "text": ", marking completion of TEL. Large transit lines take years of careful planning, heavy engineering and inevitable disruption while tunnelling and fitting out are under way, which is why the moment the final stations welcome passengers feels genuinely worth celebrating. Once trains begin running along the full length of a completed line, thousands of ordinary daily journeys become quicker, simpler and far easier to rely on, quietly reshaping how neighbourhoods connect with the rest of the city for decades ahead."
+          }
+        ],
+        "ids": [
+          "18248571431a5f81"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Elsewhere, two seasonal stories show how much a shared meal can mean when local organisations pull together at a busy time of year. Times of Malta reports that a "
+          },
+          {
+            "text": "record number have attended the Caritas Christmas lunch",
+            "id": "c7bbe01e8f0c2403",
+            "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069"
+          },
+          {
+            "text": ", bringing more people than ever around the table for warm food, conversation and company. Meanwhile, Nile Post writes that "
+          },
+          {
+            "text": "KCCA and partners have treated former street children to a Christmas luncheon",
+            "id": "4f40ee64ca61421b",
+            "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon"
+          },
+          {
+            "text": ", giving young people who have known real hardship a proper festive gathering of their own. Hosting large community meals takes quiet coordination, willing hands and genuine hospitality, and both occasions are straightforward reminders that generosity works best when it is immediate, welcoming and built around sitting down together."
+          }
+        ],
+        "ids": [
+          "c7bbe01e8f0c2403",
+          "4f40ee64ca61421b"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Quiet kindness also reached people who could not leave their beds for the holiday. BBC News reports that "
+          },
+          {
+            "text": "patients in hospital over Christmas have been gifted pyjamas",
+            "id": "aa59482d41aff21a",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o"
+          },
+          {
+            "text": ", a thoughtful, practical gesture for anyone spending the festive period on a ward instead of at home. Small comforts count for a great deal in a clinical setting, where bright lights and long nights can quickly wear people down, and receiving something warm and new can soften a stay away from family and familiar routines. Alongside the community lunches, it rounds out a run of holiday stories grounded in everyday human care."
+          }
+        ],
+        "ids": [
+          "aa59482d41aff21a"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, Saturday's edition finishes on the water with a welcome invitation to look more closely at local heritage. Tuoi Tre News reports that "
+          },
+          {
+            "text": "free boat tours are offering a new way to explore a 120-year-old tiled-roof bridge",
+            "id": "54efabb0b5747809",
+            "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm"
+          },
+          {
+            "text": " in northern Vietnam. Opening up free public access to a historic landmark lets residents and visitors alike appreciate craftsmanship that has stood for more than a century from a fresh angle, turning a quiet stretch of water into a shared outdoor classroom. Taken together, today's five stories pair finished public transport and accessible heritage with warm meals and practical care for people who needed a lift."
+          }
+        ],
+        "ids": [
+          "54efabb0b5747809"
+        ]
+      }
+    ],
+    "words": 425,
+    "longform": true
+  }
 }
