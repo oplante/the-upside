@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T20:30:21.117891+00:00",
+  "generated_at": "2026-12-26T21:00:53.670638+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 35, held for review 179, rejected 929. Carried 62 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 34, held for review 175, rejected 929. Carried 57 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 13. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -462,37 +462,11 @@
       "new_today": false,
       "released_at": "2026-12-24T11:56:31.019462+00:00",
       "edition": "2026-12-24"
-    },
-    {
-      "id": "b422e86ef6ac26e5",
-      "headline": "National trial finds free mobile app improves teen recovery after spine surgery",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
-          "published_at": "2026-12-23T20:40:03+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-23T20:40:03+00:00",
-      "positivity_score": 75,
-      "positivity_reason": "positive cues: recovery, improves; multiple outcome cues; improvement framing of a grim topic; concrete outcome language; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T08:33:56.016087+00:00",
-      "edition": "2026-12-24"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 230,
+    "stories": 231,
     "newest": "2026-12-24",
     "oldest": "2026-11-26"
   }
