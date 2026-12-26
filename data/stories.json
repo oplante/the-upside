@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T15:34:38.380568+00:00",
+  "generated_at": "2026-12-26T16:10:27.074736+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1069 headlines. Accepted 37, held for review 185, rejected 922. Carried 78 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 52 feeds, 1069 headlines. Accepted 36, held for review 183, rejected 918. Carried 70 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -550,37 +550,11 @@
       "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
-    },
-    {
-      "id": "b9db31e45e014efd",
-      "headline": "NASA\u2019s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "summary": "",
-      "category": "Science",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "published_at": "2026-12-23T16:02:41+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-23T16:02:41+00:00",
-      "positivity_score": 50,
-      "positivity_reason": "positive cues: milestone; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-23T17:30:32.063335+00:00",
-      "edition": "2026-12-23"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 228,
+    "stories": 229,
     "newest": "2026-12-24",
     "oldest": "2026-11-26"
   }

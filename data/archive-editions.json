@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:34:34.761216+00:00",
+  "generated_at": "2026-12-26T16:10:23.224616+00:00",
   "days": 30,
   "editions": [
     {
@@ -35,6 +35,26 @@
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "b9db31e45e014efd",
+          "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "category": "Science",
+          "published_at": "2026-12-23T16:02:41+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+              "published_at": "2026-12-23T16:02:41+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T17:30:32.063335+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "92487ece1aefaf28",
           "headline": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
