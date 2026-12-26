@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:31:27.032357+00:00",
+  "generated_at": "2026-12-26T15:34:34.761216+00:00",
   "days": 30,
   "editions": [
     {
@@ -35,6 +35,46 @@
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "92487ece1aefaf28",
+          "headline": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+          "link": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+          "category": "Science",
+          "published_at": "2026-12-23T15:20:05+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+              "published_at": "2026-12-23T15:20:05+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T17:30:32.063335+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "b6c74e9299e4f87a",
+          "headline": "Let it grow, let it grow, let it grow: Mistletoe genome claims Guinness World Records title",
+          "link": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+          "category": "Science",
+          "published_at": "2026-12-23T14:45:30+00:00",
+          "summary": "European mistletoe (Viscum album) has been awarded a Guinness World Records title for possessing the largest genome ever sequenced and assembled at chromosome scale.",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+              "published_at": "2026-12-23T14:45:30+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T17:30:32.063335+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "87ef548a00ac0db3",
           "headline": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
