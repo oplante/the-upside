@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:04:21.215952+00:00",
+  "generated_at": "2026-12-26T06:32:17.556338+00:00",
   "days": 30,
   "editions": [
     {
@@ -35,6 +35,26 @@
     {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "87ef548a00ac0db3",
+          "headline": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+          "link": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+          "category": "World",
+          "published_at": "2026-12-23T04:02+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+              "published_at": "2026-12-23T04:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T08:33:25.347099+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7ebf563fda94e9a4",
           "headline": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
