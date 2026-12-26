@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-26T21:30:49.598087+00:00",
+  "generated_at": "2026-12-26T22:00:48.360779+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-24",
       "stories": [
+        {
+          "id": "0a7ae9c494208e72",
+          "headline": "RUBIS donates $4,000 to support swimming development in Dominica",
+          "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
+          "category": "World",
+          "published_at": "2026-12-23T21:55+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Dominica News Online",
+              "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
+              "published_at": "2026-12-23T21:55+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T11:56:31.019462+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "b422e86ef6ac26e5",
           "headline": "National trial finds free mobile app improves teen recovery after spine surgery",

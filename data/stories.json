@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:30:53.089686+00:00",
+  "generated_at": "2026-12-26T22:00:51.860596+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 33, held for review 175, rejected 930. Carried 57 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 32, held for review 174, rejected 930. Carried 55 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -436,37 +436,11 @@
       "new_today": false,
       "released_at": "2026-12-24T14:30:00.647360+00:00",
       "edition": "2026-12-24"
-    },
-    {
-      "id": "0a7ae9c494208e72",
-      "headline": "RUBIS donates $4,000 to support swimming development in Dominica",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Dominica News Online",
-          "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
-          "published_at": "2026-12-23T21:55+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-23T21:55+00:00",
-      "positivity_score": 44,
-      "positivity_reason": "stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/rubis-donates-4000-to-support-swimming-development-in-dominica",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T11:56:31.019462+00:00",
-      "edition": "2026-12-24"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 231,
+    "stories": 232,
     "newest": "2026-12-24",
     "oldest": "2026-11-26"
   }
