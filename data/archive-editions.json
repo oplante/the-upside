@@ -1,10 +1,60 @@
 {
-  "generated_at": "2026-12-26T00:39:24.202760+00:00",
+  "generated_at": "2026-12-26T06:04:21.215952+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-24",
+      "stories": [
+        {
+          "id": "9026225e6a925251",
+          "headline": "Vietnamese OCOP product exhibition space opens in RoK",
+          "link": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
+          "category": "Culture",
+          "published_at": "2026-12-23T00:00+00:00",
+          "summary": "",
+          "source_count": 2,
+          "sources": [
+            {
+              "name": "Tuoi Tre",
+              "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
+              "published_at": "2026-12-23T00:00+00:00"
+            },
+            {
+              "name": "VietnamPlus",
+              "url": "https://en.vietnamplus.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-post357785.vnp",
+              "published_at": "2026-12-24T00:00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T14:30:00.647360+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-23",
       "stories": [
+        {
+          "id": "7ebf563fda94e9a4",
+          "headline": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+          "link": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+          "category": "Tech",
+          "published_at": "2026-12-23T01:56:39+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "CleanTechnica",
+              "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+              "published_at": "2026-12-23T01:56:39+00:00"
+            }
+          ],
+          "released_at": "2026-12-23T14:30:01.703821+00:00",
+          "edition": "2026-12-23",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "cc92766ed1b95d65",
           "headline": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
