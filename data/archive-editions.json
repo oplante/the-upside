@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-26T18:36:15.328064+00:00",
+  "generated_at": "2026-12-26T20:30:16.899986+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-24",
       "stories": [
+        {
+          "id": "890f476f1b551538",
+          "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+          "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+          "category": "Community",
+          "published_at": "2026-12-23T18:57+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+              "published_at": "2026-12-23T18:57+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T08:33:56.016087+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "9026225e6a925251",
           "headline": "Vietnamese OCOP product exhibition space opens in RoK",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T18:36:19.018800+00:00",
+  "generated_at": "2026-12-26T20:30:21.117891+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 36, held for review 181, rejected 931. Carried 69 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 35, held for review 179, rejected 929. Carried 62 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 9. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -488,73 +488,11 @@
       "new_today": false,
       "released_at": "2026-12-24T08:33:56.016087+00:00",
       "edition": "2026-12-24"
-    },
-    {
-      "id": "68ead015eaa12c3e",
-      "headline": "Welsh restaurant open for just six months added to Michelin Guide",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
-          "published_at": "2026-12-23T20:00+00:00"
-        },
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nationcymru.dev/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
-          "published_at": "2026-12-23T20:00+00:00"
-        },
-        {
-          "name": "Nation.Cymru",
-          "url": "https://nation.cymru/index.php/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
-          "published_at": "2026-12-23T20:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-23T20:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nation.cymru/culture/welsh-restaurant-open-for-just-six-months-added-to-michelin-guide",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T08:33:56.016087+00:00",
-      "edition": "2026-12-24"
-    },
-    {
-      "id": "890f476f1b551538",
-      "headline": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
-          "published_at": "2026-12-23T18:57+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-23T18:57+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T08:33:56.016087+00:00",
-      "edition": "2026-12-24"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 229,
+    "stories": 230,
     "newest": "2026-12-24",
     "oldest": "2026-11-26"
   }
