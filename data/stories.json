@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T10:06:47.288088+00:00",
+  "generated_at": "2026-12-26T10:31:30.151706+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1069 headlines. Accepted 30, held for review 195, rejected 919. Carried 78 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 52 feeds, 1072 headlines. Accepted 34, held for review 193, rejected 925. Carried 83 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 2. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,136 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "18248571431a5f81",
+      "headline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+          "published_at": "2026-12-26T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-26T00:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-26T10:30:00.765762+00:00",
+      "edition": "2026-12-26"
+    },
+    {
+      "id": "4f40ee64ca61421b",
+      "headline": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Nile Post",
+          "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
+          "published_at": "2026-12-25T22:36+03:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-25T22:36+03:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-26T10:30:00.765762+00:00",
+      "edition": "2026-12-26"
+    },
+    {
+      "id": "54efabb0b5747809",
+      "headline": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Tuoi Tre News",
+          "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
+          "published_at": "2026-12-25T22:20+07:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-25T22:20+07:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-26T10:30:00.765762+00:00",
+      "edition": "2026-12-26"
+    },
+    {
+      "id": "c7bbe01e8f0c2403",
+      "headline": "Record number attend Caritas Christmas lunch",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Times of Malta",
+          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
+          "published_at": "2026-12-25T15:17+01:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-25T15:17+01:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-26T10:30:00.765762+00:00",
+      "edition": "2026-12-26"
+    },
+    {
+      "id": "aa59482d41aff21a",
+      "headline": "Patients in hospital over Christmas gifted pyjamas",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
+          "published_at": "2026-12-25T08:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-25T08:51+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-26T10:30:00.765762+00:00",
+      "edition": "2026-12-26"
+    },
     {
       "id": "87de9819a6d24549",
       "headline": "Christmas: Foundation holds outreach for hospitalised children in Abuja",

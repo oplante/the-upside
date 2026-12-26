@@ -1,135 +1,119 @@
 {
-  "edition": "2026-12-25",
-  "edition_label": "Friday 25 December",
+  "edition": "2026-12-26",
+  "edition_label": "Saturday 26 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "ad5fda1b5ef5cb4e",
-        "87de9819a6d24549"
+        "aa59482d41aff21a"
       ],
       "segments": [
         {
-          "text": "Christmas brings a quieter edition than most weekdays, with six stories that capture patience, generosity, skill and good humour in equal measure. The first comes from Good News Network, which reports that "
+          "text": "The first story comes from BBC News: "
         },
         {
-          "text": "twins born at 23 weeks are spending their first Christmas together",
-          "id": "ad5fda1b5ef5cb4e",
-          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
+          "text": "Patients in hospital over Christmas gifted pyjamas",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o"
         },
         {
-          "text": " after 509 days in the NICU. Any family that has waited through weeks of hospital care knows how slowly the calendar moves beside an incubator, let alone across 509 days of watching, hoping and measuring progress in small daily steps. For children who are still spending the holiday on hospital wards, small acts of presence matter just as much: Nigerian Tribune reports that a "
-        },
-        {
-          "text": "foundation has held a Christmas outreach for hospitalised children in Abuja",
-          "id": "87de9819a6d24549",
-          "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja"
-        },
-        {
-          "text": ", bringing festive care straight to young patients who cannot simply pack up and head home for the day."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
       "story_ids": [
-        "46d147792e9620e0"
+        "18248571431a5f81"
       ],
       "segments": [
         {
-          "text": "That same practical spirit shows up around the dinner table in BBC News, which reports that a "
+          "text": "Next comes The Straits Times: "
         },
         {
-          "text": "Sharon Osbourne donation has fed hundreds at a Christmas meal",
-          "id": "46d147792e9620e0",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
+          "text": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+          "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel"
         },
         {
-          "text": ". Backing a shared meal at this time of year is one of the simplest, most direct ways to make sure people are not left out while everyone else celebrates. Alongside hospital outreach on the wards, it is a grounding reminder that seasonal generosity works best when it turns straight into warm food, welcoming company and time given freely to people who need it most."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 3,
       "story_ids": [
-        "c439809d642baf14",
-        "882f75ce1e6985dd"
+        "4f40ee64ca61421b"
       ],
       "segments": [
         {
-          "text": "Away from the holiday gatherings, two stories highlight international care for wildlife and calm focus at the table. The Bangkok Post reports that "
+          "text": "Then there is Nile Post: "
         },
         {
-          "text": "Thailand has donated the world's rare and tallest flying birds to Vietnam",
-          "id": "c439809d642baf14",
-          "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam"
+          "text": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
+          "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon"
         },
         {
-          "text": ". Wildlife conservation rarely respects lines on a map, and transferring rare birds between neighbouring countries takes years of trust, careful preparation and a shared commitment to keeping fragile populations viable in the wild for decades to come. In sport, meanwhile, Telangana Today writes that "
-        },
-        {
-          "text": "Rahul Williams and Shruthi have won billiards titles",
-          "id": "882f75ce1e6985dd",
-          "url": "https://telanganatoday.com/williams-shruthi-emerge-champions"
-        },
-        {
-          "text": ", capping their campaigns with composed, title-winning performances in a game that rewards patience, precision and steady nerves."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 4,
       "story_ids": [
-        "54c6bfaeb7555ac2"
+        "54efabb0b5747809"
       ],
       "segments": [
         {
-          "text": "Finally, Friday's edition finishes with a lighter seasonal scene from BBC News, which reports that "
+          "text": "After that comes Tuoi Tre News: "
         },
         {
-          "text": "old goats are getting into the Christmas spirit",
-          "id": "54c6bfaeb7555ac2",
-          "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo"
+          "text": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
+          "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm"
         },
         {
-          "text": " too, proving the holiday is not just for kids. There is something reassuring about ending Christmas on a bit of plain, unhurried cheer for older animals alongside stories of medical endurance, hospital outreach, shared meals, cross-border conservation and sporting success. Even on a quieter Friday with six headlines on the page, there is plenty here to appreciate. Taken together, these six stories make for calm, encouraging reading wherever and however you are spending the day."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "c7bbe01e8f0c2403"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from Times of Malta: "
+        },
+        {
+          "text": "Record number attend Caritas Christmas lunch",
+          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
-  "is_today": false,
-  "total": 6,
-  "shown": 6,
-  "opening": "The Friday 25 December edition has six things.",
+  "is_today": true,
+  "total": 5,
+  "shown": 5,
+  "opening": "Today's edition has five things.",
   "themes": [
     {
       "id": "science-health",
       "title": "Science and health",
       "items": [
         {
-          "id": "87de9819a6d24549",
-          "headline": "Christmas: Foundation holds outreach for hospitalised children in Abuja",
-          "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja",
-          "source": "Nigerian Tribune",
+          "id": "aa59482d41aff21a",
+          "headline": "Patients in hospital over Christmas gifted pyjamas",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
+          "source": "BBC News",
           "category": "Health"
-        }
-      ]
-    },
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "ad5fda1b5ef5cb4e",
-          "headline": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-          "source": "Good News Network",
-          "category": "Community"
         }
       ]
     },
@@ -138,133 +122,36 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "46d147792e9620e0",
-          "headline": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
-          "source": "BBC News",
+          "id": "18248571431a5f81",
+          "headline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+          "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+          "source": "The Straits Times",
           "category": "World"
         },
         {
-          "id": "882f75ce1e6985dd",
-          "headline": "Rahul Williams, Shruthi win billiards titles",
-          "url": "https://telanganatoday.com/williams-shruthi-emerge-champions",
-          "source": "Telangana Today",
+          "id": "4f40ee64ca61421b",
+          "headline": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
+          "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
+          "source": "Nile Post",
           "category": "World"
         },
         {
-          "id": "c439809d642baf14",
-          "headline": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
-          "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam",
-          "source": "Bangkok Post",
+          "id": "54efabb0b5747809",
+          "headline": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
+          "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
+          "source": "Tuoi Tre News",
           "category": "World"
         },
         {
-          "id": "54c6bfaeb7555ac2",
-          "headline": "Not just for kids... old goats get into the Christmas spirit",
-          "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
-          "source": "BBC News",
+          "id": "c7bbe01e8f0c2403",
+          "headline": "Record number attend Caritas Christmas lunch",
+          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
+          "source": "Times of Malta",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-25T14:35:17.467804+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Christmas brings a quieter edition than most weekdays, with six stories that capture patience, generosity, skill and good humour in equal measure. The first comes from Good News Network, which reports that "
-          },
-          {
-            "text": "twins born at 23 weeks are spending their first Christmas together",
-            "id": "ad5fda1b5ef5cb4e",
-            "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/"
-          },
-          {
-            "text": " after 509 days in the NICU. Any family that has waited through weeks of hospital care knows how slowly the calendar moves beside an incubator, let alone across 509 days of watching, hoping and measuring progress in small daily steps. For children who are still spending the holiday on hospital wards, small acts of presence matter just as much: Nigerian Tribune reports that a "
-          },
-          {
-            "text": "foundation has held a Christmas outreach for hospitalised children in Abuja",
-            "id": "87de9819a6d24549",
-            "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja"
-          },
-          {
-            "text": ", bringing festive care straight to young patients who cannot simply pack up and head home for the day."
-          }
-        ],
-        "ids": [
-          "ad5fda1b5ef5cb4e",
-          "87de9819a6d24549"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "That same practical spirit shows up around the dinner table in BBC News, which reports that a "
-          },
-          {
-            "text": "Sharon Osbourne donation has fed hundreds at a Christmas meal",
-            "id": "46d147792e9620e0",
-            "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
-          },
-          {
-            "text": ". Backing a shared meal at this time of year is one of the simplest, most direct ways to make sure people are not left out while everyone else celebrates. Alongside hospital outreach on the wards, it is a grounding reminder that seasonal generosity works best when it turns straight into warm food, welcoming company and time given freely to people who need it most."
-          }
-        ],
-        "ids": [
-          "46d147792e9620e0"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Away from the holiday gatherings, two stories highlight international care for wildlife and calm focus at the table. The Bangkok Post reports that "
-          },
-          {
-            "text": "Thailand has donated the world's rare and tallest flying birds to Vietnam",
-            "id": "c439809d642baf14",
-            "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam"
-          },
-          {
-            "text": ". Wildlife conservation rarely respects lines on a map, and transferring rare birds between neighbouring countries takes years of trust, careful preparation and a shared commitment to keeping fragile populations viable in the wild for decades to come. In sport, meanwhile, Telangana Today writes that "
-          },
-          {
-            "text": "Rahul Williams and Shruthi have won billiards titles",
-            "id": "882f75ce1e6985dd",
-            "url": "https://telanganatoday.com/williams-shruthi-emerge-champions"
-          },
-          {
-            "text": ", capping their campaigns with composed, title-winning performances in a game that rewards patience, precision and steady nerves."
-          }
-        ],
-        "ids": [
-          "c439809d642baf14",
-          "882f75ce1e6985dd"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Finally, Friday's edition finishes with a lighter seasonal scene from BBC News, which reports that "
-          },
-          {
-            "text": "old goats are getting into the Christmas spirit",
-            "id": "54c6bfaeb7555ac2",
-            "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo"
-          },
-          {
-            "text": " too, proving the holiday is not just for kids. There is something reassuring about ending Christmas on a bit of plain, unhurried cheer for older animals alongside stories of medical endurance, hospital outreach, shared meals, cross-border conservation and sporting success. Even on a quieter Friday with six headlines on the page, there is plenty here to appreciate. Taken together, these six stories make for calm, encouraging reading wherever and however you are spending the day."
-          }
-        ],
-        "ids": [
-          "54c6bfaeb7555ac2"
-        ]
-      }
-    ],
-    "words": 429,
-    "longform": true
-  }
+  "latest_release": "2026-12-26T10:30:00.765762+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }
