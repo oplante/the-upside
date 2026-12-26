@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:31:03.501380+00:00",
+  "generated_at": "2026-12-26T00:39:27.875371+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 33, held for review 201, rejected 937. Carried 94 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 32, held for review 199, rejected 935. Carried 89 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -550,43 +550,12 @@
       "new_today": false,
       "released_at": "2026-12-23T14:30:01.703821+00:00",
       "edition": "2026-12-23"
-    },
-    {
-      "id": "9026225e6a925251",
-      "headline": "Vietnamese OCOP product exhibition space opens in RoK",
-      "summary": "",
-      "category": "Culture",
-      "sources": [
-        {
-          "name": "Tuoi Tre",
-          "url": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
-          "published_at": "2026-12-23T00:00+00:00"
-        },
-        {
-          "name": "VietnamPlus",
-          "url": "https://en.vietnamplus.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-post357785.vnp",
-          "published_at": "2026-12-24T00:00:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "published_at": "2026-12-23T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://news.tuoitre.vn/vietnamese-ocop-product-exhibition-space-opens-in-rok-103261224131351789.htm",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T14:30:00.647360+00:00",
-      "edition": "2026-12-24"
     }
   ],
   "archive": {
-    "editions": 27,
-    "stories": 234,
+    "editions": 26,
+    "stories": 223,
     "newest": "2026-12-23",
-    "oldest": "2026-11-25"
+    "oldest": "2026-11-26"
   }
 }

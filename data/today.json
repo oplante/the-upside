@@ -102,10 +102,10 @@
       "written": true
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 6,
   "shown": 6,
-  "opening": "Today's edition has six things.",
+  "opening": "The Friday 25 December edition has six things.",
   "themes": [
     {
       "id": "science-health",
