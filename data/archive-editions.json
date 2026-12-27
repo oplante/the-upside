@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-27T17:01:28.777755+00:00",
+  "generated_at": "2026-12-27T17:43:11.554500+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-25",
       "stories": [
+        {
+          "id": "46d147792e9620e0",
+          "headline": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+          "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+          "category": "World",
+          "published_at": "2026-12-24T17:40:07+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+              "published_at": "2026-12-24T17:40:07+00:00"
+            }
+          ],
+          "released_at": "2026-12-25T14:35:17.467804+00:00",
+          "edition": "2026-12-25",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "882f75ce1e6985dd",
           "headline": "Rahul Williams, Shruthi win billiards titles",

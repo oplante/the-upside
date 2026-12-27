@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T17:01:32.291032+00:00",
+  "generated_at": "2026-12-27T17:43:15.077768+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 52 feeds, 1066 headlines. Accepted 25, held for review 172, rejected 908. Carried 39 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 52 feeds, 1065 headlines. Accepted 24, held for review 172, rejected 906. Carried 37 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -254,37 +254,11 @@
       "new_today": false,
       "released_at": "2026-12-25T08:30:00.741380+00:00",
       "edition": "2026-12-25"
-    },
-    {
-      "id": "46d147792e9620e0",
-      "headline": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
-          "published_at": "2026-12-24T17:40:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-24T17:40:07+00:00",
-      "positivity_score": 48,
-      "positivity_reason": "positive cues: donation; stated figure from the source; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-25T14:35:17.467804+00:00",
-      "edition": "2026-12-25"
     }
   ],
   "archive": {
     "editions": 27,
-    "stories": 233,
+    "stories": 234,
     "newest": "2026-12-25",
     "oldest": "2026-11-28"
   }
