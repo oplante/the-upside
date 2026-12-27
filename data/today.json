@@ -6,40 +6,42 @@
     {
       "n": 1,
       "story_ids": [
-        "a53c003ee4722075"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from Malawi24: "
-        },
-        {
-          "text": "Christmas reaches hospital beds",
-          "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
         "4dc79ca9d25dcacc"
       ],
       "segments": [
         {
-          "text": "Next comes The Hindu: "
+          "text": "The quiet stretch between the holiday and the new year tends to bring a smaller edition, and Sunday arrives with three straightforward stories that reward a calm, unhurried read. The first comes from The Hindu, which reports that "
         },
         {
-          "text": "TSM faculty members win big award",
+          "text": "TSM faculty members have won a big award",
+          "id": "4dc79ca9d25dcacc",
           "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece"
         },
         {
-          "text": "."
+          "text": ". Good teaching and steady academic work rarely chase attention while they are happening; most of the real effort takes place in classrooms, offices and long preparation hours that pass unnoticed outside a campus. When faculty members are recognised with a major award, it shines a welcome light on the everyday commitment, patience and craft that keep students learning, thinking and moving forward year after year. Starting a slow Sunday morning with a nod to dedicated educators sets a grounded tone for a reflective weekend."
         }
       ],
-      "written": false
+      "written": true
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "a53c003ee4722075"
+      ],
+      "segments": [
+        {
+          "text": "From the classroom, today's feed turns to people spending the festive season far from their own front doors. Malawi24 reports that "
+        },
+        {
+          "text": "Christmas reaches hospital beds",
+          "id": "a53c003ee4722075",
+          "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds"
+        },
+        {
+          "text": ", a simple headline that captures one of the most grounded forms of generosity at this time of year. Hospital wards do not pause for the calendar, and patients who have to stay in bed over the holiday can easily feel cut off while streets outside grow quiet and families gather elsewhere. Bringing Christmas directly to the bedside takes people willing to show up in person, share warmth without fuss and make sure nobody on a ward is forgotten while everyone else celebrates. Even told in four plain words, the story sits comfortably alongside the many quiet acts of care that have run through this week's editions."
+        }
+      ],
+      "written": true
     },
     {
       "n": 3,
@@ -48,17 +50,18 @@
       ],
       "segments": [
         {
-          "text": "Then there is BBC News: "
+          "text": "Finally, Sunday's third story trades the stillness of a hospital ward for cold water and brisk winter cheer. BBC News reports that "
         },
         {
-          "text": "Hundreds take plunge in Christmas Day dip",
+          "text": "hundreds have taken the plunge in a Christmas Day dip",
+          "id": "cff261122206bf5c",
           "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko"
         },
         {
-          "text": "."
+          "text": ", keeping alive one of the most reliably joyful seasonal traditions going. There is nothing especially sensible about wading into icy water in late December, which is precisely why people keep turning out for it in such numbers every winter. Shared traditions like a cold-water dip draw neighbours, friends and complete strangers onto the same stretch of shore for a few brisk minutes of laughter, nerve and collective spirit, proving that a bit of harmless silliness still brings a crowd together. Taken together, Sunday's three stories offer an easy, unhurried mix of recognised teaching, bedside kindness and outdoor fun to carry into the final days of the year."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -101,5 +104,66 @@
     }
   ],
   "latest_release": "2026-12-27T10:30:01.344613+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "The quiet stretch between the holiday and the new year tends to bring a smaller edition, and Sunday arrives with three straightforward stories that reward a calm, unhurried read. The first comes from The Hindu, which reports that "
+          },
+          {
+            "text": "TSM faculty members have won a big award",
+            "id": "4dc79ca9d25dcacc",
+            "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece"
+          },
+          {
+            "text": ". Good teaching and steady academic work rarely chase attention while they are happening; most of the real effort takes place in classrooms, offices and long preparation hours that pass unnoticed outside a campus. When faculty members are recognised with a major award, it shines a welcome light on the everyday commitment, patience and craft that keep students learning, thinking and moving forward year after year. Starting a slow Sunday morning with a nod to dedicated educators sets a grounded tone for a reflective weekend."
+          }
+        ],
+        "ids": [
+          "4dc79ca9d25dcacc"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "From the classroom, today's feed turns to people spending the festive season far from their own front doors. Malawi24 reports that "
+          },
+          {
+            "text": "Christmas reaches hospital beds",
+            "id": "a53c003ee4722075",
+            "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds"
+          },
+          {
+            "text": ", a simple headline that captures one of the most grounded forms of generosity at this time of year. Hospital wards do not pause for the calendar, and patients who have to stay in bed over the holiday can easily feel cut off while streets outside grow quiet and families gather elsewhere. Bringing Christmas directly to the bedside takes people willing to show up in person, share warmth without fuss and make sure nobody on a ward is forgotten while everyone else celebrates. Even told in four plain words, the story sits comfortably alongside the many quiet acts of care that have run through this week's editions."
+          }
+        ],
+        "ids": [
+          "a53c003ee4722075"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, Sunday's third story trades the stillness of a hospital ward for cold water and brisk winter cheer. BBC News reports that "
+          },
+          {
+            "text": "hundreds have taken the plunge in a Christmas Day dip",
+            "id": "cff261122206bf5c",
+            "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko"
+          },
+          {
+            "text": ", keeping alive one of the most reliably joyful seasonal traditions going. There is nothing especially sensible about wading into icy water in late December, which is precisely why people keep turning out for it in such numbers every winter. Shared traditions like a cold-water dip draw neighbours, friends and complete strangers onto the same stretch of shore for a few brisk minutes of laughter, nerve and collective spirit, proving that a bit of harmless silliness still brings a crowd together. Taken together, Sunday's three stories offer an easy, unhurried mix of recognised teaching, bedside kindness and outdoor fun to carry into the final days of the year."
+          }
+        ],
+        "ids": [
+          "cff261122206bf5c"
+        ]
+      }
+    ],
+    "words": 400,
+    "longform": true
+  }
 }

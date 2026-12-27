@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-27T12:00:49.000422+00:00",
+  "generated_at": "2026-12-27T12:36:26.450901+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-25",
       "stories": [
+        {
+          "id": "882f75ce1e6985dd",
+          "headline": "Rahul Williams, Shruthi win billiards titles",
+          "link": "https://telanganatoday.com/williams-shruthi-emerge-champions",
+          "category": "World",
+          "published_at": "2026-12-24T17:30+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/williams-shruthi-emerge-champions",
+              "published_at": "2026-12-24T17:30+05:30"
+            }
+          ],
+          "released_at": "2026-12-25T14:35:17.467804+00:00",
+          "edition": "2026-12-25",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c439809d642baf14",
           "headline": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
