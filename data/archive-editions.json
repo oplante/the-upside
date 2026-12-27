@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-27T10:01:28.361786+00:00",
+  "generated_at": "2026-12-27T10:31:26.981774+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-25",
+      "stories": [
+        {
+          "id": "c439809d642baf14",
+          "headline": "Thailand donates the world’s rare and tallest flying birds to Vietnam",
+          "link": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam",
+          "category": "World",
+          "published_at": "2026-12-24T16:36+07:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Bangkok Post",
+              "url": "https://www.bangkokpost.com/thailand/general/3378228/thailand-donates-the-worlds-rare-and-tallest-flying-birds-to-vietnam",
+              "published_at": "2026-12-24T16:36+07:00"
+            }
+          ],
+          "released_at": "2026-12-25T08:30:00.741380+00:00",
+          "edition": "2026-12-25",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-24",
       "stories": [
