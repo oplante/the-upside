@@ -1,10 +1,70 @@
 {
-  "generated_at": "2026-12-27T00:46:33.300588+00:00",
+  "generated_at": "2026-12-27T06:29:01.203393+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-24",
       "stories": [
+        {
+          "id": "ad510161adf98a32",
+          "headline": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
+          "link": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
+          "category": "Environment",
+          "published_at": "2026-12-24T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Phnom Penh Post",
+              "url": "https://phnompenhpost.com/national/snap-to-it-critically-endangered-siamese-crocodiles-released-into-cardamoms",
+              "published_at": "2026-12-24T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T08:33:56.016087+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "f1e915b688cfe90d",
+          "headline": "'Every year it gets bigger': Christmas magic delivered to kids at hospital",
+          "link": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
+          "category": "Health",
+          "published_at": "2026-12-24T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Daily Advertiser",
+              "url": "https://www.dailyadvertiser.com.au/story/9413944/police-deliver-christmas-toys-to-children-at-wagga-base-hospital?src=rss",
+              "published_at": "2026-12-24T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T08:33:56.016087+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "d7504e9cbf426484",
+          "headline": "Harris Paints brings Christmas cheer to two Kalinago community spaces",
+          "link": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces",
+          "category": "Community",
+          "published_at": "2026-12-23T23:22+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Dominica News Online",
+              "url": "https://dominicanewsonline.com/news/homepage/homepage-carousel/harris-paints-brings-christmas-cheer-to-two-kalinago-community-spaces",
+              "published_at": "2026-12-23T23:22+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T14:30:00.647360+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "0a7ae9c494208e72",
           "headline": "RUBIS donates $4,000 to support swimming development in Dominica",

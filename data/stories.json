@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T00:46:36.786341+00:00",
+  "generated_at": "2026-12-27T06:29:04.610178+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 29, held for review 167, rejected 932. Carried 47 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 12. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 26, held for review 167, rejected 930. Carried 42 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 11. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -306,63 +306,11 @@
       "new_today": false,
       "released_at": "2026-12-25T12:27:00.201453+00:00",
       "edition": "2026-12-25"
-    },
-    {
-      "id": "6685c7827203b735",
-      "headline": "Romanian family opens home for Christmas carols",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
-          "published_at": "2026-12-24T06:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-24T06:02+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opens; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T08:33:56.016087+00:00",
-      "edition": "2026-12-24"
-    },
-    {
-      "id": "1bdc1bacca9be251",
-      "headline": "China launches one of Earth\u2019s brightest lights, a trillion times brighter than the sun",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
-          "published_at": "2026-12-24T04:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-24T04:00+00:00",
-      "positivity_score": 39,
-      "positivity_reason": "positive cues: launches; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-24T08:33:56.016087+00:00",
-      "edition": "2026-12-24"
     }
   ],
   "archive": {
     "editions": 26,
-    "stories": 224,
+    "stories": 227,
     "newest": "2026-12-24",
     "oldest": "2026-11-28"
   }
