@@ -1,10 +1,50 @@
 {
-  "generated_at": "2026-12-27T06:29:01.203393+00:00",
+  "generated_at": "2026-12-27T06:58:08.346619+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-24",
       "stories": [
+        {
+          "id": "6685c7827203b735",
+          "headline": "Romanian family opens home for Christmas carols",
+          "link": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
+          "category": "World",
+          "published_at": "2026-12-24T06:02+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cke881rqjde9o",
+              "published_at": "2026-12-24T06:02+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T08:33:56.016087+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "1bdc1bacca9be251",
+          "headline": "China launches one of Earth’s brightest lights, a trillion times brighter than the sun",
+          "link": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+          "category": "World",
+          "published_at": "2026-12-24T04:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/science/article/3379199/china-launches-one-earths-brightest-lights-trillion-times-brighter-sun",
+              "published_at": "2026-12-24T04:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-24T08:33:56.016087+00:00",
+          "edition": "2026-12-24",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "ad510161adf98a32",
           "headline": "Snap to it: Critically endangered Siamese crocodiles released into Cardamoms",
