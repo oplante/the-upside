@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:32:45.548489+00:00",
+  "generated_at": "2026-12-27T17:01:28.777755+00:00",
   "days": 30,
   "editions": [
     {
@@ -41,6 +41,26 @@
             }
           ],
           "released_at": "2026-12-25T08:30:00.741380+00:00",
+          "edition": "2026-12-25",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "54c6bfaeb7555ac2",
+          "headline": "Not just for kids... old goats get into the Christmas spirit",
+          "link": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
+          "category": "World",
+          "published_at": "2026-12-24T16:12+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm2ddl7gg8gpo",
+              "published_at": "2026-12-24T16:12+00:00"
+            }
+          ],
+          "released_at": "2026-12-25T12:27:00.201453+00:00",
           "edition": "2026-12-25",
           "new_today": false,
           "archived": true
