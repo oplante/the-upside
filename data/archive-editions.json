@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:38:34.042337+00:00",
+  "generated_at": "2026-12-28T15:35:16.288195+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-26",
       "stories": [
+        {
+          "id": "c7bbe01e8f0c2403",
+          "headline": "Record number attend Caritas Christmas lunch",
+          "link": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
+          "category": "World",
+          "published_at": "2026-12-25T15:17+01:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Times of Malta",
+              "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
+              "published_at": "2026-12-25T15:17+01:00"
+            }
+          ],
+          "released_at": "2026-12-26T10:30:00.765762+00:00",
+          "edition": "2026-12-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "aa59482d41aff21a",
           "headline": "Patients in hospital over Christmas gifted pyjamas",

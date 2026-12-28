@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:38:38.088152+00:00",
+  "generated_at": "2026-12-28T15:35:20.330095+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 170, rejected 938. Carried 49 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 169, rejected 938. Carried 48 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -228,37 +228,11 @@
       "new_today": false,
       "released_at": "2026-12-26T10:30:00.765762+00:00",
       "edition": "2026-12-26"
-    },
-    {
-      "id": "54efabb0b5747809",
-      "headline": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Tuoi Tre News",
-          "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
-          "published_at": "2026-12-25T22:20+07:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T22:20+07:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-26T10:30:00.765762+00:00",
-      "edition": "2026-12-26"
     }
   ],
   "archive": {
     "editions": 29,
-    "stories": 238,
+    "stories": 239,
     "newest": "2026-12-27",
     "oldest": "2026-11-28"
   }
