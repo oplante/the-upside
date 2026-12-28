@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T12:30:49.303519+00:00",
+  "generated_at": "2026-12-28T14:15:43.416705+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 186, rejected 922. Carried 49 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 1. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 188, rejected 921. Carried 50 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -254,58 +254,6 @@
       "new_today": false,
       "released_at": "2026-12-26T10:30:00.765762+00:00",
       "edition": "2026-12-26"
-    },
-    {
-      "id": "a53c003ee4722075",
-      "headline": "Christmas reaches hospital beds",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Malawi24",
-          "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
-          "published_at": "2026-12-25T13:09+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T13:09+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
-      "edition": "2026-12-27"
-    },
-    {
-      "id": "cff261122206bf5c",
-      "headline": "Hundreds take plunge in Christmas Day dip",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
-          "published_at": "2026-12-25T12:35+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T12:35+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
-      "edition": "2026-12-27"
     }
   ],
   "archive": {

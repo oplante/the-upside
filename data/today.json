@@ -10,55 +10,58 @@
       ],
       "segments": [
         {
-          "text": "The first story comes from The Hindu: "
+          "text": "Monday begins with a quiet focus on learning, shared local spaces and looking after the places people depend on every day. The first of today's three stories comes from The Hindu, which reports that in "
         },
         {
-          "text": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
+          "text": "Karnataka, the 'Odina Mane' (Study Home) initiative has been launched in Gadag",
+          "id": "7afc6bed46d419dc",
           "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
         },
         {
-          "text": "."
+          "text": " to improve SSLC results. Exam preparation often comes down to having a calm, dependable place to sit with books, ask questions and build steady study habits well before test season arrives. For many households, carving out quiet room and structured time at home is far harder than it looks on paper. Launching a dedicated study home initiative puts practical support directly within reach of students who are working toward their SSLC exams, turning exam readiness from a solitary scramble into a shared local priority that families and teachers can get behind together."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
-      "story_ids": [
-        "705470798222cde5"
-      ],
-      "segments": [
-        {
-          "text": "Next comes The Hindu: "
-        },
-        {
-          "text": "Poonoor river in Kozhikode set for new lease of life",
-          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 3,
       "story_ids": [
         "88b4157b7ab8429b"
       ],
       "segments": [
         {
-          "text": "Then there is Telangana Today: "
+          "text": "That same belief in putting books and quiet space where people actually live runs through our second story. Telangana Today reports that the "
         },
         {
-          "text": "Forest department starts library for tribals in Kawal",
+          "text": "forest department has started a library for tribals in Kawal",
+          "id": "88b4157b7ab8429b",
           "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal"
         },
         {
-          "text": "."
+          "text": ". Starting a local library in a forest area is one of those straightforward civic gestures that pays off quietly for years, opening up reading, study and everyday curiosity to residents who might otherwise have to travel far for basic learning materials. Books on a shelf rarely make dramatic headlines, yet a dependable reading room can quietly shape what younger and older readers alike feel able to attempt next. When a public department builds a small, lasting resource like a community library right inside Kawal, it shows how much good can come from meeting rural communities on their own ground with practical tools they can use week after week."
         }
       ],
-      "written": false
+      "written": true
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "705470798222cde5"
+      ],
+      "segments": [
+        {
+          "text": "From classrooms and bookshelves, Monday's final story moves outdoors to a waterway getting long-overdue attention. The Hindu reports that the "
+        },
+        {
+          "text": "Poonoor river in Kozhikode is set for a new lease of life",
+          "id": "705470798222cde5",
+          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
+        },
+        {
+          "text": ". Local rivers shape the health, drainage and daily landscape of the towns around them, yet they often slip out of sight until neglect becomes hard to ignore. Putting a river back on the path to recovery takes patient local effort, coordination and the steady conviction that a neglected waterway can still be restored for the people who live beside it. Taken together, today's three stories offer a grounded, encouraging start to the final week of the year, linking study homes for exam students, a new community library and a revived river in Kozhikode through the simple habit of investing patiently in everyday community life."
+        }
+      ],
+      "written": true
     }
   ],
   "is_today": true,
@@ -107,5 +110,66 @@
     }
   ],
   "latest_release": "2026-12-28T11:30:01.716930+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Monday begins with a quiet focus on learning, shared local spaces and looking after the places people depend on every day. The first of today's three stories comes from The Hindu, which reports that in "
+          },
+          {
+            "text": "Karnataka, the 'Odina Mane' (Study Home) initiative has been launched in Gadag",
+            "id": "7afc6bed46d419dc",
+            "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
+          },
+          {
+            "text": " to improve SSLC results. Exam preparation often comes down to having a calm, dependable place to sit with books, ask questions and build steady study habits well before test season arrives. For many households, carving out quiet room and structured time at home is far harder than it looks on paper. Launching a dedicated study home initiative puts practical support directly within reach of students who are working toward their SSLC exams, turning exam readiness from a solitary scramble into a shared local priority that families and teachers can get behind together."
+          }
+        ],
+        "ids": [
+          "7afc6bed46d419dc"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "That same belief in putting books and quiet space where people actually live runs through our second story. Telangana Today reports that the "
+          },
+          {
+            "text": "forest department has started a library for tribals in Kawal",
+            "id": "88b4157b7ab8429b",
+            "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal"
+          },
+          {
+            "text": ". Starting a local library in a forest area is one of those straightforward civic gestures that pays off quietly for years, opening up reading, study and everyday curiosity to residents who might otherwise have to travel far for basic learning materials. Books on a shelf rarely make dramatic headlines, yet a dependable reading room can quietly shape what younger and older readers alike feel able to attempt next. When a public department builds a small, lasting resource like a community library right inside Kawal, it shows how much good can come from meeting rural communities on their own ground with practical tools they can use week after week."
+          }
+        ],
+        "ids": [
+          "88b4157b7ab8429b"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "From classrooms and bookshelves, Monday's final story moves outdoors to a waterway getting long-overdue attention. The Hindu reports that the "
+          },
+          {
+            "text": "Poonoor river in Kozhikode is set for a new lease of life",
+            "id": "705470798222cde5",
+            "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
+          },
+          {
+            "text": ". Local rivers shape the health, drainage and daily landscape of the towns around them, yet they often slip out of sight until neglect becomes hard to ignore. Putting a river back on the path to recovery takes patient local effort, coordination and the steady conviction that a neglected waterway can still be restored for the people who live beside it. Taken together, today's three stories offer a grounded, encouraging start to the final week of the year, linking study homes for exam students, a new community library and a revived river in Kozhikode through the simple habit of investing patiently in everyday community life."
+          }
+        ],
+        "ids": [
+          "705470798222cde5"
+        ]
+      }
+    ],
+    "words": 416,
+    "longform": true
+  }
 }
