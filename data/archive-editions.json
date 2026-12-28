@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-28T09:00:46.517696+00:00",
+  "generated_at": "2026-12-28T09:30:47.202604+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-26",
+      "stories": [
+        {
+          "id": "aa59482d41aff21a",
+          "headline": "Patients in hospital over Christmas gifted pyjamas",
+          "link": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
+          "category": "Health",
+          "published_at": "2026-12-25T08:51+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
+              "published_at": "2026-12-25T08:51+00:00"
+            }
+          ],
+          "released_at": "2026-12-26T10:30:00.765762+00:00",
+          "edition": "2026-12-26",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-25",
       "stories": [
