@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-28T00:38:49.933804+00:00",
+  "generated_at": "2026-12-28T01:00:52.066429+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-25",
       "stories": [
+        {
+          "id": "87de9819a6d24549",
+          "headline": "Christmas: Foundation holds outreach for hospitalised children in Abuja",
+          "link": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja",
+          "category": "Health",
+          "published_at": "2026-12-24T22:48+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nigerian Tribune",
+              "url": "https://tribuneonlineng.com/christmas-foundation-holds-outreach-for-hospitalised-children-in-abuja",
+              "published_at": "2026-12-24T22:48+00:00"
+            }
+          ],
+          "released_at": "2026-12-25T08:30:00.741380+00:00",
+          "edition": "2026-12-25",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "46d147792e9620e0",
           "headline": "Sharon Osbourne donation feeds hundreds at Christmas meal",
