@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:32:58.528569+00:00",
+  "generated_at": "2026-12-28T21:00:48.137858+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-26",
       "stories": [
+        {
+          "id": "4f40ee64ca61421b",
+          "headline": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
+          "link": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
+          "category": "World",
+          "published_at": "2026-12-25T22:36+03:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nile Post",
+              "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
+              "published_at": "2026-12-25T22:36+03:00"
+            }
+          ],
+          "released_at": "2026-12-26T10:30:00.765762+00:00",
+          "edition": "2026-12-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "54efabb0b5747809",
           "headline": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
