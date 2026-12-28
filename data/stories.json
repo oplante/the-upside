@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T08:30:51.201098+00:00",
+  "generated_at": "2026-12-28T09:00:50.014812+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 28, held for review 186, rejected 901. Carried 42 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 27, held for review 186, rejected 902. Carried 42 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 16. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -254,32 +254,6 @@
       "new_today": false,
       "released_at": "2026-12-27T10:30:01.344613+00:00",
       "edition": "2026-12-27"
-    },
-    {
-      "id": "aa59482d41aff21a",
-      "headline": "Patients in hospital over Christmas gifted pyjamas",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
-          "published_at": "2026-12-25T08:51+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T08:51+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.bbc.co.uk/news/articles/crgjj43qwdy4o",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-26T10:30:00.765762+00:00",
-      "edition": "2026-12-26"
     }
   ],
   "archive": {
