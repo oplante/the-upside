@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T18:32:08.319071+00:00",
+  "generated_at": "2026-12-28T20:33:02.022287+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 15, held for review 165, rejected 944. Carried 51 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 15, held for review 166, rejected 948. Carried 56 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 4. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -254,32 +254,6 @@
       "new_today": false,
       "released_at": "2026-12-27T10:30:01.344613+00:00",
       "edition": "2026-12-27"
-    },
-    {
-      "id": "4f40ee64ca61421b",
-      "headline": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Nile Post",
-          "url": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
-          "published_at": "2026-12-25T22:36+03:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T22:36+03:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nilepost.co.ug/news/396893/kcca-partners-treat-former-street-children-to-christmas-luncheon",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-26T10:30:00.765762+00:00",
-      "edition": "2026-12-26"
     }
   ],
   "archive": {
