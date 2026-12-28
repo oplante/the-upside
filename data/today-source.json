@@ -1,41 +1,17 @@
 {
-  "edition": "2026-12-27",
+  "edition": "2026-12-28",
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
-      "id": "4dc79ca9d25dcacc",
-      "headline": "TSM faculty members win big award",
+      "id": "88b4157b7ab8429b",
+      "headline": "Forest department starts library for tribals in Kawal",
       "summary": "",
       "why_good": "",
-      "source": "The Hindu",
-      "category": "World",
-      "theme": "world",
-      "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
-      "in_list": true
-    },
-    {
-      "id": "a53c003ee4722075",
-      "headline": "Christmas reaches hospital beds",
-      "summary": "",
-      "why_good": "",
-      "source": "Malawi24",
-      "category": "Health",
-      "theme": "science-health",
-      "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
-      "in_list": true
-    },
-    {
-      "id": "cff261122206bf5c",
-      "headline": "Hundreds take plunge in Christmas Day dip",
-      "summary": "",
-      "why_good": "",
-      "source": "BBC News",
-      "category": "World",
-      "theme": "world",
-      "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
+      "source": "Telangana Today",
+      "category": "Community",
+      "theme": "people-community",
+      "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
+      "released_at": "2026-12-28T08:30:01.863307+00:00",
       "in_list": true
     }
   ]

@@ -1,169 +1,47 @@
 {
-  "edition": "2026-12-27",
-  "edition_label": "Sunday 27 December",
+  "edition": "2026-12-28",
+  "edition_label": "Monday 28 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "4dc79ca9d25dcacc"
+        "88b4157b7ab8429b"
       ],
       "segments": [
         {
-          "text": "The quiet stretch between the holiday and the new year tends to bring a smaller edition, and Sunday arrives with three straightforward stories that reward a calm, unhurried read. The first comes from The Hindu, which reports that "
+          "text": "The first story comes from Telangana Today: "
         },
         {
-          "text": "TSM faculty members have won a big award",
-          "id": "4dc79ca9d25dcacc",
-          "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece"
+          "text": "Forest department starts library for tribals in Kawal",
+          "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal"
         },
         {
-          "text": ". Good teaching and steady academic work rarely chase attention while they are happening; most of the real effort takes place in classrooms, offices and long preparation hours that pass unnoticed outside a campus. When faculty members are recognised with a major award, it shines a welcome light on the everyday commitment, patience and craft that keep students learning, thinking and moving forward year after year. Starting a slow Sunday morning with a nod to dedicated educators sets a grounded tone for a reflective weekend."
+          "text": "."
         }
       ],
-      "written": true
-    },
-    {
-      "n": 2,
-      "story_ids": [
-        "a53c003ee4722075"
-      ],
-      "segments": [
-        {
-          "text": "From the classroom, today's feed turns to people spending the festive season far from their own front doors. Malawi24 reports that "
-        },
-        {
-          "text": "Christmas reaches hospital beds",
-          "id": "a53c003ee4722075",
-          "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds"
-        },
-        {
-          "text": ", a simple headline that captures one of the most grounded forms of generosity at this time of year. Hospital wards do not pause for the calendar, and patients who have to stay in bed over the holiday can easily feel cut off while streets outside grow quiet and families gather elsewhere. Bringing Christmas directly to the bedside takes people willing to show up in person, share warmth without fuss and make sure nobody on a ward is forgotten while everyone else celebrates. Even told in four plain words, the story sits comfortably alongside the many quiet acts of care that have run through this week's editions."
-        }
-      ],
-      "written": true
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "cff261122206bf5c"
-      ],
-      "segments": [
-        {
-          "text": "Finally, Sunday's third story trades the stillness of a hospital ward for cold water and brisk winter cheer. BBC News reports that "
-        },
-        {
-          "text": "hundreds have taken the plunge in a Christmas Day dip",
-          "id": "cff261122206bf5c",
-          "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko"
-        },
-        {
-          "text": ", keeping alive one of the most reliably joyful seasonal traditions going. There is nothing especially sensible about wading into icy water in late December, which is precisely why people keep turning out for it in such numbers every winter. Shared traditions like a cold-water dip draw neighbours, friends and complete strangers onto the same stretch of shore for a few brisk minutes of laughter, nerve and collective spirit, proving that a bit of harmless silliness still brings a crowd together. Taken together, Sunday's three stories offer an easy, unhurried mix of recognised teaching, bedside kindness and outdoor fun to carry into the final days of the year."
-        }
-      ],
-      "written": true
+      "written": false
     }
   ],
-  "is_today": false,
-  "total": 3,
-  "shown": 3,
-  "opening": "The Sunday 27 December edition has three things.",
+  "is_today": true,
+  "total": 1,
+  "shown": 1,
+  "opening": "Today's edition has one thing.",
   "themes": [
     {
-      "id": "science-health",
-      "title": "Science and health",
+      "id": "people-community",
+      "title": "People and community",
       "items": [
         {
-          "id": "a53c003ee4722075",
-          "headline": "Christmas reaches hospital beds",
-          "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
-          "source": "Malawi24",
-          "category": "Health"
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "title": "Around the world",
-      "items": [
-        {
-          "id": "4dc79ca9d25dcacc",
-          "headline": "TSM faculty members win big award",
-          "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
-          "source": "The Hindu",
-          "category": "World"
-        },
-        {
-          "id": "cff261122206bf5c",
-          "headline": "Hundreds take plunge in Christmas Day dip",
-          "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
-          "source": "BBC News",
-          "category": "World"
+          "id": "88b4157b7ab8429b",
+          "headline": "Forest department starts library for tribals in Kawal",
+          "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
+          "source": "Telangana Today",
+          "category": "Community"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-27T10:30:01.344613+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "The quiet stretch between the holiday and the new year tends to bring a smaller edition, and Sunday arrives with three straightforward stories that reward a calm, unhurried read. The first comes from The Hindu, which reports that "
-          },
-          {
-            "text": "TSM faculty members have won a big award",
-            "id": "4dc79ca9d25dcacc",
-            "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece"
-          },
-          {
-            "text": ". Good teaching and steady academic work rarely chase attention while they are happening; most of the real effort takes place in classrooms, offices and long preparation hours that pass unnoticed outside a campus. When faculty members are recognised with a major award, it shines a welcome light on the everyday commitment, patience and craft that keep students learning, thinking and moving forward year after year. Starting a slow Sunday morning with a nod to dedicated educators sets a grounded tone for a reflective weekend."
-          }
-        ],
-        "ids": [
-          "4dc79ca9d25dcacc"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "From the classroom, today's feed turns to people spending the festive season far from their own front doors. Malawi24 reports that "
-          },
-          {
-            "text": "Christmas reaches hospital beds",
-            "id": "a53c003ee4722075",
-            "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds"
-          },
-          {
-            "text": ", a simple headline that captures one of the most grounded forms of generosity at this time of year. Hospital wards do not pause for the calendar, and patients who have to stay in bed over the holiday can easily feel cut off while streets outside grow quiet and families gather elsewhere. Bringing Christmas directly to the bedside takes people willing to show up in person, share warmth without fuss and make sure nobody on a ward is forgotten while everyone else celebrates. Even told in four plain words, the story sits comfortably alongside the many quiet acts of care that have run through this week's editions."
-          }
-        ],
-        "ids": [
-          "a53c003ee4722075"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Finally, Sunday's third story trades the stillness of a hospital ward for cold water and brisk winter cheer. BBC News reports that "
-          },
-          {
-            "text": "hundreds have taken the plunge in a Christmas Day dip",
-            "id": "cff261122206bf5c",
-            "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko"
-          },
-          {
-            "text": ", keeping alive one of the most reliably joyful seasonal traditions going. There is nothing especially sensible about wading into icy water in late December, which is precisely why people keep turning out for it in such numbers every winter. Shared traditions like a cold-water dip draw neighbours, friends and complete strangers onto the same stretch of shore for a few brisk minutes of laughter, nerve and collective spirit, proving that a bit of harmless silliness still brings a crowd together. Taken together, Sunday's three stories offer an easy, unhurried mix of recognised teaching, bedside kindness and outdoor fun to carry into the final days of the year."
-          }
-        ],
-        "ids": [
-          "cff261122206bf5c"
-        ]
-      }
-    ],
-    "words": 400,
-    "longform": true
-  }
+  "latest_release": "2026-12-28T08:30:01.863307+00:00",
+  "front_page": "https://oplante.github.io/the-upside/"
 }
