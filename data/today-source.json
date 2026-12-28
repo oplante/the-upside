@@ -3,6 +3,30 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "7afc6bed46d419dc",
+      "headline": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
+      "summary": "",
+      "why_good": "",
+      "source": "The Hindu",
+      "category": "Science",
+      "theme": "science-health",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
+      "released_at": "2026-12-28T11:30:01.716930+00:00",
+      "in_list": true
+    },
+    {
+      "id": "705470798222cde5",
+      "headline": "Poonoor river in Kozhikode set for new lease of life",
+      "summary": "",
+      "why_good": "",
+      "source": "The Hindu",
+      "category": "Environment",
+      "theme": "nature-climate",
+      "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+      "released_at": "2026-12-28T11:30:01.716930+00:00",
+      "in_list": true
+    },
+    {
       "id": "88b4157b7ab8429b",
       "headline": "Forest department starts library for tribals in Kawal",
       "summary": "",

@@ -6,11 +6,49 @@
     {
       "n": 1,
       "story_ids": [
+        "7afc6bed46d419dc"
+      ],
+      "segments": [
+        {
+          "text": "The first story comes from The Hindu: "
+        },
+        {
+          "text": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "705470798222cde5"
+      ],
+      "segments": [
+        {
+          "text": "Next comes The Hindu: "
+        },
+        {
+          "text": "Poonoor river in Kozhikode set for new lease of life",
+          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 3,
+      "story_ids": [
         "88b4157b7ab8429b"
       ],
       "segments": [
         {
-          "text": "The first story comes from Telangana Today: "
+          "text": "Then there is Telangana Today: "
         },
         {
           "text": "Forest department starts library for tribals in Kawal",
@@ -24,10 +62,36 @@
     }
   ],
   "is_today": true,
-  "total": 1,
-  "shown": 1,
-  "opening": "Today's edition has one thing.",
+  "total": 3,
+  "shown": 3,
+  "opening": "Today's edition has three things.",
   "themes": [
+    {
+      "id": "science-health",
+      "title": "Science and health",
+      "items": [
+        {
+          "id": "7afc6bed46d419dc",
+          "headline": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
+          "source": "The Hindu",
+          "category": "Science"
+        }
+      ]
+    },
+    {
+      "id": "nature-climate",
+      "title": "Nature and climate",
+      "items": [
+        {
+          "id": "705470798222cde5",
+          "headline": "Poonoor river in Kozhikode set for new lease of life",
+          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+          "source": "The Hindu",
+          "category": "Environment"
+        }
+      ]
+    },
     {
       "id": "people-community",
       "title": "People and community",
@@ -42,6 +106,6 @@
       ]
     }
   ],
-  "latest_release": "2026-12-28T08:30:01.863307+00:00",
+  "latest_release": "2026-12-28T11:30:01.716930+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }

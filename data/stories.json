@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T11:00:51.671232+00:00",
+  "generated_at": "2026-12-28T11:30:51.747574+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 26, held for review 187, rejected 904. Carried 44 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 15. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 14, held for review 186, rejected 922. Carried 48 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 1. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -45,6 +45,58 @@
       "no_lead": false,
       "new_today": true,
       "released_at": "2026-12-28T08:30:01.863307+00:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "7afc6bed46d419dc",
+      "headline": "Karnataka:\u2018Odina Mane\u2019 (Study Home) initiative launched in Gadag to improve SSLC results",
+      "summary": "",
+      "category": "Science",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
+          "published_at": "2026-12-27T00:12+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-27T00:12+05:30",
+      "positivity_score": 39,
+      "positivity_reason": "positive cues: launched; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-28T11:30:01.716930+00:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "705470798222cde5",
+      "headline": "Poonoor river in Kozhikode set for new lease of life",
+      "summary": "",
+      "category": "Environment",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+          "published_at": "2026-12-27T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-27T00:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-28T11:30:01.716930+00:00",
       "edition": "2026-12-28"
     },
     {
