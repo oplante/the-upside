@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:35:16.288195+00:00",
+  "generated_at": "2026-12-28T16:16:28.208640+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-26",
       "stories": [
+        {
+          "id": "54efabb0b5747809",
+          "headline": "Free boat tours offer new way to explore 120-year-old tiled-roof bridge in northern Vietnam",
+          "link": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
+          "category": "World",
+          "published_at": "2026-12-25T22:20+07:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Tuoi Tre News",
+              "url": "https://news.tuoitre.vn/free-boat-tours-offer-new-way-to-explore-120-year-old-tiled-roof-bridge-in-northern-vietnam-103261225212448761.htm",
+              "published_at": "2026-12-25T22:20+07:00"
+            }
+          ],
+          "released_at": "2026-12-26T10:30:00.765762+00:00",
+          "edition": "2026-12-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "c7bbe01e8f0c2403",
           "headline": "Record number attend Caritas Christmas lunch",
