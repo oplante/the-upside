@@ -64,10 +64,10 @@
       "written": true
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 3,
   "shown": 3,
-  "opening": "Today's edition has three things.",
+  "opening": "The Sunday 27 December edition has three things.",
   "themes": [
     {
       "id": "science-health",
