@@ -65,9 +65,9 @@
     }
   ],
   "is_today": true,
-  "total": 3,
-  "shown": 3,
-  "opening": "Today's edition has three things.",
+  "total": 4,
+  "shown": 4,
+  "opening": "Today's edition has four things.",
   "themes": [
     {
       "id": "science-health",
@@ -107,9 +107,22 @@
           "category": "Community"
         }
       ]
+    },
+    {
+      "id": "sport-culture",
+      "title": "Sport and culture",
+      "items": [
+        {
+          "id": "88ae9c4e222e81ae",
+          "headline": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
+          "url": "https://telanganatoday.com/kaashvi-konanki-bags-double",
+          "source": "Telangana Today",
+          "category": "Sports"
+        }
+      ]
     }
   ],
-  "latest_release": "2026-12-28T11:30:01.716930+00:00",
+  "latest_release": "2026-12-28T14:37:47.250828+00:00",
   "front_page": "https://oplante.github.io/the-upside/",
   "editorial": {
     "intro": "",

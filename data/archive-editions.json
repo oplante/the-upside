@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-28T14:15:39.827194+00:00",
+  "generated_at": "2026-12-28T14:38:34.042337+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-27",
+      "stories": [
+        {
+          "id": "a53c003ee4722075",
+          "headline": "Christmas reaches hospital beds",
+          "link": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
+          "category": "Health",
+          "published_at": "2026-12-25T13:09+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Malawi24",
+              "url": "https://malawi24.com/2026/12/25/christmas-reaches-hospital-beds",
+              "published_at": "2026-12-25T13:09+00:00"
+            }
+          ],
+          "released_at": "2026-12-27T10:30:01.344613+00:00",
+          "edition": "2026-12-27",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "cff261122206bf5c",
+          "headline": "Hundreds take plunge in Christmas Day dip",
+          "link": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
+          "category": "World",
+          "published_at": "2026-12-25T12:35+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cvp88373g8xko",
+              "published_at": "2026-12-25T12:35+00:00"
+            }
+          ],
+          "released_at": "2026-12-27T10:30:01.344613+00:00",
+          "edition": "2026-12-27",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-26",
       "stories": [

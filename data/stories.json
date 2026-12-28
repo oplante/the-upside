@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:15:43.416705+00:00",
+  "generated_at": "2026-12-28T14:38:38.088152+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 188, rejected 921. Carried 50 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 14, held for review 170, rejected 938. Carried 49 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 3. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -97,6 +97,32 @@
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-28T11:30:01.716930+00:00",
+      "edition": "2026-12-28"
+    },
+    {
+      "id": "88ae9c4e222e81ae",
+      "headline": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
+      "summary": "",
+      "category": "Sports",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/kaashvi-konanki-bags-double",
+          "published_at": "2026-12-26T14:21+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-26T14:21+05:30",
+      "positivity_score": 52,
+      "positivity_reason": "positive cues: doubles; stated figure from the source; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/kaashvi-konanki-bags-double",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-28T14:37:47.250828+00:00",
       "edition": "2026-12-28"
     },
     {
@@ -228,38 +254,12 @@
       "new_today": false,
       "released_at": "2026-12-26T10:30:00.765762+00:00",
       "edition": "2026-12-26"
-    },
-    {
-      "id": "c7bbe01e8f0c2403",
-      "headline": "Record number attend Caritas Christmas lunch",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "Times of Malta",
-          "url": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
-          "published_at": "2026-12-25T15:17+01:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-25T15:17+01:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-26T10:30:00.765762+00:00",
-      "edition": "2026-12-26"
     }
   ],
   "archive": {
-    "editions": 28,
-    "stories": 236,
-    "newest": "2026-12-26",
+    "editions": 29,
+    "stories": 238,
+    "newest": "2026-12-27",
     "oldest": "2026-11-28"
   }
 }
