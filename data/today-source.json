@@ -3,6 +3,18 @@
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
+      "id": "b36d47b259606442",
+      "headline": "Chandigarh’s Ayaan tops open category at chess fest",
+      "summary": "",
+      "why_good": "",
+      "source": "Hindustan Times",
+      "category": "World",
+      "theme": "sport-culture",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html",
+      "released_at": "2026-12-28T17:30:01.009365+00:00",
+      "in_list": true
+    },
+    {
       "id": "7afc6bed46d419dc",
       "headline": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
       "summary": "",
@@ -24,6 +36,18 @@
       "theme": "nature-climate",
       "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
       "released_at": "2026-12-28T11:30:01.716930+00:00",
+      "in_list": true
+    },
+    {
+      "id": "2a95dd64c3d20995",
+      "headline": "L Shruthi retains junior girls’ snooker title with straight-frame victory",
+      "summary": "",
+      "why_good": "",
+      "source": "Telangana Today",
+      "category": "World",
+      "theme": "world",
+      "url": "https://telanganatoday.com/shruthi-clinches-honours",
+      "released_at": "2026-12-28T17:30:01.009365+00:00",
       "in_list": true
     },
     {
