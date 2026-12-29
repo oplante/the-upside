@@ -1,10 +1,30 @@
 {
-  "generated_at": "2026-12-29T11:00:46.637261+00:00",
+  "generated_at": "2026-12-29T12:32:39.661207+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-28",
       "stories": [
+        {
+          "id": "2a95dd64c3d20995",
+          "headline": "L Shruthi retains junior girls’ snooker title with straight-frame victory",
+          "link": "https://telanganatoday.com/shruthi-clinches-honours",
+          "category": "World",
+          "published_at": "2026-12-26T16:22+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/shruthi-clinches-honours",
+              "published_at": "2026-12-26T16:22+05:30"
+            }
+          ],
+          "released_at": "2026-12-28T17:30:01.009365+00:00",
+          "edition": "2026-12-28",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "88ae9c4e222e81ae",
           "headline": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
