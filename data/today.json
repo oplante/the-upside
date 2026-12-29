@@ -6,31 +6,21 @@
     {
       "n": 1,
       "story_ids": [
-        "7afc6bed46d419dc",
-        "88b4157b7ab8429b"
+        "7afc6bed46d419dc"
       ],
       "segments": [
         {
-          "text": "Monday opens with two practical investments in everyday learning and shared local spaces. The Hindu reports that in "
+          "text": "The first story comes from The Hindu: "
         },
         {
-          "text": "Karnataka, the 'Odina Mane' (Study Home) initiative has been launched in Gadag",
-          "id": "7afc6bed46d419dc",
+          "text": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
           "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
         },
         {
-          "text": " to improve SSLC results. Exam preparation often comes down to having a calm, dependable place to sit with books, ask questions and build steady study habits well before test season arrives, turning exam readiness into a shared local priority that families and teachers can support together. That same belief in putting books where people actually live runs through our second headline, as Telangana Today reports that the "
-        },
-        {
-          "text": "forest department has started a library for tribals in Kawal",
-          "id": "88b4157b7ab8429b",
-          "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal"
-        },
-        {
-          "text": ". Starting a local library in a forest area is a straightforward civic gesture that pays off quietly for years, opening up reading, study and everyday curiosity to residents right on their own ground."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 2,
@@ -39,47 +29,36 @@
       ],
       "segments": [
         {
-          "text": "From classrooms and bookshelves, today's edition moves outdoors to a waterway getting long-overdue attention. The Hindu reports that the "
+          "text": "Next comes The Hindu: "
         },
         {
-          "text": "Poonoor river in Kozhikode is set for a new lease of life",
-          "id": "705470798222cde5",
+          "text": "Poonoor river in Kozhikode set for new lease of life",
           "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
         },
         {
-          "text": ". Local rivers shape the health, drainage and daily landscape of the towns around them, yet they often slip out of sight until neglect becomes hard to ignore. Putting a waterway back on the path to recovery takes patient local effort, steady coordination and the practical conviction that a tired river can still be restored for the people who live beside it."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 3,
       "story_ids": [
-        "b36d47b259606442",
-        "2a95dd64c3d20995"
+        "b36d47b259606442"
       ],
       "segments": [
         {
-          "text": "The rest of Monday's feed belongs to young competitors showing remarkable composure across three very different games. On the chessboard, Hindustan Times reports that "
+          "text": "Then there is Hindustan Times: "
         },
         {
-          "text": "Chandigarh's Ayaan has topped the open category at a chess fest",
-          "id": "b36d47b259606442",
+          "text": "Chandigarh’s Ayaan tops open category at chess fest",
           "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html"
         },
         {
-          "text": ", holding his nerve against an open field to finish first after round after round of quiet concentration. At the snooker table, meanwhile, Telangana Today writes that "
-        },
-        {
-          "text": "L Shruthi has retained the junior girls' snooker title",
-          "id": "2a95dd64c3d20995",
-          "url": "https://telanganatoday.com/shruthi-clinches-honours"
-        },
-        {
-          "text": " with a straight-frame victory. Defending a title is often harder than winning it the first time, and doing so without dropping a frame speaks for itself."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
     },
     {
       "n": 4,
@@ -88,24 +67,42 @@
       ],
       "segments": [
         {
-          "text": "Rounding off Monday's six stories is another standout junior performance reported by Telangana Today, where "
+          "text": "After that comes Telangana Today: "
         },
         {
-          "text": "Kaashvi Konanki has clinched the singles and doubles titles",
-          "id": "88ae9c4e222e81ae",
+          "text": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
           "url": "https://telanganatoday.com/kaashvi-konanki-bags-double"
         },
         {
-          "text": " at an AITA Under-12 tournament. Winning both draws at the same event demands stamina, adaptability and calm focus from the opening match right through to the final point, especially when switching between solo play and working alongside a partner. Taken together, today's six stories offer an encouraging start to the final week of the year, pairing study homes, a new community library and a revived river with a trio of composed young champions."
+          "text": "."
         }
       ],
-      "written": true
+      "written": false
+    },
+    {
+      "n": 5,
+      "story_ids": [
+        "2a95dd64c3d20995"
+      ],
+      "segments": [
+        {
+          "text": "The fifth story comes from Telangana Today: "
+        },
+        {
+          "text": "L Shruthi retains junior girls’ snooker title with straight-frame victory",
+          "url": "https://telanganatoday.com/shruthi-clinches-honours"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
     }
   ],
-  "is_today": true,
-  "total": 6,
-  "shown": 6,
-  "opening": "Today's edition has six things.",
+  "is_today": false,
+  "total": 5,
+  "shown": 5,
+  "opening": "The Monday 28 December edition has five things.",
   "themes": [
     {
       "id": "science-health",
@@ -130,19 +127,6 @@
           "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
           "source": "The Hindu",
           "category": "Environment"
-        }
-      ]
-    },
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "88b4157b7ab8429b",
-          "headline": "Forest department starts library for tribals in Kawal",
-          "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
-          "source": "Telangana Today",
-          "category": "Community"
         }
       ]
     },
@@ -181,102 +165,5 @@
     }
   ],
   "latest_release": "2026-12-28T17:30:01.009365+00:00",
-  "front_page": "https://oplante.github.io/the-upside/",
-  "editorial": {
-    "intro": "",
-    "paragraphs": [
-      {
-        "segments": [
-          {
-            "text": "Monday opens with two practical investments in everyday learning and shared local spaces. The Hindu reports that in "
-          },
-          {
-            "text": "Karnataka, the 'Odina Mane' (Study Home) initiative has been launched in Gadag",
-            "id": "7afc6bed46d419dc",
-            "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
-          },
-          {
-            "text": " to improve SSLC results. Exam preparation often comes down to having a calm, dependable place to sit with books, ask questions and build steady study habits well before test season arrives, turning exam readiness into a shared local priority that families and teachers can support together. That same belief in putting books where people actually live runs through our second headline, as Telangana Today reports that the "
-          },
-          {
-            "text": "forest department has started a library for tribals in Kawal",
-            "id": "88b4157b7ab8429b",
-            "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal"
-          },
-          {
-            "text": ". Starting a local library in a forest area is a straightforward civic gesture that pays off quietly for years, opening up reading, study and everyday curiosity to residents right on their own ground."
-          }
-        ],
-        "ids": [
-          "7afc6bed46d419dc",
-          "88b4157b7ab8429b"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "From classrooms and bookshelves, today's edition moves outdoors to a waterway getting long-overdue attention. The Hindu reports that the "
-          },
-          {
-            "text": "Poonoor river in Kozhikode is set for a new lease of life",
-            "id": "705470798222cde5",
-            "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
-          },
-          {
-            "text": ". Local rivers shape the health, drainage and daily landscape of the towns around them, yet they often slip out of sight until neglect becomes hard to ignore. Putting a waterway back on the path to recovery takes patient local effort, steady coordination and the practical conviction that a tired river can still be restored for the people who live beside it."
-          }
-        ],
-        "ids": [
-          "705470798222cde5"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "The rest of Monday's feed belongs to young competitors showing remarkable composure across three very different games. On the chessboard, Hindustan Times reports that "
-          },
-          {
-            "text": "Chandigarh's Ayaan has topped the open category at a chess fest",
-            "id": "b36d47b259606442",
-            "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html"
-          },
-          {
-            "text": ", holding his nerve against an open field to finish first after round after round of quiet concentration. At the snooker table, meanwhile, Telangana Today writes that "
-          },
-          {
-            "text": "L Shruthi has retained the junior girls' snooker title",
-            "id": "2a95dd64c3d20995",
-            "url": "https://telanganatoday.com/shruthi-clinches-honours"
-          },
-          {
-            "text": " with a straight-frame victory. Defending a title is often harder than winning it the first time, and doing so without dropping a frame speaks for itself."
-          }
-        ],
-        "ids": [
-          "b36d47b259606442",
-          "2a95dd64c3d20995"
-        ]
-      },
-      {
-        "segments": [
-          {
-            "text": "Rounding off Monday's six stories is another standout junior performance reported by Telangana Today, where "
-          },
-          {
-            "text": "Kaashvi Konanki has clinched the singles and doubles titles",
-            "id": "88ae9c4e222e81ae",
-            "url": "https://telanganatoday.com/kaashvi-konanki-bags-double"
-          },
-          {
-            "text": " at an AITA Under-12 tournament. Winning both draws at the same event demands stamina, adaptability and calm focus from the opening match right through to the final point, especially when switching between solo play and working alongside a partner. Taken together, today's six stories offer an encouraging start to the final week of the year, pairing study homes, a new community library and a revived river with a trio of composed young champions."
-          }
-        ],
-        "ids": [
-          "88ae9c4e222e81ae"
-        ]
-      }
-    ],
-    "words": 425,
-    "longform": true
-  }
+  "front_page": "https://oplante.github.io/the-upside/"
 }

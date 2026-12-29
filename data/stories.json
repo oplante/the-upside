@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T22:00:54.975748+00:00",
+  "generated_at": "2026-12-29T00:45:13.899134+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 16, held for review 167, rejected 945. Carried 55 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 5. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1073 headlines. Accepted 13, held for review 168, rejected 947. Carried 55 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 6. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-28T17:30:01.009365+00:00",
       "edition": "2026-12-28"
     },
@@ -69,7 +69,7 @@
       "link": "https://www.koreatimes.co.kr/business/companies/20261228/celltrion-wins-japan-approval-for-blood-cancer-drug-truxima",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-28T08:30:01.863307+00:00",
       "edition": "2026-12-28"
     },
@@ -176,90 +176,12 @@
       "new_today": false,
       "released_at": "2026-12-28T14:37:47.250828+00:00",
       "edition": "2026-12-28"
-    },
-    {
-      "id": "88b4157b7ab8429b",
-      "headline": "Forest department starts library for tribals in Kawal",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Telangana Today",
-          "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
-          "published_at": "2026-12-26T05:48+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-26T05:48+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-28T08:30:01.863307+00:00",
-      "edition": "2026-12-28"
-    },
-    {
-      "id": "18248571431a5f81",
-      "headline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Straits Times",
-          "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
-          "published_at": "2026-12-26T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-26T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-26T10:30:00.765762+00:00",
-      "edition": "2026-12-26"
-    },
-    {
-      "id": "4dc79ca9d25dcacc",
-      "headline": "TSM faculty members win big award",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
-          "published_at": "2026-12-26T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-26T00:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-27T10:30:01.344613+00:00",
-      "edition": "2026-12-27"
     }
   ],
   "archive": {
-    "editions": 29,
-    "stories": 241,
+    "editions": 28,
+    "stories": 239,
     "newest": "2026-12-27",
-    "oldest": "2026-11-28"
+    "oldest": "2026-11-29"
   }
 }

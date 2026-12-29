@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:00:51.515967+00:00",
+  "generated_at": "2026-12-29T00:45:10.234939+00:00",
   "days": 30,
   "editions": [
     {
@@ -5018,55 +5018,6 @@
           ],
           "released_at": "2026-11-29T10:00:00.236388+00:00",
           "edition": "2026-11-29",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-28",
-      "stories": [
-        {
-          "id": "44e117c70bf8b609",
-          "headline": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
-          "link": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-          "category": "Environment",
-          "published_at": "2026-11-28T00:20:07+00:00",
-          "summary": "The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife.",
-          "impact": {
-            "value": "92",
-            "label": "species in its transformed gardens"
-          },
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Phys.org",
-              "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-              "published_at": "2026-11-28T00:20:07+00:00"
-            }
-          ],
-          "released_at": "2026-11-28T09:30:09.896093+00:00",
-          "edition": "2026-11-28",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "d448dbf60b9f6a4f",
-          "headline": "In a first, ultrasound maps blood flow through an entire human kidney in 3D",
-          "link": "https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html",
-          "category": "Science",
-          "published_at": "2026-11-27T18:20:08+00:00",
-          "summary": "For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Medical Xpress",
-              "url": "https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html",
-              "published_at": "2026-11-27T18:20:08+00:00"
-            }
-          ],
-          "released_at": "2026-11-28T09:30:09.896093+00:00",
-          "edition": "2026-11-28",
           "new_today": false,
           "archived": true
         }
