@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T08:18:01.927224+00:00",
+  "generated_at": "2026-12-29T08:35:14.891267+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 14, held for review 171, rejected 938. Carried 49 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1074 headlines. Accepted 18, held for review 171, rejected 938. Carried 53 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 7. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,84 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "9d0ee8116647944e",
+      "headline": "BMC-Tata Memorial Centre open 15-storey lodge for cancer patients in Parel",
+      "summary": "",
+      "category": "Health",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
+          "published_at": "2026-12-29T07:34+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-29T07:34+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
+      "impact": null,
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2026-12-29T08:30:58.644444+00:00",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "55c663112e268f5a",
+      "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "NZ Herald",
+          "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
+          "published_at": "2026-12-28T22:05+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-28T22:05+00:00",
+      "positivity_score": 44,
+      "positivity_reason": "positive cues: lifesaving; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-29T08:30:58.644444+00:00",
+      "edition": "2026-12-29"
+    },
+    {
+      "id": "6eea88a1cbddfca2",
+      "headline": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/aditya-anuha-bag-double-each",
+          "published_at": "2026-12-28T14:55+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-28T14:55+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/aditya-anuha-bag-double-each",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-29T08:30:58.644444+00:00",
+      "edition": "2026-12-29"
+    },
     {
       "id": "b36d47b259606442",
       "headline": "Chandigarh\u2019s Ayaan tops open category at chess fest",
@@ -72,6 +150,32 @@
       "new_today": false,
       "released_at": "2026-12-28T08:30:01.863307+00:00",
       "edition": "2026-12-28"
+    },
+    {
+      "id": "da70568e2caff024",
+      "headline": "Indoor badminton stadium, women\u2019s gymnasium opened in Ambattur",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
+          "published_at": "2026-12-28T00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-28T00:00+00:00",
+      "positivity_score": 40,
+      "positivity_reason": "positive cues: opened; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-29T08:30:58.644444+00:00",
+      "edition": "2026-12-29"
     },
     {
       "id": "7afc6bed46d419dc",

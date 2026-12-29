@@ -1,20 +1,20 @@
 {
-  "edition": "2026-12-28",
-  "edition_label": "Monday 28 December",
+  "edition": "2026-12-29",
+  "edition_label": "Tuesday 29 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "7afc6bed46d419dc"
+        "da70568e2caff024"
       ],
       "segments": [
         {
           "text": "The first story comes from The Hindu: "
         },
         {
-          "text": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece"
+          "text": "Indoor badminton stadium, women’s gymnasium opened in Ambattur",
+          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece"
         },
         {
           "text": "."
@@ -25,15 +25,15 @@
     {
       "n": 2,
       "story_ids": [
-        "705470798222cde5"
+        "55c663112e268f5a"
       ],
       "segments": [
         {
-          "text": "Next comes The Hindu: "
+          "text": "Next comes NZ Herald: "
         },
         {
-          "text": "Poonoor river in Kozhikode set for new lease of life",
-          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece"
+          "text": "Waiotahe Beach toilets transformed with surf lifesaving mural",
+          "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ"
         },
         {
           "text": "."
@@ -44,53 +44,15 @@
     {
       "n": 3,
       "story_ids": [
-        "b36d47b259606442"
+        "6eea88a1cbddfca2"
       ],
       "segments": [
         {
-          "text": "Then there is Hindustan Times: "
+          "text": "Then there is Telangana Today: "
         },
         {
-          "text": "Chandigarh’s Ayaan tops open category at chess fest",
-          "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "88ae9c4e222e81ae"
-      ],
-      "segments": [
-        {
-          "text": "After that comes Telangana Today: "
-        },
-        {
-          "text": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
-          "url": "https://telanganatoday.com/kaashvi-konanki-bags-double"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 5,
-      "story_ids": [
-        "2a95dd64c3d20995"
-      ],
-      "segments": [
-        {
-          "text": "The fifth story comes from Telangana Today: "
-        },
-        {
-          "text": "L Shruthi retains junior girls’ snooker title with straight-frame victory",
-          "url": "https://telanganatoday.com/shruthi-clinches-honours"
+          "text": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
+          "url": "https://telanganatoday.com/aditya-anuha-bag-double-each"
         },
         {
           "text": "."
@@ -99,54 +61,21 @@
       "written": false
     }
   ],
-  "is_today": false,
-  "total": 5,
-  "shown": 5,
-  "opening": "The Monday 28 December edition has five things.",
+  "is_today": true,
+  "total": 3,
+  "shown": 3,
+  "opening": "Today's edition has three things.",
   "themes": [
-    {
-      "id": "science-health",
-      "title": "Science and health",
-      "items": [
-        {
-          "id": "7afc6bed46d419dc",
-          "headline": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
-          "source": "The Hindu",
-          "category": "Science"
-        }
-      ]
-    },
-    {
-      "id": "nature-climate",
-      "title": "Nature and climate",
-      "items": [
-        {
-          "id": "705470798222cde5",
-          "headline": "Poonoor river in Kozhikode set for new lease of life",
-          "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
-          "source": "The Hindu",
-          "category": "Environment"
-        }
-      ]
-    },
     {
       "id": "sport-culture",
       "title": "Sport and culture",
       "items": [
         {
-          "id": "b36d47b259606442",
-          "headline": "Chandigarh’s Ayaan tops open category at chess fest",
-          "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html",
-          "source": "Hindustan Times",
+          "id": "da70568e2caff024",
+          "headline": "Indoor badminton stadium, women’s gymnasium opened in Ambattur",
+          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
+          "source": "The Hindu",
           "category": "World"
-        },
-        {
-          "id": "88ae9c4e222e81ae",
-          "headline": "Kaashvi Konanki clinches singles and doubles titles at AITA Under-12 tournament",
-          "url": "https://telanganatoday.com/kaashvi-konanki-bags-double",
-          "source": "Telangana Today",
-          "category": "Sports"
         }
       ]
     },
@@ -155,15 +84,22 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "2a95dd64c3d20995",
-          "headline": "L Shruthi retains junior girls’ snooker title with straight-frame victory",
-          "url": "https://telanganatoday.com/shruthi-clinches-honours",
+          "id": "55c663112e268f5a",
+          "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
+          "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
+          "source": "NZ Herald",
+          "category": "World"
+        },
+        {
+          "id": "6eea88a1cbddfca2",
+          "headline": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
+          "url": "https://telanganatoday.com/aditya-anuha-bag-double-each",
           "source": "Telangana Today",
           "category": "World"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-28T17:30:01.009365+00:00",
+  "latest_release": "2026-12-29T08:30:58.644444+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
