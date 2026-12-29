@@ -1,10 +1,55 @@
 {
-  "generated_at": "2026-12-29T00:45:10.234939+00:00",
+  "generated_at": "2026-12-29T01:00:49.122827+00:00",
   "days": 30,
   "editions": [
     {
+      "key": "2026-12-28",
+      "stories": [
+        {
+          "id": "88b4157b7ab8429b",
+          "headline": "Forest department starts library for tribals in Kawal",
+          "link": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
+          "category": "Community",
+          "published_at": "2026-12-26T05:48+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/forest-department-creates-library-for-tribals-in-kawal",
+              "published_at": "2026-12-26T05:48+05:30"
+            }
+          ],
+          "released_at": "2026-12-28T08:30:01.863307+00:00",
+          "edition": "2026-12-28",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
       "key": "2026-12-27",
       "stories": [
+        {
+          "id": "4dc79ca9d25dcacc",
+          "headline": "TSM faculty members win big award",
+          "link": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
+          "category": "World",
+          "published_at": "2026-12-26T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/cities/Madurai/tsm-faculty-members-win-big-award/article71859924.ece",
+              "published_at": "2026-12-26T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-27T10:30:01.344613+00:00",
+          "edition": "2026-12-27",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a53c003ee4722075",
           "headline": "Christmas reaches hospital beds",
@@ -50,6 +95,26 @@
     {
       "key": "2026-12-26",
       "stories": [
+        {
+          "id": "18248571431a5f81",
+          "headline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+          "link": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+          "category": "World",
+          "published_at": "2026-12-26T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+              "published_at": "2026-12-26T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-26T10:30:00.765762+00:00",
+          "edition": "2026-12-26",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "4f40ee64ca61421b",
           "headline": "KCCA, Partners Treat Former Street Children to Christmas Luncheon",
