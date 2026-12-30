@@ -6,59 +6,62 @@
     {
       "n": 1,
       "story_ids": [
+        "c1eb8fa673082b6a"
+      ],
+      "segments": [
+        {
+          "text": "Wednesday brings a short edition as the year winds down, with three stories that share a simple idea: steady effort, turned outward, makes a difference to other people. The first comes from Nile Post, which reports that "
+        },
+        {
+          "text": "China Railway 18 has donated educational materials to Nansana government schools",
+          "id": "c1eb8fa673082b6a",
+          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
+        },
+        {
+          "text": ". Classrooms run on ordinary supplies, and when they are short, teachers and pupils spend energy on making do that should go on learning. A donation of materials to public schools is the kind of practical help that shows up straight away in lessons, homework and the small daily routines that keep children engaged. Arriving just before a new school term, it gives students and their teachers something genuinely useful to start the year with, and it reminds local schools that their neighbours are paying attention."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 2,
+      "story_ids": [
         "27a679a3116a5b1a"
       ],
       "segments": [
         {
-          "text": "The first story comes from Good News Network: "
+          "text": "Our second story turns a season of sport into support for children who need it. Good News Network reports that a "
         },
         {
-          "text": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "text": "San Francisco Giants outfielder has turned his 2026 hits into support for children with disabilities",
+          "id": "27a679a3116a5b1a",
           "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
         },
         {
-          "text": "."
+          "text": ". Linking a donation to hits means every trip to the plate carried a second purpose beyond the scoreboard, so the season's progress became a running tally of help for children and their families. It is a thoughtful and generous way to use a very public platform, and it lets supporters watching from the stands feel part of something that matters well after the final game of the year."
         }
       ],
-      "written": false
+      "written": true
     },
     {
-      "n": 2,
+      "n": 3,
       "story_ids": [
         "6123048caae9bbcf"
       ],
       "segments": [
         {
-          "text": "Next comes The Guardian: "
+          "text": "Finally, a record that keeps on growing. The Guardian reports that "
         },
         {
-          "text": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+          "text": "Mikaela Shiffrin has led a US one-two in an Austrian slalom",
+          "id": "6123048caae9bbcf",
           "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
         },
         {
-          "text": "."
+          "text": ", clinching a record-extending 111th World Cup victory by winning the women's slalom ahead of fellow American Paula Moltzan on Tuesday. Slalom racing punishes the smallest mistake, so winning at that level again and again takes rare consistency, preparation and nerve. Sharing the podium with a teammate made the result all the sweeter. Taken together, today's three stories offer a calm, encouraging read for the last days of the year: new materials for classrooms, a season of hits turned into help for children, and a champion still finding ways to raise her own bar."
         }
       ],
-      "written": false
-    },
-    {
-      "n": 3,
-      "story_ids": [
-        "c1eb8fa673082b6a"
-      ],
-      "segments": [
-        {
-          "text": "Then there is Nile Post: "
-        },
-        {
-          "text": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
-          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -107,5 +110,66 @@
     }
   ],
   "latest_release": "2026-12-30T08:32:00.663051+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "Wednesday brings a short edition as the year winds down, with three stories that share a simple idea: steady effort, turned outward, makes a difference to other people. The first comes from Nile Post, which reports that "
+          },
+          {
+            "text": "China Railway 18 has donated educational materials to Nansana government schools",
+            "id": "c1eb8fa673082b6a",
+            "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
+          },
+          {
+            "text": ". Classrooms run on ordinary supplies, and when they are short, teachers and pupils spend energy on making do that should go on learning. A donation of materials to public schools is the kind of practical help that shows up straight away in lessons, homework and the small daily routines that keep children engaged. Arriving just before a new school term, it gives students and their teachers something genuinely useful to start the year with, and it reminds local schools that their neighbours are paying attention."
+          }
+        ],
+        "ids": [
+          "c1eb8fa673082b6a"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Our second story turns a season of sport into support for children who need it. Good News Network reports that a "
+          },
+          {
+            "text": "San Francisco Giants outfielder has turned his 2026 hits into support for children with disabilities",
+            "id": "27a679a3116a5b1a",
+            "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
+          },
+          {
+            "text": ". Linking a donation to hits means every trip to the plate carried a second purpose beyond the scoreboard, so the season's progress became a running tally of help for children and their families. It is a thoughtful and generous way to use a very public platform, and it lets supporters watching from the stands feel part of something that matters well after the final game of the year."
+          }
+        ],
+        "ids": [
+          "27a679a3116a5b1a"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, a record that keeps on growing. The Guardian reports that "
+          },
+          {
+            "text": "Mikaela Shiffrin has led a US one-two in an Austrian slalom",
+            "id": "6123048caae9bbcf",
+            "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
+          },
+          {
+            "text": ", clinching a record-extending 111th World Cup victory by winning the women's slalom ahead of fellow American Paula Moltzan on Tuesday. Slalom racing punishes the smallest mistake, so winning at that level again and again takes rare consistency, preparation and nerve. Sharing the podium with a teammate made the result all the sweeter. Taken together, today's three stories offer a calm, encouraging read for the last days of the year: new materials for classrooms, a season of hits turned into help for children, and a champion still finding ways to raise her own bar."
+          }
+        ],
+        "ids": [
+          "6123048caae9bbcf"
+        ]
+      }
+    ],
+    "words": 352,
+    "longform": true
+  }
 }
