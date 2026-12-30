@@ -1,20 +1,20 @@
 {
-  "edition": "2026-12-29",
-  "edition_label": "Tuesday 29 December",
+  "edition": "2026-12-30",
+  "edition_label": "Wednesday 30 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "da70568e2caff024"
+        "27a679a3116a5b1a"
       ],
       "segments": [
         {
-          "text": "The first story comes from The Hindu: "
+          "text": "The first story comes from Good News Network: "
         },
         {
-          "text": "Indoor badminton stadium, women’s gymnasium opened in Ambattur",
-          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece"
+          "text": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
         },
         {
           "text": "."
@@ -25,15 +25,15 @@
     {
       "n": 2,
       "story_ids": [
-        "55c663112e268f5a"
+        "6123048caae9bbcf"
       ],
       "segments": [
         {
-          "text": "Next comes NZ Herald: "
+          "text": "Next comes The Guardian: "
         },
         {
-          "text": "Waiotahe Beach toilets transformed with surf lifesaving mural",
-          "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ"
+          "text": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria"
         },
         {
           "text": "."
@@ -44,15 +44,15 @@
     {
       "n": 3,
       "story_ids": [
-        "6eea88a1cbddfca2"
+        "c1eb8fa673082b6a"
       ],
       "segments": [
         {
-          "text": "Then there is Telangana Today: "
+          "text": "Then there is Nile Post: "
         },
         {
-          "text": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
-          "url": "https://telanganatoday.com/aditya-anuha-bag-double-each"
+          "text": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
         },
         {
           "text": "."
@@ -61,21 +61,34 @@
       "written": false
     }
   ],
-  "is_today": false,
+  "is_today": true,
   "total": 3,
   "shown": 3,
-  "opening": "The Tuesday 29 December edition has three things.",
+  "opening": "Today's edition has three things.",
   "themes": [
+    {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "27a679a3116a5b1a",
+          "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+          "source": "Good News Network",
+          "category": "Community"
+        }
+      ]
+    },
     {
       "id": "sport-culture",
       "title": "Sport and culture",
       "items": [
         {
-          "id": "da70568e2caff024",
-          "headline": "Indoor badminton stadium, women’s gymnasium opened in Ambattur",
-          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
-          "source": "The Hindu",
-          "category": "World"
+          "id": "6123048caae9bbcf",
+          "headline": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+          "source": "The Guardian",
+          "category": "Sports"
         }
       ]
     },
@@ -84,22 +97,15 @@
       "title": "Around the world",
       "items": [
         {
-          "id": "55c663112e268f5a",
-          "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
-          "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
-          "source": "NZ Herald",
-          "category": "World"
-        },
-        {
-          "id": "6eea88a1cbddfca2",
-          "headline": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
-          "url": "https://telanganatoday.com/aditya-anuha-bag-double-each",
-          "source": "Telangana Today",
-          "category": "World"
+          "id": "c1eb8fa673082b6a",
+          "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
+          "source": "Nile Post",
+          "category": "Politics"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-29T08:30:58.644444+00:00",
+  "latest_release": "2026-12-30T08:32:00.663051+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
