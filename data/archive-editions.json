@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:00:49.715090+00:00",
+  "generated_at": "2026-12-30T00:39:01.293473+00:00",
   "days": 30,
   "editions": [
     {
@@ -18,6 +18,26 @@
               "name": "The Hindu",
               "url": "https://www.thehindu.com/news/national/karnataka/karnatakaodina-mane-study-home-initiative-launched-in-gadag-to-improve-sslc-results/article71859047.ece",
               "published_at": "2026-12-27T00:12+05:30"
+            }
+          ],
+          "released_at": "2026-12-28T11:30:01.716930+00:00",
+          "edition": "2026-12-28",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "705470798222cde5",
+          "headline": "Poonoor river in Kozhikode set for new lease of life",
+          "link": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+          "category": "Environment",
+          "published_at": "2026-12-27T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+              "published_at": "2026-12-27T00:00+00:00"
             }
           ],
           "released_at": "2026-12-28T11:30:01.716930+00:00",
@@ -5118,31 +5138,6 @@
           ],
           "released_at": "2026-11-30T09:30:00.639361+00:00",
           "edition": "2026-11-30",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-29",
-      "stories": [
-        {
-          "id": "f3f0f43545a0cf62",
-          "headline": "Making Peace With a Himalayan ‘Ghost’",
-          "link": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-          "category": "Community",
-          "published_at": "2026-11-27T08:00:59+00:00",
-          "summary": "",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Reasons to be Cheerful",
-              "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-              "published_at": "2026-11-27T08:00:59+00:00"
-            }
-          ],
-          "released_at": "2026-11-29T10:00:00.236388+00:00",
-          "edition": "2026-11-29",
           "new_today": false,
           "archived": true
         }
