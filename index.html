@@ -4,7 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Calm, positive news from public news feeds. Each story links to the original article and stays up for 72 hours.">
-  <meta name="theme-color" content="#F3EFE6">
+  <meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141812" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="The Upside - news that's going right">
+  <meta property="og:description" content="Calm, positive news from public news feeds. Each story links to the original article and stays up for 72 hours.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oplante.github.io/the-upside/">
+  <meta property="og:image" content="https://oplante.github.io/the-upside/icons/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Upside - news that's going right">
+  <meta name="twitter:description" content="Calm, positive news from public news feeds. Each story links to the original article and stays up for 72 hours.">
   <!-- Installable web app (mobile MVP): manifest, iOS home-screen tags, icons. -->
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="mobile-web-app-capable" content="yes">
@@ -14,13 +23,15 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
   <title>The Upside - news that's going right</title>
   <link rel="preload" href="fonts/font-6.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/font-3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="signup.css">
   <link rel="stylesheet" href="mobile.css">
+  <link rel="stylesheet" href="app.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
 </head>
-<body id="top">
+<body id="top" class="has-app-nav">
   <!-- Install banner. Hidden until install.js decides this
        browser can add the site to the home screen. -->
   <aside class="install-banner" id="install-banner" aria-label="Add to home screen" hidden>
@@ -40,6 +51,26 @@
   <script src="install.js"></script>
 
   <a class="skip" href="#feed">Skip to stories</a>
+
+  <nav class="app-tabbar" id="app-tabbar" aria-label="The Upside">
+    <span class="app-tabbar-pill" aria-hidden="true"></span>
+    <a class="app-tab" href="./" data-tab="today" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10.5V20h11V10.5"/></svg>
+      Today
+    </a>
+    <button type="button" class="app-tab" data-tab="watch" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="3"/><path d="M10 9.5v5l5-2.5z"/></svg>
+      Watch
+    </button>
+    <a class="app-tab" href="today.html" data-tab="brief">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5h10A1.5 1.5 0 0 1 18.5 6v13.2L12 16.5 5.5 19.2V6A1.5 1.5 0 0 1 7 4.5z"/></svg>
+      Brief
+    </a>
+    <a class="app-tab" href="#signup-end" data-tab="email">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="2.5"/><path d="m4.5 8 7.5 5.5L19.5 8"/></svg>
+      Email
+    </a>
+  </nav>
 
   <header class="masthead">
     <div class="masthead-inner">
@@ -66,7 +97,7 @@
 
   <!-- Articles / Videos switch (mobile MVP). app.js wires it up and remembers
        the choice on this device only. -->
-  <div class="view-bar">
+  <div class="view-bar" hidden>
     <div class="view-switch" id="view-switch" role="group" aria-label="Show">
       <button type="button" data-view="articles" aria-pressed="true">Articles</button>
       <button type="button" data-view="videos" aria-pressed="false">Videos</button>
@@ -187,6 +218,7 @@
   <script src="app.js"></script>
   <script src="signup.js" defer></script>
   <script src="pwa.js" defer></script>
+  <script src="app-nav.js" defer></script>
 <script data-goatcounter="https://theupside.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

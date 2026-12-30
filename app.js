@@ -77,6 +77,12 @@ const VIEWS = ["articles", "videos"];
 
 function readView() {
   try {
+    const fromUrl = new URLSearchParams(window.location.search).get("view");
+    if (VIEWS.includes(fromUrl)) return fromUrl;
+  } catch {
+    /* ignore */
+  }
+  try {
     const v = window.localStorage.getItem(VIEW_KEY);
     return VIEWS.includes(v) ? v : "articles";
   } catch {
