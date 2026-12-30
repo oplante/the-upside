@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="12 quick questions on how you take in the news. No signup needed to see your result.">
-  <meta name="theme-color" content="#F3EFE6">
+  <meta name="theme-color" content="#F4F0E6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141812" media="(prefers-color-scheme: dark)">
   <!-- Daily Signal quiz email form (MailerLite Form #2). Go-live config hook:
        paste the form's JSONP subscribe URL, e.g.
        https://assets.mailerlite.com/jsonp/2798749/forms/<FORM_ID>/subscribe
@@ -18,9 +19,29 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="signup.css">
   <link rel="stylesheet" href="quiz.css">
+  <link rel="stylesheet" href="app.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
 </head>
-<body>
+<body class="has-app-nav">
+  <nav class="app-tabbar" id="app-tabbar" aria-label="The Upside">
+    <span class="app-tabbar-pill" aria-hidden="true"></span>
+    <a class="app-tab" href="./" data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10.5V20h11V10.5"/></svg>
+      Today
+    </a>
+    <a class="app-tab" href="./?view=videos" data-tab="watch">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="3"/><path d="M10 9.5v5l5-2.5z"/></svg>
+      Watch
+    </a>
+    <a class="app-tab" href="today.html" data-tab="brief">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5h10A1.5 1.5 0 0 1 18.5 6v13.2L12 16.5 5.5 19.2V6A1.5 1.5 0 0 1 7 4.5z"/></svg>
+      Brief
+    </a>
+    <a class="app-tab" href="./#signup-end" data-tab="email">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="2.5"/><path d="m4.5 8 7.5 5.5L19.5 8"/></svg>
+      Email
+    </a>
+  </nav>
   <header class="quiz-header">
     <div class="quiz-header-inner">
       <a class="quiz-brand" href="./">
@@ -130,6 +151,7 @@
 
   <script src="quiz.js"></script>
   <script src="signup.js" defer></script>
+  <script src="app-nav.js" defer></script>
 <script data-goatcounter="https://theupside.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

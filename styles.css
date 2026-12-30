@@ -1,19 +1,20 @@
-/* The Upside: front-page layout (SA Design redesign, 15 Nov 2026).
-   Text-only stories are the designed default; images are an optional add-on.
-   One accent (forest), one radius (--radius), rules and whitespace over boxes. */
+/* The Upside: shared tokens. App-shell layout lives in app.css (30 Dec 2026).
+   Token names stay stable so today.html, quiz.css, signup.css and the daily
+   generator keep working. One forest accent, warm paper, sunrise for figures. */
 :root {
-  --paper: #F3EFE6;
-  --paper-raised: #FFFDF8;
+  --paper: #F4F0E6;
+  --paper-raised: #FFFCF7;
   --ink: #18221B;
   --ink-soft: #3A463C;
-  --muted: #5E6B60;
-  --line: #DCD3C1;
+  --muted: #5A675C;
+  --line: #E0D6C4;
   --rule: #18221B;
   --accent: #1C5A3D;
   --accent-hover: #154A32;
   --accent-soft: #E3EEE6;
+  --on-accent: #FFFCF7;
   --sunrise: #E8A33D;
-  --sunrise-ink: #A36412;
+  --sunrise-ink: #8A5410;
   --cat-science: #3F6E8C;
   --cat-health: #4A7656;
   --cat-world: #6B5E8A;
@@ -24,18 +25,57 @@
   --cat-sports: #56663F;
   --cat-culture: #7A5A6A;
   --cat-community: #55695A;
-  --radius: 4px;
-  --gutter: 20px;
-  --col-gap: 32px;
-  --max: 1200px;
+  --radius: 22px;
+  --radius-sm: 14px;
+  --radius-pill: 999px;
+  --gutter: 16px;
+  --col-gap: 16px;
+  --max: 1080px;
   --measure: 680px;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
   --sans: "Instrument Sans", "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --spring: linear(0, 0.006, 0.025 2.8%, 0.101 6.1%, 0.539 18.9%, 0.721 25.3%, 0.849 31.5%, 0.937 38.1%, 0.968 41.8%, 0.991 45.7%, 1.006 50.1%, 1.015 55%, 1.017 63.9%, 1.001);
+  --shadow: 0 10px 28px rgb(24 34 27 / 0.08), 0 1px 2px rgb(24 34 27 / 0.04);
+  --shadow-float: 0 12px 40px rgb(24 34 27 / 0.14), 0 2px 8px rgb(24 34 27 / 0.06);
+  --glass: color-mix(in srgb, var(--paper-raised) 78%, transparent);
+  --tab-h: 64px;
   /* Kept for go.html and older selectors */
   --gap: var(--gutter);
   --pad-x: 0px;
   --pad-y: 0px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141812;
+    --paper-raised: #1C221B;
+    --ink: #F3EFE6;
+    --ink-soft: #D5D0C4;
+    --muted: #B3BBAF;
+    --line: #2E362C;
+    --rule: #F3EFE6;
+    --accent: #8FCBAA;
+    --accent-hover: #B5E0C6;
+    --accent-soft: #24352B;
+    --on-accent: #102016;
+    --sunrise: #E8A33D;
+    --sunrise-ink: #F0C27A;
+    --cat-science: #8FB4CC;
+    --cat-health: #8FBE9A;
+    --cat-world: #B5A8D4;
+    --cat-tech: #7FB8BB;
+    --cat-business: #CDB98A;
+    --cat-politics: #D4A394;
+    --cat-environment: #9BC47A;
+    --cat-sports: #B4C48A;
+    --cat-culture: #D0A8B8;
+    --cat-community: #A8BBAE;
+    --shadow: 0 12px 32px rgb(0 0 0 / 0.35), 0 1px 2px rgb(0 0 0 / 0.25);
+    --shadow-float: 0 16px 44px rgb(0 0 0 / 0.45), 0 2px 8px rgb(0 0 0 / 0.3);
+    --glass: color-mix(in srgb, var(--paper-raised) 72%, transparent);
+  }
 }
 
 @media (min-width: 720px) {
@@ -47,8 +87,9 @@
 *::after { box-sizing: border-box; }
 
 html {
-  color-scheme: light;
+  color-scheme: light dark;
   scroll-padding-top: 64px;
+  scroll-padding-bottom: calc(var(--tab-h) + 24px + env(safe-area-inset-bottom, 0px));
   -webkit-text-size-adjust: 100%;
 }
 
@@ -850,6 +891,13 @@ main {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* App shell critical rules so the first paint matches the final layout. */
+.has-app-nav .view-bar { display: none !important; }
+@media (max-width: 719px) {
+  .has-app-nav .masthead-sub,
+  .has-app-nav .masthead-actions { display: none; }
 }
 
 /* ---------- Compact masthead (go.html, privacy.html) ---------- */

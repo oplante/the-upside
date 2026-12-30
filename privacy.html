@@ -7,6 +7,7 @@
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="app.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%231C5A3D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 22c5-9 15-9 20 0'/%3E%3Ccircle cx='16' cy='11' r='2.25'/%3E%3C/svg%3E">
   <style>
     .privacy { max-width: var(--measure); margin: 0 auto; padding: 32px var(--gap) 64px; color: var(--ink-soft); }
@@ -16,7 +17,26 @@
     .privacy a { color: var(--accent); }
   </style>
 </head>
-<body>
+<body class="has-app-nav">
+  <nav class="app-tabbar" id="app-tabbar" aria-label="The Upside">
+    <span class="app-tabbar-pill" aria-hidden="true"></span>
+    <a class="app-tab" href="./" data-tab="today">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10.5V20h11V10.5"/></svg>
+      Today
+    </a>
+    <a class="app-tab" href="./?view=videos" data-tab="watch">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="3"/><path d="M10 9.5v5l5-2.5z"/></svg>
+      Watch
+    </a>
+    <a class="app-tab" href="today.html" data-tab="brief">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5h10A1.5 1.5 0 0 1 18.5 6v13.2L12 16.5 5.5 19.2V6A1.5 1.5 0 0 1 7 4.5z"/></svg>
+      Brief
+    </a>
+    <a class="app-tab" href="./#signup-end" data-tab="email">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="6" width="17" height="12" rx="2.5"/><path d="m4.5 8 7.5 5.5L19.5 8"/></svg>
+      Email
+    </a>
+  </nav>
   <header class="masthead masthead--compact">
     <div class="masthead-inner">
       <div class="brand">
@@ -59,6 +79,7 @@
     <p>Your choice of Articles or Videos, and whether you closed the install banner, are saved only on your own device (in your browser's localStorage). They are never sent to us, and they use no cookies and no tracking.</p>
     <p>If a story links to a YouTube video, it loads only after you tap play, and nothing from YouTube is loaded before that. It is shown in YouTube's privacy-enhanced player (youtube-nocookie.com), and once you tap play YouTube's own privacy policy applies to that video. The "Open on YouTube" link takes you to YouTube itself instead.</p>
   </main>
+  <script src="app-nav.js" defer></script>
 <script data-goatcounter="https://theupside.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>

@@ -69,7 +69,7 @@
   border: 0;
   border-radius: var(--radius);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent, #fff);
   font: 600 15px/1 var(--sans);
   letter-spacing: 0.02em;
   cursor: pointer;
