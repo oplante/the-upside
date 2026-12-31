@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-31T00:44:16.914579+00:00",
+  "generated_at": "2026-12-31T06:31:14.749107+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-29",
+      "stories": [
+        {
+          "id": "da70568e2caff024",
+          "headline": "Indoor badminton stadium, women’s gymnasium opened in Ambattur",
+          "link": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
+          "category": "World",
+          "published_at": "2026-12-28T00:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
+              "published_at": "2026-12-28T00:00+00:00"
+            }
+          ],
+          "released_at": "2026-12-29T08:30:58.644444+00:00",
+          "edition": "2026-12-29",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-28",
       "stories": [
