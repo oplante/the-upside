@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-31T13:57:26.165999+00:00",
+  "generated_at": "2026-12-31T14:00:57.703137+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2026-12-31",
+      "stories": [
+        {
+          "id": "a40f4b6aecf854dc",
+          "headline": "Pranav beats Praggnanandhaa to win World Rapid crown",
+          "link": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
+          "category": "World",
+          "published_at": "2026-12-28T18:14+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Telangana Today",
+              "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
+              "published_at": "2026-12-28T18:14+05:30"
+            }
+          ],
+          "released_at": "2026-12-31T08:31:49.185283+00:00",
+          "edition": "2026-12-31",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-29",
       "stories": [
