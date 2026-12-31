@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:16:59.498260+00:00",
+  "generated_at": "2026-12-31T16:30:50.848340+00:00",
   "days": 30,
   "editions": [
     {
@@ -18,6 +18,26 @@
               "name": "Telangana Today",
               "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
               "published_at": "2026-12-28T18:14+05:30"
+            }
+          ],
+          "released_at": "2026-12-31T08:31:49.185283+00:00",
+          "edition": "2026-12-31",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "7dd372f3b061cbc6",
+          "headline": "Two KwaMashu families receive new homes under eThekwini project",
+          "link": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
+          "category": "World",
+          "published_at": "2026-12-28T16:00+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "IOL",
+              "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
+              "published_at": "2026-12-28T16:00+00:00"
             }
           ],
           "released_at": "2026-12-31T08:31:49.185283+00:00",
