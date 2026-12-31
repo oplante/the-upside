@@ -1,41 +1,41 @@
 {
-  "edition": "2026-12-30",
+  "edition": "2026-12-31",
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
-      "id": "c1eb8fa673082b6a",
-      "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+      "id": "f6f7fc9de9a5ad89",
+      "headline": "Abandoned police post in Seoul transformed into neighborhood garden",
       "summary": "",
       "why_good": "",
-      "source": "Nile Post",
-      "category": "Politics",
-      "theme": "world",
-      "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
-      "released_at": "2026-12-30T08:32:00.663051+00:00",
-      "in_list": true
-    },
-    {
-      "id": "27a679a3116a5b1a",
-      "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-      "summary": "",
-      "why_good": "",
-      "source": "Good News Network",
+      "source": "Korea Times",
       "category": "Community",
       "theme": "people-community",
-      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "released_at": "2026-12-30T08:32:00.663051+00:00",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
       "in_list": true
     },
     {
-      "id": "6123048caae9bbcf",
-      "headline": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+      "id": "a40f4b6aecf854dc",
+      "headline": "Pranav beats Praggnanandhaa to win World Rapid crown",
       "summary": "",
-      "why_good": "Mikaela Shiffrin clinched a record-extending 111th World Cup victory by winning the women’s slalom ahead of fellow American Paula Moltzan on Tuesday.",
-      "source": "The Guardian",
-      "category": "Sports",
-      "theme": "sport-culture",
-      "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-      "released_at": "2026-12-30T08:32:00.663051+00:00",
+      "why_good": "",
+      "source": "Telangana Today",
+      "category": "World",
+      "theme": "world",
+      "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
+      "in_list": true
+    },
+    {
+      "id": "7dd372f3b061cbc6",
+      "headline": "Two KwaMashu families receive new homes under eThekwini project",
+      "summary": "",
+      "why_good": "",
+      "source": "IOL",
+      "category": "World",
+      "theme": "world",
+      "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
       "in_list": true
     }
   ]

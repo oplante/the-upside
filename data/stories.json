@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T08:13:30.060782+00:00",
+  "generated_at": "2026-12-31T08:32:36.477627+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 48, held for review 208, rejected 896. Carried 74 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 41. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 43, held for review 209, rejected 903. Carried 77 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 33. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -67,10 +67,7 @@
       "review_status": "auto-accepted",
       "is_sample": false,
       "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "impact": {
-        "value": "2026",
-        "label": "hits into Support for children"
-      },
+      "impact": null,
       "no_lead": false,
       "new_today": false,
       "released_at": "2026-12-30T08:32:00.663051+00:00",
@@ -129,6 +126,32 @@
       "edition": "2026-12-29"
     },
     {
+      "id": "f6f7fc9de9a5ad89",
+      "headline": "Abandoned police post in Seoul transformed into neighborhood garden",
+      "summary": "",
+      "category": "Community",
+      "sources": [
+        {
+          "name": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
+          "published_at": "2026-12-29T02:57+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-29T02:57+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
+      "edition": "2026-12-31"
+    },
+    {
       "id": "55c663112e268f5a",
       "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
       "summary": "",
@@ -153,6 +176,58 @@
       "new_today": false,
       "released_at": "2026-12-29T08:30:58.644444+00:00",
       "edition": "2026-12-29"
+    },
+    {
+      "id": "a40f4b6aecf854dc",
+      "headline": "Pranav beats Praggnanandhaa to win World Rapid crown",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "Telangana Today",
+          "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
+          "published_at": "2026-12-28T18:14+05:30"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-28T18:14+05:30",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
+      "edition": "2026-12-31"
+    },
+    {
+      "id": "7dd372f3b061cbc6",
+      "headline": "Two KwaMashu families receive new homes under eThekwini project",
+      "summary": "",
+      "category": "World",
+      "sources": [
+        {
+          "name": "IOL",
+          "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
+          "published_at": "2026-12-28T16:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2026-12-28T16:00+00:00",
+      "positivity_score": 36,
+      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
+      "why_good": null,
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
+      "impact": null,
+      "no_lead": false,
+      "new_today": false,
+      "released_at": "2026-12-31T08:31:49.185283+00:00",
+      "edition": "2026-12-31"
     },
     {
       "id": "6eea88a1cbddfca2",
