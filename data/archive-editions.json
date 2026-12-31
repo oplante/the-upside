@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:31:14.749107+00:00",
+  "generated_at": "2026-12-31T07:09:38.787271+00:00",
   "days": 30,
   "editions": [
     {
@@ -30,6 +30,46 @@
     {
       "key": "2026-12-28",
       "stories": [
+        {
+          "id": "b36d47b259606442",
+          "headline": "Chandigarh’s Ayaan tops open category at chess fest",
+          "link": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html",
+          "category": "World",
+          "published_at": "2026-12-28T07:33+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/chandigarh-news/chandigarhs-ayaan-tops-open-category-at-chess-fest-101798395377355.html",
+              "published_at": "2026-12-28T07:33+05:30"
+            }
+          ],
+          "released_at": "2026-12-28T17:30:01.009365+00:00",
+          "edition": "2026-12-28",
+          "new_today": false,
+          "archived": true
+        },
+        {
+          "id": "f44caaa0011c7692",
+          "headline": "Celltrion wins Japan approval for blood cancer drug Truxima",
+          "link": "https://www.koreatimes.co.kr/business/companies/20261228/celltrion-wins-japan-approval-for-blood-cancer-drug-truxima",
+          "category": "Health",
+          "published_at": "2026-12-28T02:38+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/companies/20261228/celltrion-wins-japan-approval-for-blood-cancer-drug-truxima",
+              "published_at": "2026-12-28T02:38+00:00"
+            }
+          ],
+          "released_at": "2026-12-28T08:30:01.863307+00:00",
+          "edition": "2026-12-28",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "7afc6bed46d419dc",
           "headline": "Karnataka:‘Odina Mane’ (Study Home) initiative launched in Gadag to improve SSLC results",
