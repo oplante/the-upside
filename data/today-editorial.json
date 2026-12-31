@@ -1,29 +1,4 @@
 {
-  "2026-12-16": {
-    "intro": "From a generous gift for people who need food to new places to walk and play, today brought plenty to feel good about.",
-    "highlights": [
-      {
-        "heading": "A billion dollars for food help",
-        "text": "Philanthropist [MacKenzie Scott donates $1 billion to Feeding America](story:da2375ceff1e17f2), her largest publicly disclosed gift. It is a remarkable show of generosity, and one that will matter to many people who rely on food help."
-      },
-      {
-        "heading": "Joy for students and families",
-        "text": "[Sleepless nights turn to joy as HSC results roll in](story:73981725c95bcfb7), with one student saying they felt very ecstatic when they opened their results. In Central Hamilton, [the first playground opens at Hinemoa Park](story:1a7f73a2e6c0c598), giving local children a new place to race and play."
-      },
-      {
-        "heading": "New room for nature and walkers",
-        "text": "A [new “Super” Nature Reserve opens in ‘Bunyan’s Backyard’](story:a06e18fd73d081ea), a welcome step for wildlife and visitors alike. Meanwhile, the [Norfolk path is completed as the final 37-mile stretch opens for walkers](story:f59987852a9e47a4), so the whole route is now ready to enjoy on foot."
-      },
-      {
-        "heading": "Good news for health",
-        "text": "[India launches a home-grown antibiotic against drug-resistant superbugs](story:55189e9563dc7f2e), a hopeful step in medicine. Elsewhere, [Weill Cornell Medicine opens a new multidisciplinary medical centre in midtown Manhattan](story:0d208ef68122d2f5), adding a new place for care."
-      },
-      {
-        "heading": "Cleaner energy and safer crossings",
-        "text": "[KEPCO opens Korea's first plant to turn agricultural waste into biogas](story:5bb1d3742ad0b16e), turning farm leftovers into energy. [Milence opens a truck charging park near the German-Polish border](story:4f8205886cda62d1), and in Vizag a [foot overbridge opened at Chandrampalem](story:2c76c2671303263a) to help people cross safely."
-      }
-    ]
-  },
   "2026-12-17": {
     "intro": "Today brings a warm welcome for two high school seniors, a library where young learners can see their ideas take shape, and a few discoveries worth a smile.",
     "highlights": [
@@ -156,6 +131,13 @@
       "Wednesday brings a short edition as the year winds down, with three stories that share a simple idea: steady effort, turned outward, makes a difference to other people. The first comes from Nile Post, which reports that [China Railway 18 has donated educational materials to Nansana government schools](story:c1eb8fa673082b6a). Classrooms run on ordinary supplies, and when they are short, teachers and pupils spend energy on making do that should go on learning. A donation of materials to public schools is the kind of practical help that shows up straight away in lessons, homework and the small daily routines that keep children engaged. Arriving just before a new school term, it gives students and their teachers something genuinely useful to start the year with, and it reminds local schools that their neighbours are paying attention.",
       "Our second story turns a season of sport into support for children who need it. Good News Network reports that a [San Francisco Giants outfielder has turned his 2026 hits into support for children with disabilities](story:27a679a3116a5b1a). Linking a donation to hits means every trip to the plate carried a second purpose beyond the scoreboard, so the season's progress became a running tally of help for children and their families. It is a thoughtful and generous way to use a very public platform, and it lets supporters watching from the stands feel part of something that matters well after the final game of the year.",
       "Finally, a record that keeps on growing. The Guardian reports that [Mikaela Shiffrin has led a US one-two in an Austrian slalom](story:6123048caae9bbcf), clinching a record-extending 111th World Cup victory by winning the women's slalom ahead of fellow American Paula Moltzan on Tuesday. Slalom racing punishes the smallest mistake, so winning at that level again and again takes rare consistency, preparation and nerve. Sharing the podium with a teammate made the result all the sweeter. Taken together, today's three stories offer a calm, encouraging read for the last days of the year: new materials for classrooms, a season of hits turned into help for children, and a champion still finding ways to raise her own bar."
+    ]
+  },
+  "2026-12-31": {
+    "paragraphs": [
+      "The last edition of the year is a short one, and it gathers three stories about places and people finding a better use for what they have. The first comes from the Korea Times, which reports that an [abandoned police post in Seoul has been transformed into a neighborhood garden](story:f6f7fc9de9a5ad89). Empty buildings tend to drag a street down, collecting dust and looking forgotten. Turning one into a garden gives neighbours a reason to stop, linger and look after something together, and it shows how a small, unloved corner of a large city can become a place that people actually want to spend time in. It is a modest change, and those are often the ones that residents notice most on their daily walks.",
+      "Our second story moves from the garden to the chessboard. Telangana Today reports that [Pranav beat Praggnanandhaa to win the World Rapid crown](story:a40f4b6aecf854dc). Rapid chess asks players to think clearly with very little time on the clock, game after game, so a world title in that format rewards calm nerves as much as preparation. Beating a player as well known as Praggnanandhaa to take the crown makes the result all the more memorable, and it gives young players everywhere one more reason to keep studying, practising and believing that the top of the game is within reach. A rivalry between two strong players also tends to lift everyone around them.",
+      "Finally, a story about the simplest kind of good news there is: a safe place to live. IOL reports that [two KwaMashu families have received new homes under an eThekwini project](story:7dd372f3b061cbc6). A home is the foundation for almost everything else, from children doing homework at a steady table to parents being able to plan beyond the next week. For two families, the keys to a new house mark the start of a different chapter, and the project behind it shows what local efforts can deliver when they reach the people who need them most. Taken together, today's three stories make a gentle close to the year: a forgotten building given new life, a hard won title, and two families walking through their own front doors."
     ]
   }
 }

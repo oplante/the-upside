@@ -10,17 +10,18 @@
       ],
       "segments": [
         {
-          "text": "The first story comes from Korea Times: "
+          "text": "The last edition of the year is a short one, and it gathers three stories about places and people finding a better use for what they have. The first comes from the Korea Times, which reports that an "
         },
         {
-          "text": "Abandoned police post in Seoul transformed into neighborhood garden",
+          "text": "abandoned police post in Seoul has been transformed into a neighborhood garden",
+          "id": "f6f7fc9de9a5ad89",
           "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden"
         },
         {
-          "text": "."
+          "text": ". Empty buildings tend to drag a street down, collecting dust and looking forgotten. Turning one into a garden gives neighbours a reason to stop, linger and look after something together, and it shows how a small, unloved corner of a large city can become a place that people actually want to spend time in. It is a modest change, and those are often the ones that residents notice most on their daily walks."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
@@ -29,17 +30,18 @@
       ],
       "segments": [
         {
-          "text": "Next comes Telangana Today: "
+          "text": "Our second story moves from the garden to the chessboard. Telangana Today reports that "
         },
         {
-          "text": "Pranav beats Praggnanandhaa to win World Rapid crown",
+          "text": "Pranav beat Praggnanandhaa to win the World Rapid crown",
+          "id": "a40f4b6aecf854dc",
           "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown"
         },
         {
-          "text": "."
+          "text": ". Rapid chess asks players to think clearly with very little time on the clock, game after game, so a world title in that format rewards calm nerves as much as preparation. Beating a player as well known as Praggnanandhaa to take the crown makes the result all the more memorable, and it gives young players everywhere one more reason to keep studying, practising and believing that the top of the game is within reach. A rivalry between two strong players also tends to lift everyone around them."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 3,
@@ -48,17 +50,18 @@
       ],
       "segments": [
         {
-          "text": "Then there is IOL: "
+          "text": "Finally, a story about the simplest kind of good news there is: a safe place to live. IOL reports that "
         },
         {
-          "text": "Two KwaMashu families receive new homes under eThekwini project",
+          "text": "two KwaMashu families have received new homes under an eThekwini project",
+          "id": "7dd372f3b061cbc6",
           "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project"
         },
         {
-          "text": "."
+          "text": ". A home is the foundation for almost everything else, from children doing homework at a steady table to parents being able to plan beyond the next week. For two families, the keys to a new house mark the start of a different chapter, and the project behind it shows what local efforts can deliver when they reach the people who need them most. Taken together, today's three stories make a gentle close to the year: a forgotten building given new life, a hard won title, and two families walking through their own front doors."
         }
       ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -101,5 +104,66 @@
     }
   ],
   "latest_release": "2026-12-31T08:31:49.185283+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "The last edition of the year is a short one, and it gathers three stories about places and people finding a better use for what they have. The first comes from the Korea Times, which reports that an "
+          },
+          {
+            "text": "abandoned police post in Seoul has been transformed into a neighborhood garden",
+            "id": "f6f7fc9de9a5ad89",
+            "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden"
+          },
+          {
+            "text": ". Empty buildings tend to drag a street down, collecting dust and looking forgotten. Turning one into a garden gives neighbours a reason to stop, linger and look after something together, and it shows how a small, unloved corner of a large city can become a place that people actually want to spend time in. It is a modest change, and those are often the ones that residents notice most on their daily walks."
+          }
+        ],
+        "ids": [
+          "f6f7fc9de9a5ad89"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Our second story moves from the garden to the chessboard. Telangana Today reports that "
+          },
+          {
+            "text": "Pranav beat Praggnanandhaa to win the World Rapid crown",
+            "id": "a40f4b6aecf854dc",
+            "url": "https://telanganatoday.com/pranav-beats-praggnanandhaa-to-win-world-rapid-crown"
+          },
+          {
+            "text": ". Rapid chess asks players to think clearly with very little time on the clock, game after game, so a world title in that format rewards calm nerves as much as preparation. Beating a player as well known as Praggnanandhaa to take the crown makes the result all the more memorable, and it gives young players everywhere one more reason to keep studying, practising and believing that the top of the game is within reach. A rivalry between two strong players also tends to lift everyone around them."
+          }
+        ],
+        "ids": [
+          "a40f4b6aecf854dc"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, a story about the simplest kind of good news there is: a safe place to live. IOL reports that "
+          },
+          {
+            "text": "two KwaMashu families have received new homes under an eThekwini project",
+            "id": "7dd372f3b061cbc6",
+            "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project"
+          },
+          {
+            "text": ". A home is the foundation for almost everything else, from children doing homework at a steady table to parents being able to plan beyond the next week. For two families, the keys to a new house mark the start of a different chapter, and the project behind it shows what local efforts can deliver when they reach the people who need them most. Taken together, today's three stories make a gentle close to the year: a forgotten building given new life, a hard won title, and two families walking through their own front doors."
+          }
+        ],
+        "ids": [
+          "7dd372f3b061cbc6"
+        ]
+      }
+    ],
+    "words": 358,
+    "longform": true
+  }
 }
