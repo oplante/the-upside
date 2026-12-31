@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:29:54.966671+00:00",
+  "generated_at": "2026-12-31T16:17:04.920150+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 45, held for review 214, rejected 899. Carried 78 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 37. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 44, held for review 212, rejected 900. Carried 76 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 37. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -176,32 +176,6 @@
       "new_today": false,
       "released_at": "2026-12-29T08:30:58.644444+00:00",
       "edition": "2026-12-29"
-    },
-    {
-      "id": "7dd372f3b061cbc6",
-      "headline": "Two KwaMashu families receive new homes under eThekwini project",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "IOL",
-          "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
-          "published_at": "2026-12-28T16:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-28T16:00+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-31T08:31:49.185283+00:00",
-      "edition": "2026-12-31"
     }
   ],
   "archive": {

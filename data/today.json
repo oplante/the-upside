@@ -21,31 +21,12 @@
         }
       ],
       "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
-        "7dd372f3b061cbc6"
-      ],
-      "segments": [
-        {
-          "text": "Next comes IOL: "
-        },
-        {
-          "text": "Two KwaMashu families receive new homes under eThekwini project",
-          "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
     }
   ],
   "is_today": true,
-  "total": 2,
-  "shown": 2,
-  "opening": "Today's edition has two things.",
+  "total": 1,
+  "shown": 1,
+  "opening": "Today's edition has one thing.",
   "themes": [
     {
       "id": "people-community",
@@ -57,19 +38,6 @@
           "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
           "source": "Korea Times",
           "category": "Community"
-        }
-      ]
-    },
-    {
-      "id": "world",
-      "title": "Around the world",
-      "items": [
-        {
-          "id": "7dd372f3b061cbc6",
-          "headline": "Two KwaMashu families receive new homes under eThekwini project",
-          "url": "https://iol.co.za/mercury/news/2026-12-28-two-kwamashu-families-receive-new-homes-under-ethekwini-project",
-          "source": "IOL",
-          "category": "World"
         }
       ]
     }
