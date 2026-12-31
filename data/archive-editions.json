@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:30:48.104677+00:00",
+  "generated_at": "2026-12-31T00:44:16.914579+00:00",
   "days": 30,
   "editions": [
     {
@@ -5073,71 +5073,6 @@
           ],
           "released_at": "2026-12-01T09:30:00.334565+00:00",
           "edition": "2026-12-01",
-          "new_today": false,
-          "archived": true
-        }
-      ]
-    },
-    {
-      "key": "2026-11-30",
-      "stories": [
-        {
-          "id": "221e0beb6de50dce",
-          "headline": "An atomic calendar in South American lake sediments offers a clearer timeline of environmental change",
-          "link": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
-          "category": "Science",
-          "published_at": "2026-11-30T07:00:01+00:00",
-          "summary": "In a study that resolves a blind spot for paleoenvironmental reconstruction, a research team has uncovered an atomic calendar buried in the sediment of South America's lakes.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "Phys.org",
-              "url": "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html",
-              "published_at": "2026-11-30T07:00:01+00:00"
-            }
-          ],
-          "released_at": "2026-11-30T09:30:00.639361+00:00",
-          "edition": "2026-11-30",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "7e0cd7e53a4c2b4c",
-          "headline": "When a Teacher Left Home To Teach Kids Near India-China Border, The Better India Readers Raised Rs 85K for His School",
-          "link": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
-          "category": "Community",
-          "published_at": "2026-11-30T05:48:32+00:00",
-          "summary": "After The Better India shared his story, readers contributed ₹85,661 towards his school, turning a story about one teacher's efforts into tangible support for children who have long studied with limited resources.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "The Better India",
-              "url": "https://thebetterindia.com/impact/teacher-ali-asqar-arunachal-pradesh-school-education-the-better-india-impact-12846095",
-              "published_at": "2026-11-30T05:48:32+00:00"
-            }
-          ],
-          "released_at": "2026-11-30T09:24:13.414331+00:00",
-          "edition": "2026-11-30",
-          "new_today": false,
-          "archived": true
-        },
-        {
-          "id": "6e6ef811b527ed97",
-          "headline": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-          "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-          "category": "Science",
-          "published_at": "2026-11-29T20:17:39+00:00",
-          "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
-          "source_count": 1,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-              "published_at": "2026-11-29T20:17:39+00:00"
-            }
-          ],
-          "released_at": "2026-11-30T09:30:00.639361+00:00",
-          "edition": "2026-11-30",
           "new_today": false,
           "archived": true
         }

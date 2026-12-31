@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T21:30:53.900602+00:00",
+  "generated_at": "2026-12-31T00:44:20.528653+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 43, held for review 205, rejected 899. Carried 69 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 33. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1078 headlines. Accepted 48, held for review 210, rejected 892. Carried 72 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 39. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2026-12-30T08:32:00.663051+00:00",
       "edition": "2026-12-30"
     },
@@ -231,38 +231,12 @@
       "new_today": false,
       "released_at": "2026-12-28T08:30:01.863307+00:00",
       "edition": "2026-12-28"
-    },
-    {
-      "id": "da70568e2caff024",
-      "headline": "Indoor badminton stadium, women\u2019s gymnasium opened in Ambattur",
-      "summary": "",
-      "category": "World",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
-          "published_at": "2026-12-28T00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-28T00:00+00:00",
-      "positivity_score": 40,
-      "positivity_reason": "positive cues: opened; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.thehindu.com/news/cities/chennai/indoor-badminton-stadium-womens-gymnasium-opened-in-ambattur/article71865613.ece",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-29T08:30:58.644444+00:00",
-      "edition": "2026-12-29"
     }
   ],
   "archive": {
-    "editions": 28,
-    "stories": 245,
+    "editions": 27,
+    "stories": 242,
     "newest": "2026-12-28",
-    "oldest": "2026-11-30"
+    "oldest": "2026-12-01"
   }
 }

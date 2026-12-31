@@ -64,10 +64,10 @@
       "written": true
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 3,
   "shown": 3,
-  "opening": "Today's edition has three things.",
+  "opening": "The Wednesday 30 December edition has three things.",
   "themes": [
     {
       "id": "people-community",
