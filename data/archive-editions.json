@@ -1,7 +1,32 @@
 {
-  "generated_at": "2027-01-01T16:01:01.518471+00:00",
+  "generated_at": "2027-01-01T16:31:00.413849+00:00",
   "days": 30,
   "editions": [
+    {
+      "key": "2027-01-01",
+      "stories": [
+        {
+          "id": "6fa9824034ba729e",
+          "headline": "Miyawaki forest project launched in Coimbatore",
+          "link": "https://www.thehindu.com/news/cities/Coimbatore/miyawaki-forest-project-launched-in-coimbatore/article71869526.ece",
+          "category": "Environment",
+          "published_at": "2026-12-29T21:06+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Hindu",
+              "url": "https://www.thehindu.com/news/cities/Coimbatore/miyawaki-forest-project-launched-in-coimbatore/article71869526.ece",
+              "published_at": "2026-12-29T21:06+05:30"
+            }
+          ],
+          "released_at": "2027-01-01T08:30:01.404631+00:00",
+          "edition": "2027-01-01",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
     {
       "key": "2026-12-31",
       "stories": [
