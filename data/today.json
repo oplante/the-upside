@@ -1,20 +1,39 @@
 {
-  "edition": "2027-01-01",
-  "edition_label": "Friday 1 January",
+  "edition": "2026-12-30",
+  "edition_label": "Wednesday 30 December",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "6fa9824034ba729e"
+        "27a679a3116a5b1a"
       ],
       "segments": [
         {
-          "text": "The first story comes from The Hindu: "
+          "text": "The first story comes from Good News Network: "
         },
         {
-          "text": "Miyawaki forest project launched in Coimbatore",
-          "url": "https://www.thehindu.com/news/cities/Coimbatore/miyawaki-forest-project-launched-in-coimbatore/article71869526.ece"
+          "text": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "c1eb8fa673082b6a"
+      ],
+      "segments": [
+        {
+          "text": "Next comes Nile Post: "
+        },
+        {
+          "text": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
         },
         {
           "text": "."
@@ -23,25 +42,38 @@
       "written": false
     }
   ],
-  "is_today": true,
-  "total": 1,
-  "shown": 1,
-  "opening": "Today's edition has one thing.",
+  "is_today": false,
+  "total": 2,
+  "shown": 2,
+  "opening": "The Wednesday 30 December edition has two things.",
   "themes": [
     {
-      "id": "nature-climate",
-      "title": "Nature and climate",
+      "id": "people-community",
+      "title": "People and community",
       "items": [
         {
-          "id": "6fa9824034ba729e",
-          "headline": "Miyawaki forest project launched in Coimbatore",
-          "url": "https://www.thehindu.com/news/cities/Coimbatore/miyawaki-forest-project-launched-in-coimbatore/article71869526.ece",
-          "source": "The Hindu",
-          "category": "Environment"
+          "id": "27a679a3116a5b1a",
+          "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+          "source": "Good News Network",
+          "category": "Community"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "Around the world",
+      "items": [
+        {
+          "id": "c1eb8fa673082b6a",
+          "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
+          "source": "Nile Post",
+          "category": "Politics"
         }
       ]
     }
   ],
-  "latest_release": "2027-01-01T08:30:01.404631+00:00",
+  "latest_release": "2026-12-30T08:32:00.663051+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
