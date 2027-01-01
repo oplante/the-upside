@@ -6,11 +6,68 @@
     {
       "n": 1,
       "story_ids": [
+        "1812205ef121e566"
+      ],
+      "segments": [
+        {
+          "text": "The first story comes from Optimist Daily: "
+        },
+        {
+          "text": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 2,
+      "story_ids": [
+        "1e9900813dfb6c1a"
+      ],
+      "segments": [
+        {
+          "text": "Next comes Good News Network: "
+        },
+        {
+          "text": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+          "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 3,
+      "story_ids": [
+        "6eb3d78ce28c0bbd"
+      ],
+      "segments": [
+        {
+          "text": "Then there is Optimist Daily: "
+        },
+        {
+          "text": "Period tax scrapped in Pakistan: what the ruling means for women",
+          "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "written": false
+    },
+    {
+      "n": 4,
+      "story_ids": [
         "356e2616af82607f"
       ],
       "segments": [
         {
-          "text": "The first story comes from The Better India: "
+          "text": "After that comes The Better India: "
         },
         {
           "text": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
@@ -24,10 +81,43 @@
     }
   ],
   "is_today": true,
-  "total": 1,
-  "shown": 1,
-  "opening": "Today's edition has one thing.",
+  "total": 4,
+  "shown": 4,
+  "opening": "Today's edition has four things.",
   "themes": [
+    {
+      "id": "science-health",
+      "title": "Science and health",
+      "items": [
+        {
+          "id": "1812205ef121e566",
+          "headline": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+          "source": "Optimist Daily",
+          "category": "Health"
+        }
+      ]
+    },
+    {
+      "id": "people-community",
+      "title": "People and community",
+      "items": [
+        {
+          "id": "1e9900813dfb6c1a",
+          "headline": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+          "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+          "source": "Good News Network",
+          "category": "Community"
+        },
+        {
+          "id": "6eb3d78ce28c0bbd",
+          "headline": "Period tax scrapped in Pakistan: what the ruling means for women",
+          "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+          "source": "Optimist Daily",
+          "category": "Community"
+        }
+      ]
+    },
     {
       "id": "world",
       "title": "Around the world",
