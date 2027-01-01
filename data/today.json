@@ -23,10 +23,10 @@
       "written": false
     }
   ],
-  "is_today": true,
+  "is_today": false,
   "total": 1,
   "shown": 1,
-  "opening": "Today's edition has one thing.",
+  "opening": "The Thursday 31 December edition has one thing.",
   "themes": [
     {
       "id": "people-community",
