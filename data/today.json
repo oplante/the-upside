@@ -6,21 +6,22 @@
     {
       "n": 1,
       "story_ids": [
-        "1812205ef121e566"
+        "356e2616af82607f"
       ],
       "segments": [
         {
-          "text": "The first story comes from Optimist Daily: "
+          "text": "The first edition of the new year brings four stories about patience paying off, whether the work took five years, one long voyage or a change in the rules. We begin in Rajasthan, where The Better India tells how "
         },
         {
-          "text": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
-          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+          "text": "two friends turned Rs 45000 into Rs 3 crore by using bamboo to fight plastic waste",
+          "id": "356e2616af82607f",
+          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802"
         },
         {
-          "text": "."
+          "text": ". Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara. Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30 to 40 per cent. That is a rare double result: less rubbish in the world and more money in the pockets of the people making the products. It is also a reminder that a small start, with modest savings and a clear purpose, can grow into something that changes a whole local economy."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 2,
@@ -29,55 +30,58 @@
       ],
       "segments": [
         {
-          "text": "Next comes Good News Network: "
+          "text": "Our second story is one to share with anyone who has ever thrown a message in a bottle. Good News Network reports that a "
         },
         {
-          "text": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+          "text": "middle school's mini sailboat project, Mr. Boat-Jangles, has completed a 197-day trip and landed in England",
+          "id": "1e9900813dfb6c1a",
           "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
         },
         {
-          "text": "."
+          "text": ". A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport. Picture the pupils who built it, launched it and then waited, with no idea where the currents would carry their work. Half a year later, a family on the other side of the ocean picked it up and made the call. It is the kind of lesson that no textbook can match, and a lovely link between strangers."
         }
       ],
-      "written": false
+      "written": true
     },
     {
       "n": 3,
+      "story_ids": [
+        "1812205ef121e566"
+      ],
+      "segments": [
+        {
+          "text": "North Carolina appears again in our third story, this time for a change that will matter to households across the state. The Optimist Daily looks at how "
+        },
+        {
+          "text": "people there have gone from past due to forgiven in a massive medical debt reset",
+          "id": "1812205ef121e566",
+          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+        },
+        {
+          "text": ". Old bills can follow families for years, so clearing them gives people room to breathe, plan and spend on the everyday things that keep a home running. For many, it will feel like a fresh start in every sense of the phrase."
+        }
+      ],
+      "written": true
+    },
+    {
+      "n": 4,
       "story_ids": [
         "6eb3d78ce28c0bbd"
       ],
       "segments": [
         {
-          "text": "Then there is Optimist Daily: "
+          "text": "Finally, a ruling that makes a monthly necessity fairer. The Optimist Daily also reports that the "
         },
         {
-          "text": "Period tax scrapped in Pakistan: what the ruling means for women",
+          "text": "period tax has been scrapped in Pakistan",
+          "id": "6eb3d78ce28c0bbd",
           "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/"
         },
         {
-          "text": "."
+          "text": ", and explains what the ruling means for women. Removing a tax on basic products lowers a cost that half the population faces every month, and it treats those products as the essentials they are. Taken together, today's four stories make a hopeful start to the year: bamboo replacing plastic, a tiny boat crossing an ocean, debts wiped clean and a fairer deal for women."
         }
       ],
-      "written": false
-    },
-    {
-      "n": 4,
-      "story_ids": [
-        "356e2616af82607f"
-      ],
-      "segments": [
-        {
-          "text": "After that comes The Better India: "
-        },
-        {
-          "text": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
-          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
+      "written": true
     }
   ],
   "is_today": true,
@@ -133,5 +137,84 @@
     }
   ],
   "latest_release": "2027-01-01T20:58:02.597552+00:00",
-  "front_page": "https://oplante.github.io/the-upside/"
+  "front_page": "https://oplante.github.io/the-upside/",
+  "editorial": {
+    "intro": "",
+    "paragraphs": [
+      {
+        "segments": [
+          {
+            "text": "The first edition of the new year brings four stories about patience paying off, whether the work took five years, one long voyage or a change in the rules. We begin in Rajasthan, where The Better India tells how "
+          },
+          {
+            "text": "two friends turned Rs 45000 into Rs 3 crore by using bamboo to fight plastic waste",
+            "id": "356e2616af82607f",
+            "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802"
+          },
+          {
+            "text": ". Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara. Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30 to 40 per cent. That is a rare double result: less rubbish in the world and more money in the pockets of the people making the products. It is also a reminder that a small start, with modest savings and a clear purpose, can grow into something that changes a whole local economy."
+          }
+        ],
+        "ids": [
+          "356e2616af82607f"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Our second story is one to share with anyone who has ever thrown a message in a bottle. Good News Network reports that a "
+          },
+          {
+            "text": "middle school's mini sailboat project, Mr. Boat-Jangles, has completed a 197-day trip and landed in England",
+            "id": "1e9900813dfb6c1a",
+            "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
+          },
+          {
+            "text": ". A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport. Picture the pupils who built it, launched it and then waited, with no idea where the currents would carry their work. Half a year later, a family on the other side of the ocean picked it up and made the call. It is the kind of lesson that no textbook can match, and a lovely link between strangers."
+          }
+        ],
+        "ids": [
+          "1e9900813dfb6c1a"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "North Carolina appears again in our third story, this time for a change that will matter to households across the state. The Optimist Daily looks at how "
+          },
+          {
+            "text": "people there have gone from past due to forgiven in a massive medical debt reset",
+            "id": "1812205ef121e566",
+            "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/"
+          },
+          {
+            "text": ". Old bills can follow families for years, so clearing them gives people room to breathe, plan and spend on the everyday things that keep a home running. For many, it will feel like a fresh start in every sense of the phrase."
+          }
+        ],
+        "ids": [
+          "1812205ef121e566"
+        ]
+      },
+      {
+        "segments": [
+          {
+            "text": "Finally, a ruling that makes a monthly necessity fairer. The Optimist Daily also reports that the "
+          },
+          {
+            "text": "period tax has been scrapped in Pakistan",
+            "id": "6eb3d78ce28c0bbd",
+            "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/"
+          },
+          {
+            "text": ", and explains what the ruling means for women. Removing a tax on basic products lowers a cost that half the population faces every month, and it treats those products as the essentials they are. Taken together, today's four stories make a hopeful start to the year: bamboo replacing plastic, a tiny boat crossing an ocean, debts wiped clean and a fairer deal for women."
+          }
+        ],
+        "ids": [
+          "6eb3d78ce28c0bbd"
+        ]
+      }
+    ],
+    "words": 458,
+    "longform": true
+  }
 }
