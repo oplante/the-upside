@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T13:00:49.781253+00:00",
+  "generated_at": "2027-01-01T14:08:04.867527+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 42, held for review 218, rejected 893. Carried 73 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 37. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 42, held for review 214, rejected 894. Carried 70 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 37. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -98,37 +98,11 @@
       "new_today": false,
       "released_at": "2026-12-30T08:32:00.663051+00:00",
       "edition": "2026-12-30"
-    },
-    {
-      "id": "6123048caae9bbcf",
-      "headline": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
-      "summary": "",
-      "category": "Sports",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-          "published_at": "2026-12-29T13:59:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-29T13:59:07+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "outcome pattern: competition milestone; positive cues: world cup; multiple outcome cues; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-30T08:32:00.663051+00:00",
-      "edition": "2026-12-30"
     }
   ],
   "archive": {
-    "editions": 28,
-    "stories": 249,
+    "editions": 29,
+    "stories": 250,
     "newest": "2026-12-31",
     "oldest": "2026-12-02"
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:00:46.215113+00:00",
+  "generated_at": "2027-01-01T14:08:01.154608+00:00",
   "days": 30,
   "editions": [
     {
@@ -62,6 +62,31 @@
           ],
           "released_at": "2026-12-31T08:31:49.185283+00:00",
           "edition": "2026-12-31",
+          "new_today": false,
+          "archived": true
+        }
+      ]
+    },
+    {
+      "key": "2026-12-30",
+      "stories": [
+        {
+          "id": "6123048caae9bbcf",
+          "headline": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+          "link": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+          "category": "Sports",
+          "published_at": "2026-12-29T13:59:07+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+              "published_at": "2026-12-29T13:59:07+00:00"
+            }
+          ],
+          "released_at": "2026-12-30T08:32:00.663051+00:00",
+          "edition": "2026-12-30",
           "new_today": false,
           "archived": true
         }
