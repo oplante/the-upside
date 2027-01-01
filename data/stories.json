@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T00:42:12.077049+00:00",
+  "generated_at": "2027-01-01T06:31:55.192773+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 45, held for review 221, rejected 893. Carried 78 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 39. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 44, held for review 220, rejected 898. Carried 81 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 40. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -98,63 +98,11 @@
       "new_today": false,
       "released_at": "2026-12-30T08:32:00.663051+00:00",
       "edition": "2026-12-30"
-    },
-    {
-      "id": "9d0ee8116647944e",
-      "headline": "BMC-Tata Memorial Centre open 15-storey lodge for cancer patients in Parel",
-      "summary": "",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
-          "published_at": "2026-12-29T07:34+05:30"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-29T07:34+05:30",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-29T08:30:58.644444+00:00",
-      "edition": "2026-12-29"
-    },
-    {
-      "id": "f6f7fc9de9a5ad89",
-      "headline": "Abandoned police post in Seoul transformed into neighborhood garden",
-      "summary": "",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
-          "published_at": "2026-12-29T02:57+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-29T02:57+00:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-31T08:31:49.185283+00:00",
-      "edition": "2026-12-31"
     }
   ],
   "archive": {
     "editions": 28,
-    "stories": 246,
+    "stories": 247,
     "newest": "2026-12-31",
     "oldest": "2026-12-02"
   }

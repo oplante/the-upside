@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:42:08.550722+00:00",
+  "generated_at": "2027-01-01T06:31:51.342754+00:00",
   "days": 30,
   "editions": [
     {
@@ -50,6 +50,26 @@
     {
       "key": "2026-12-29",
       "stories": [
+        {
+          "id": "55c663112e268f5a",
+          "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
+          "link": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
+          "category": "World",
+          "published_at": "2026-12-28T22:05+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "NZ Herald",
+              "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/waiotahe-beach-toilets-transformed-with-surf-lifesaving-mural/DTHPJH5PVZAGVE5W7Z6XO7XTDQ",
+              "published_at": "2026-12-28T22:05+00:00"
+            }
+          ],
+          "released_at": "2026-12-29T08:30:58.644444+00:00",
+          "edition": "2026-12-29",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "6eea88a1cbddfca2",
           "headline": "Aditya Jadav, Vara Anuha clinch double titles at Hyderabad Open",
