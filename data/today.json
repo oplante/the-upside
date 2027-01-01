@@ -6,30 +6,11 @@
     {
       "n": 1,
       "story_ids": [
-        "27a679a3116a5b1a"
-      ],
-      "segments": [
-        {
-          "text": "The first story comes from Good News Network: "
-        },
-        {
-          "text": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
-        },
-        {
-          "text": "."
-        }
-      ],
-      "written": false
-    },
-    {
-      "n": 2,
-      "story_ids": [
         "c1eb8fa673082b6a"
       ],
       "segments": [
         {
-          "text": "Next comes Nile Post: "
+          "text": "The first story comes from Nile Post: "
         },
         {
           "text": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
@@ -43,23 +24,10 @@
     }
   ],
   "is_today": false,
-  "total": 2,
-  "shown": 2,
-  "opening": "The Wednesday 30 December edition has two things.",
+  "total": 1,
+  "shown": 1,
+  "opening": "The Wednesday 30 December edition has one thing.",
   "themes": [
-    {
-      "id": "people-community",
-      "title": "People and community",
-      "items": [
-        {
-          "id": "27a679a3116a5b1a",
-          "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-          "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-          "source": "Good News Network",
-          "category": "Community"
-        }
-      ]
-    },
     {
       "id": "world",
       "title": "Around the world",
