@@ -1,10 +1,30 @@
 {
-  "generated_at": "2027-01-01T06:31:51.342754+00:00",
+  "generated_at": "2027-01-01T07:30:38.840630+00:00",
   "days": 30,
   "editions": [
     {
       "key": "2026-12-31",
       "stories": [
+        {
+          "id": "f6f7fc9de9a5ad89",
+          "headline": "Abandoned police post in Seoul transformed into neighborhood garden",
+          "link": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
+          "category": "Community",
+          "published_at": "2026-12-29T02:57+00:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Korea Times",
+              "url": "https://www.koreatimes.co.kr/southkorea/society/20261229/abandoned-police-post-in-seoul-transformed-into-neighborhood-garden",
+              "published_at": "2026-12-29T02:57+00:00"
+            }
+          ],
+          "released_at": "2026-12-31T08:31:49.185283+00:00",
+          "edition": "2026-12-31",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "a40f4b6aecf854dc",
           "headline": "Pranav beats Praggnanandhaa to win World Rapid crown",
@@ -50,6 +70,26 @@
     {
       "key": "2026-12-29",
       "stories": [
+        {
+          "id": "9d0ee8116647944e",
+          "headline": "BMC-Tata Memorial Centre open 15-storey lodge for cancer patients in Parel",
+          "link": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
+          "category": "Health",
+          "published_at": "2026-12-29T07:34+05:30",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/cities/mumbai-news/bmctata-memorial-centre-open-15-storey-lodge-for-cancer-patients-in-parel-101798482212497.html",
+              "published_at": "2026-12-29T07:34+05:30"
+            }
+          ],
+          "released_at": "2026-12-29T08:30:58.644444+00:00",
+          "edition": "2026-12-29",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "55c663112e268f5a",
           "headline": "Waiotahe Beach toilets transformed with surf lifesaving mural",
