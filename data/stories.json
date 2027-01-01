@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T20:32:06.836216+00:00",
+  "generated_at": "2027-01-01T20:59:00.137059+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 42, held for review 214, rejected 897. Carried 72 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 38. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 42, held for review 215, rejected 896. Carried 72 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 37. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -21,6 +21,35 @@
     "publish_hours": 72
   },
   "stories": [
+    {
+      "id": "356e2616af82607f",
+      "headline": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
+      "summary": "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan.",
+      "category": "Business",
+      "sources": [
+        {
+          "name": "The Better India",
+          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+          "published_at": "2027-01-01T12:00:37+00:00"
+        }
+      ],
+      "source_count": 1,
+      "published_at": "2027-01-01T12:00:37+00:00",
+      "positivity_score": 58,
+      "positivity_reason": "solutions-focused source; positive cues: works; stated figure from the source",
+      "why_good": "Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30-40%.",
+      "review_status": "auto-accepted",
+      "is_sample": false,
+      "link": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+      "impact": {
+        "value": "15",
+        "label": "core team of people"
+      },
+      "no_lead": false,
+      "new_today": true,
+      "released_at": "2027-01-01T20:58:02.597552+00:00",
+      "edition": "2027-01-01"
+    },
     {
       "id": "c1eb8fa673082b6a",
       "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",

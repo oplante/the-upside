@@ -1,20 +1,20 @@
 {
-  "edition": "2026-12-30",
-  "edition_label": "Wednesday 30 December",
+  "edition": "2027-01-01",
+  "edition_label": "Friday 1 January",
   "format": "narrative",
   "narrative": [
     {
       "n": 1,
       "story_ids": [
-        "c1eb8fa673082b6a"
+        "356e2616af82607f"
       ],
       "segments": [
         {
-          "text": "The first story comes from Nile Post: "
+          "text": "The first story comes from The Better India: "
         },
         {
-          "text": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
-          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools"
+          "text": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
+          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802"
         },
         {
           "text": "."
@@ -23,25 +23,25 @@
       "written": false
     }
   ],
-  "is_today": false,
+  "is_today": true,
   "total": 1,
   "shown": 1,
-  "opening": "The Wednesday 30 December edition has one thing.",
+  "opening": "Today's edition has one thing.",
   "themes": [
     {
       "id": "world",
       "title": "Around the world",
       "items": [
         {
-          "id": "c1eb8fa673082b6a",
-          "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
-          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
-          "source": "Nile Post",
-          "category": "Politics"
+          "id": "356e2616af82607f",
+          "headline": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
+          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
+          "source": "The Better India",
+          "category": "Business"
         }
       ]
     }
   ],
-  "latest_release": "2026-12-30T08:32:00.663051+00:00",
+  "latest_release": "2027-01-01T20:58:02.597552+00:00",
   "front_page": "https://oplante.github.io/the-upside/"
 }
