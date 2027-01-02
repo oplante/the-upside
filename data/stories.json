@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T08:30:48.077743+00:00",
+  "generated_at": "2027-01-02T09:00:51.317208+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 22, held for review 206, rejected 914. Carried 61 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 22, held for review 205, rejected 912. Carried 58 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -31,9 +31,19 @@
           "name": "Good News Network",
           "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
           "published_at": "2027-01-01T19:30:23+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+          "published_at": "2026-12-31T00:00:00+00:00"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+          "published_at": null
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "published_at": "2027-01-01T19:30:23+00:00",
       "positivity_score": 51,
       "positivity_reason": "solutions-focused source; positive cues: first time; fact-check pass; headline-only card",
