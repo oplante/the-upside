@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:17:17.070047+00:00",
+  "generated_at": "2027-01-02T06:30:43.637610+00:00",
   "days": 30,
   "editions": [
     {
@@ -95,6 +95,26 @@
     {
       "key": "2026-12-30",
       "stories": [
+        {
+          "id": "c1eb8fa673082b6a",
+          "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
+          "link": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
+          "category": "Politics",
+          "published_at": "2026-12-30T05:32+03:00",
+          "summary": "",
+          "source_count": 1,
+          "sources": [
+            {
+              "name": "Nile Post",
+              "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
+              "published_at": "2026-12-30T05:32+03:00"
+            }
+          ],
+          "released_at": "2026-12-30T08:32:00.663051+00:00",
+          "edition": "2026-12-30",
+          "new_today": false,
+          "archived": true
+        },
         {
           "id": "27a679a3116a5b1a",
           "headline": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
