@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T08:12:22.472666+00:00",
+  "generated_at": "2027-01-02T08:30:48.077743+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 36, held for review 207, rejected 899. Carried 61 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 22, held for review 206, rejected 914. Carried 61 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 18. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -22,143 +22,30 @@
   },
   "stories": [
     {
-      "id": "df3ce96819c7cfd2",
-      "headline": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
-      "summary": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies.",
+      "id": "0aa6518ea298becc",
+      "headline": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "summary": "",
       "category": "Community",
       "sources": [
         {
           "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
-          "published_at": "2027-01-01T17:30:40+00:00"
+          "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+          "published_at": "2027-01-01T19:30:23+00:00"
         }
       ],
       "source_count": 1,
-      "published_at": "2027-01-01T17:30:40+00:00",
-      "positivity_score": 60,
-      "positivity_reason": "solutions-focused source; positive cues: donation; stated figure from the source",
+      "published_at": "2027-01-01T19:30:23+00:00",
+      "positivity_score": 51,
+      "positivity_reason": "solutions-focused source; positive cues: first time; fact-check pass; headline-only card",
       "why_good": null,
       "review_status": "auto-accepted",
       "is_sample": false,
-      "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
       "impact": null,
       "no_lead": false,
       "new_today": false,
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "edition": "2027-01-01"
-    },
-    {
-      "id": "356e2616af82607f",
-      "headline": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
-      "summary": "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan.",
-      "category": "Business",
-      "sources": [
-        {
-          "name": "The Better India",
-          "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
-          "published_at": "2027-01-01T12:00:37+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2027-01-01T12:00:37+00:00",
-      "positivity_score": 58,
-      "positivity_reason": "solutions-focused source; positive cues: works; stated figure from the source",
-      "why_good": "Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30-40%.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
-      "impact": {
-        "value": "15",
-        "label": "core team of people"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "edition": "2027-01-01"
-    },
-    {
-      "id": "1e9900813dfb6c1a",
-      "headline": "Middle School\u2019s Mini-Sailboat Project \u2018Mr. Boat-Jangles\u2019 Completes 197-day Trip, Lands in England",
-      "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-          "published_at": "2027-01-01T12:00:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2027-01-01T12:00:17+00:00",
-      "positivity_score": 54,
-      "positivity_reason": "solutions-focused source; concrete outcome language",
-      "why_good": "Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "edition": "2027-01-01"
-    },
-    {
-      "id": "1812205ef121e566",
-      "headline": "From past-due to forgiven: inside North Carolina\u2019s massive medical debt reset",
-      "summary": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "category": "Health",
-      "sources": [
-        {
-          "name": "Optimist Daily",
-          "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-          "published_at": "2026-12-31T00:00:54+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-31T00:00:54+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-      "impact": {
-        "value": "2026",
-        "label": "was a year when people pushed"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "edition": "2027-01-01"
-    },
-    {
-      "id": "6eb3d78ce28c0bbd",
-      "headline": "Period tax scrapped in Pakistan: what the ruling means for women",
-      "summary": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "category": "Community",
-      "sources": [
-        {
-          "name": "Optimist Daily",
-          "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
-          "published_at": "2026-12-31T00:00:43+00:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-31T00:00:43+00:00",
-      "positivity_score": 56,
-      "positivity_reason": "solutions-focused source; stated figure from the source",
-      "why_good": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
-      "impact": {
-        "value": "2026",
-        "label": "was a year when people pushed"
-      },
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "edition": "2027-01-01"
+      "released_at": "2027-01-02T08:30:00.974369+00:00",
+      "edition": "2027-01-02"
     }
   ],
   "archive": {

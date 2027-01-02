@@ -1,53 +1,17 @@
 {
-  "edition": "2027-01-01",
+  "edition": "2027-01-02",
   "note": "Write facts only from these fields. Link with [text](story:ID). See scripts/set_editorial.py.",
   "stories": [
     {
-      "id": "356e2616af82607f",
-      "headline": "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
-      "summary": "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan.",
-      "why_good": "Along the way, it has helped prevent an estimated 115 tonnes of plastic waste and increased the incomes of its artisans by 30-40%.",
-      "source": "The Better India",
-      "category": "Business",
-      "theme": "world",
-      "url": "https://thebetterindia.com/startup/new-year-bamboo-anna-startup-five-year-impact-rajasthan-12970802",
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "in_list": true
-    },
-    {
-      "id": "1e9900813dfb6c1a",
-      "headline": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
-      "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall.",
-      "why_good": "Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport.",
+      "id": "0aa6518ea298becc",
+      "headline": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "summary": "",
+      "why_good": "",
       "source": "Good News Network",
       "category": "Community",
       "theme": "people-community",
-      "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "in_list": true
-    },
-    {
-      "id": "1812205ef121e566",
-      "headline": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
-      "summary": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "why_good": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "source": "Optimist Daily",
-      "category": "Health",
-      "theme": "science-health",
-      "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
-      "in_list": true
-    },
-    {
-      "id": "6eb3d78ce28c0bbd",
-      "headline": "Period tax scrapped in Pakistan: what the ruling means for women",
-      "summary": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "why_good": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
-      "source": "Optimist Daily",
-      "category": "Community",
-      "theme": "people-community",
-      "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
-      "released_at": "2027-01-01T20:58:02.597552+00:00",
+      "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "released_at": "2027-01-02T08:30:00.974369+00:00",
       "in_list": true
     }
   ]
