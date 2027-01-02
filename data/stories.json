@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T00:44:04.306389+00:00",
+  "generated_at": "2027-01-02T06:17:20.766713+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 37, held for review 206, rejected 896. Carried 58 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1080 headlines. Accepted 36, held for review 209, rejected 899. Carried 64 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -159,32 +159,6 @@
       "new_today": false,
       "released_at": "2027-01-01T20:58:02.597552+00:00",
       "edition": "2027-01-01"
-    },
-    {
-      "id": "c1eb8fa673082b6a",
-      "headline": "China Railway 18 Donates Educational Materials to Nansana Government Schools",
-      "summary": "",
-      "category": "Politics",
-      "sources": [
-        {
-          "name": "Nile Post",
-          "url": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
-          "published_at": "2026-12-30T05:32+03:00"
-        }
-      ],
-      "source_count": 1,
-      "published_at": "2026-12-30T05:32+03:00",
-      "positivity_score": 36,
-      "positivity_reason": "neutral wording; no strong positive outcome cue; fact-check pass; headline-only card",
-      "why_good": null,
-      "review_status": "auto-accepted",
-      "is_sample": false,
-      "link": "https://nilepost.co.ug/news/397320/china-railway-18-donates-educational-materials-to-nansana-government-schools",
-      "impact": null,
-      "no_lead": false,
-      "new_today": false,
-      "released_at": "2026-12-30T08:32:00.663051+00:00",
-      "edition": "2026-12-30"
     }
   ],
   "archive": {
