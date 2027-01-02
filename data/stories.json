@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T21:01:33.842795+00:00",
+  "generated_at": "2027-01-02T00:44:04.306389+00:00",
   "is_sample": false,
-  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 42, held for review 214, rejected 896. Carried 71 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 33. Published window 72h. Auto-promoted from review: 0.",
+  "ingest_notes": "Fetched 53 feeds, 1081 headlines. Accepted 37, held for review 206, rejected 896. Carried 58 recent items (accepted up to 96h, review pool 72h) for re-check. Pending release 28. Published window 72h. Auto-promoted from review: 0.",
   "taxonomy": [
     "Business",
     "Politics",
@@ -43,7 +43,7 @@
       "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2027-01-01T20:58:02.597552+00:00",
       "edition": "2027-01-01"
     },
@@ -72,7 +72,7 @@
         "label": "core team of people"
       },
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2027-01-01T20:58:02.597552+00:00",
       "edition": "2027-01-01"
     },
@@ -98,7 +98,7 @@
       "link": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
       "impact": null,
       "no_lead": false,
-      "new_today": true,
+      "new_today": false,
       "released_at": "2027-01-01T20:58:02.597552+00:00",
       "edition": "2027-01-01"
     },
@@ -188,9 +188,9 @@
     }
   ],
   "archive": {
-    "editions": 30,
-    "stories": 252,
+    "editions": 29,
+    "stories": 245,
     "newest": "2027-01-01",
-    "oldest": "2026-12-02"
+    "oldest": "2026-12-03"
   }
 }
